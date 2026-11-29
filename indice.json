@@ -1,6 +1,20 @@
 {
- "aggiornato": "2026-11-28T07:22:02.045Z",
+ "aggiornato": "2026-11-29T07:22:13.495Z",
  "articoli": [
+  {
+   "id": "2026-11-29-bonifiche-e-acque-sotterranee-le-esperienze-del-friuli-venez",
+   "data": "2026-11-29",
+   "titolo": "Bonifiche e acque sotterranee: le esperienze del Friuli Venezia Giulia",
+   "sottotitolo": "Una conferenza ha ripercorso attività, monitoraggi e progetti dedicati ai siti contaminati e alle aree industriali da riqualificare.",
+   "categoria": "Ricerca",
+   "minuti": 3,
+   "copertina": "immagini/2026-11-29-bonifiche-e-acque-sotterranee-le-esperienze-del-friuli-venez-copertina.webp",
+   "miniatura": "immagini/2026-11-29-bonifiche-e-acque-sotterranee-le-esperienze-del-friuli-venez-mini.webp",
+   "fonte": "SNPA · le Arpa d’Italia",
+   "fonteUrl": "https://www.snpambiente.it/notizie/temi/suolo/bonifiche/dalle-miniere-al-porto-dai-contaminanti-storici-alle-sostanze-emergenti-conoscenza-monitoraggio-e-innovazione-per-le-decisioni-ambientali/?utm_source=rss&utm_medium=rss&utm_campaign=dalle-miniere-al-porto-dai-contaminanti-storici-alle-sostanze-emergenti-conoscenza-monitoraggio-e-innovazione-per-le-decisioni-ambientali",
+   "fonteTitolo": "Dalle miniere al porto, dai contaminanti storici alle sostanze emergenti: conoscenza, monitoraggio e innovazione per le decisioni ambientali",
+   "file": "articoli/2026-11-29-bonifiche-e-acque-sotterranee-le-esperienze-del-friuli-venez.json"
+  },
   {
    "id": "2026-11-28-il-sistema-ingv-per-le-previsioni-probabilistiche-degli-tsun",
    "data": "2026-11-28",
@@ -1590,6 +1604,15 @@
    "fonteTitolo": "NOAA weather modeling hits key milestone with Rapid Refresh Forecast System debut",
    "quando": "2026-11-06T07:21:06.743Z",
    "perche": "stessa storia di 2026-09-18-noaa-affida-a-tomorrow-io-il-supporto-per-un-nuovo-sistema-d"
+  },
+  {
+   "id": "2026-11-29-a-bologna-un-incontro-sul-monitoraggio-dei-rifiuti-trasporta",
+   "data": "2026-11-29",
+   "titolo": "A Bologna un incontro sul monitoraggio dei rifiuti trasportati dai fiumi",
+   "fonteUrl": "https://www.isprambiente.gov.it/it/news/incontro-tematico-monitoraggio-dei-rifiuti-fluviali-metodi-strategie-e-sfide",
+   "fonteTitolo": "Incontro Tematico: monitoraggio dei rifiuti fluviali metodi, strategie e sfide",
+   "quando": "2026-11-29T07:21:21.978Z",
+   "perche": "stessa storia di 2026-11-18-pulizia-e-monitoraggio-dei-rifiuti-sulle-sponde-del-reno-a-b"
   }
  ]
 }

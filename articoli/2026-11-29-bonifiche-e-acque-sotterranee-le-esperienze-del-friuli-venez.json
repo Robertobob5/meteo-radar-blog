@@ -1,0 +1,80 @@
+{
+ "id": "2026-11-29-bonifiche-e-acque-sotterranee-le-esperienze-del-friuli-venez",
+ "data": "2026-11-29",
+ "scritto": "2026-11-29T07:22:13.494Z",
+ "titolo": "Bonifiche e acque sotterranee: le esperienze del Friuli Venezia Giulia",
+ "sottotitolo": "Una conferenza ha ripercorso attività, monitoraggi e progetti dedicati ai siti contaminati e alle aree industriali da riqualificare.",
+ "categoria": "Ricerca",
+ "copertina": "immagini/2026-11-29-bonifiche-e-acque-sotterranee-le-esperienze-del-friuli-venez-copertina.webp",
+ "copertinaAlt": "Illustrazione di un'area industriale e portuale con il sottosuolo e strumenti di monitoraggio delle acque.",
+ "miniatura": "immagini/2026-11-29-bonifiche-e-acque-sotterranee-le-esperienze-del-friuli-venez-mini.webp",
+ "blocchi": [
+  {
+   "tipo": "paragrafo",
+   "testo": "Dalle aree minerarie alle zone industriali dismesse, fino agli spazi destinati all’espansione del porto: la gestione dei siti contaminati richiede dati, analisi e decisioni coordinate. A Trieste, una conferenza organizzata da Arpa Friuli Venezia Giulia ha presentato in modo organico le principali attività svolte negli ultimi venticinque anni dall’Agenzia per l’ambiente, dalla Regione e da altri soggetti pubblici e privati. Al centro dell’incontro, la gestione dei siti contaminati, la tutela delle acque sotterranee e il recupero delle aree industriali dismesse."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Le acque sotterranee sono le acque presenti sotto la superficie del terreno. La loro tutela è stata uno dei temi approfonditi, insieme all’evoluzione nel tempo delle contaminazioni in Friuli Venezia Giulia: contaminazioni puntuali, cioè riferite a un punto o a una sorgente specifica, e contaminazioni diffuse, distribuite su aree più ampie."
+  },
+  {
+   "tipo": "sottotitolo",
+   "testo": "Dati tecnici per le decisioni pubbliche"
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Aprendo i lavori, la direttrice generale di Arpa FVG Anna Lutman ha richiamato le sfide ambientali legate alle eredità industriali del passato, comprese le miniere di Cave di Predil e di Idria, e alle bonifiche di ampie aree industriali dismesse da riqualificare con nuove infrastrutture. La bonifica è l’insieme degli interventi rivolti a risanare un’area contaminata. Per affrontare questioni di questa complessità, è stata necessaria una base di conoscenze tecnico-scientifiche a supporto delle decisioni pubbliche."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Arpa FVG ha contribuito con monitoraggi, attività analitiche e studi specialistici. Ha inoltre partecipato a tavoli tecnici e conferenze dei servizi, raccogliendo e interpretando i dati utili a definire strategie di risanamento efficaci e sostenibili. La conferenza ha quindi messo in relazione il lavoro di misurazione e analisi con le scelte necessarie per intervenire sulle aree interessate."
+  },
+  {
+   "tipo": "immagine",
+   "alt": "Schema illustrato del sottosuolo con pozzi di monitoraggio e acque sotterranee.",
+   "didascalia": "Il monitoraggio delle acque sotterranee aiuta a seguire l’evoluzione delle contaminazioni.",
+   "file": "immagini/2026-11-29-bonifiche-e-acque-sotterranee-le-esperienze-del-friuli-venez-1.webp"
+  },
+  {
+   "tipo": "sottotitolo",
+   "testo": "Dalle miniere ai materiali di riporto"
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Tra le esperienze presentate figurano gli interventi di messa in sicurezza permanente dell’area mineraria di Cave di Predil. La messa in sicurezza permanente è un intervento che rende stabile nel tempo il contenimento di una situazione di contaminazione. Un altro approfondimento ha riguardato un metodo per la stima preliminare del rischio in campioni di suolo contaminati da mercurio, conseguenza dell’attività estrattiva della miniera di Idria."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "La conferenza ha trattato anche la gestione dei materiali di riporto nell’ambito dei siti contaminati. Le esperienze maturate in Friuli Venezia Giulia nel sito di interesse nazionale di Trieste hanno portato alla definizione di Linee Guida nazionali su questo tema. Un sito di interesse nazionale, indicato anche con la sigla SIN, è un’area inquinata oggetto di interventi di bonifica e di gestione coordinata."
+  },
+  {
+   "tipo": "sottotitolo",
+   "testo": "L’area di Trieste e la riqualificazione"
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Gli interventi conclusivi hanno affrontato la bonifica e la riqualificazione del SIN di Trieste. È stato descritto il ruolo della Regione nel coordinamento e nella certificazione delle opere previste dagli Accordi di Programma per la messa in sicurezza dell’area dell’ex-Ferriera di Servola. Sono state inoltre illustrate soluzioni e difficoltà affrontate tra il 2008 e il 2025 per risolvere le questioni ambientali nell’area di Trieste, sia per rendere sicure le aree sia per il loro utilizzo come zona di espansione del porto."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Secondo le esperienze descritte, il miglioramento della qualità ambientale nasce dalla collaborazione tra amministrazioni, enti tecnici, ricerca e sistema produttivo. L’area dell’ex-Ferriera di Servola viene indicata come un esempio concreto di come conoscenza, cooperazione istituzionale e chiarezza dei ruoli possano tradursi in risultati ambientali tangibili."
+  },
+  {
+   "tipo": "riquadro",
+   "titolo": "In breve",
+   "testo": "La conferenza di Trieste ha ripercorso attività svolte in Friuli Venezia Giulia su siti contaminati, acque sotterranee, miniere e aree industriali da riqualificare. Il filo comune è l’uso della conoscenza scientifica per orientare le decisioni pubbliche. Lo stesso approccio continua a essere applicato alle sfide delle sostanze emergenti, delle direttive europee e dei cambiamenti climatici. In chiusura, Anna Lutman ha riassunto il principio dell’incontro: “misurare, conoscere e condividere per decidere”."
+  }
+ ],
+ "parole": 605,
+ "minuti": 3,
+ "fonte": {
+  "nome": "SNPA · le Arpa d’Italia",
+  "titolo": "Dalle miniere al porto, dai contaminanti storici alle sostanze emergenti: conoscenza, monitoraggio e innovazione per le decisioni ambientali",
+  "url": "https://www.snpambiente.it/notizie/temi/suolo/bonifiche/dalle-miniere-al-porto-dai-contaminanti-storici-alle-sostanze-emergenti-conoscenza-monitoraggio-e-innovazione-per-le-decisioni-ambientali/?utm_source=rss&utm_medium=rss&utm_campaign=dalle-miniere-al-porto-dai-contaminanti-storici-alle-sostanze-emergenti-conoscenza-monitoraggio-e-innovazione-per-le-decisioni-ambientali",
+  "lingua": "it"
+ },
+ "generato": {
+  "testo": "gpt-5.6-terra",
+  "immagini": "gpt-image-2"
+ }
+}
