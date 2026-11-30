@@ -1,0 +1,76 @@
+{
+ "id": "2026-11-30-il-suolo-al-centro-del-progetto-soil-una-risorsa-per-le-alpi",
+ "data": "2026-11-30",
+ "scritto": "2026-11-30T19:10:18.021Z",
+ "titolo": "Il suolo al centro del progetto SOIL: una risorsa per le Alpi",
+ "sottotitolo": "A Quart un convegno dedicato al valore del suolo, tra resilienza climatica, biodiversità e gestione dell’acqua.",
+ "categoria": "Clima",
+ "copertina": "immagini/2026-11-30-il-suolo-al-centro-del-progetto-soil-una-risorsa-per-le-alpi-copertina.webp",
+ "copertinaAlt": "Illustrazione di un pendio alpino con una sezione del suolo e il movimento dell’acqua.",
+ "miniatura": "immagini/2026-11-30-il-suolo-al-centro-del-progetto-soil-una-risorsa-per-le-alpi-mini.webp",
+ "blocchi": [
+  {
+   "tipo": "paragrafo",
+   "testo": "Il suolo è una risorsa preziosa, ma spesso resta poco visibile a chi non ne conosce le funzioni. Eppure il suo ruolo riguarda aspetti molto concreti della vita nei territori alpini: la capacità di affrontare il cambiamento climatico, la qualità della vita, la gestione dell’acqua e la tutela della biodiversità. A questi temi è dedicato il progetto europeo Interreg SOIL: Our Invisible Ally, il cui nome può essere tradotto come “il suolo, il nostro alleato invisibile”."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Nell’ambito del progetto, il 3 dicembre 2026 si terrà a Quart, in Valle d’Aosta, un convegno organizzato in occasione della Giornata mondiale del suolo, celebrata il 5 dicembre. L’incontro propone di riportare l’attenzione su ciò che il suolo rende possibile e sui motivi per cui la sua valorizzazione è importante nelle Alpi."
+  },
+  {
+   "tipo": "sottotitolo",
+   "testo": "Una risorsa che svolge funzioni essenziali"
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "La fonte descrive il suolo come un elemento essenziale per la resilienza climatica. Con questa espressione si intende la capacità di un territorio di rispondere agli effetti del cambiamento climatico. Il suolo supporta inoltre servizi ecosistemici vitali: sono le funzioni e i benefici che gli ecosistemi offrono all’ambiente e alla vita delle persone."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Tra le funzioni richiamate dal progetto vi sono il contrasto alla perdita di biodiversità e la mitigazione degli effetti del cambiamento climatico. La biodiversità è la varietà della vita presente negli ecosistemi; contrastarne la perdita significa riconoscere che il suolo ha un ruolo anche in questo equilibrio. Mitigare, in questo contesto, significa contribuire a ridurre gli effetti del cambiamento climatico."
+  },
+  {
+   "tipo": "immagine",
+   "alt": "Schema illustrato di un suolo montano con acqua che entra nel terreno e acqua che scorre in superficie.",
+   "didascalia": "Il progetto richiama il ruolo del suolo nella gestione delle risorse idriche e nella prevenzione dello scorrimento superficiale.",
+   "file": "immagini/2026-11-30-il-suolo-al-centro-del-progetto-soil-una-risorsa-per-le-alpi-1.webp"
+  },
+  {
+   "tipo": "sottotitolo",
+   "testo": "Acqua e scorrimento superficiale"
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Un altro punto centrale è la gestione delle risorse idriche. Il suolo contribuisce a questa gestione e può aiutare a prevenire fenomeni di scorrimento superficiale, cioè il movimento dell’acqua sulla superficie del terreno. È un tema che collega direttamente il valore di una risorsa spesso trascurata alle condizioni del territorio e alla sua capacità di affrontare le conseguenze del cambiamento climatico."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Parlare di suolo significa quindi considerare insieme più elementi: acqua, biodiversità, clima e qualità della vita. Il progetto SOIL: Our Invisible Ally mette in evidenza proprio questo legame, invitando a riconoscere il suolo non come uno sfondo, ma come una risorsa che sostiene funzioni vitali. La sua apparente invisibilità ai meno esperti non coincide con una scarsa importanza."
+  },
+  {
+   "tipo": "sottotitolo",
+   "testo": "L’intervento sul consumo di suolo in Valle d’Aosta"
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Al convegno parteciperà Michele Munafò dell’ISPRA, con un intervento dedicato al consumo di suolo in Valle d’Aosta. Il tema si inserisce nel quadro più ampio proposto dall’incontro: valorizzare una risorsa essenziale per le Alpi e riflettere sulle sue molteplici funzioni, dalla gestione dell’acqua al contrasto della perdita di biodiversità, fino alla mitigazione degli effetti del cambiamento climatico."
+  },
+  {
+   "tipo": "riquadro",
+   "titolo": "In breve",
+   "testo": "Il 3 dicembre 2026, a Quart, si terrà un convegno del progetto europeo Interreg SOIL: Our Invisible Ally, in occasione della Giornata mondiale del suolo del 5 dicembre. L’incontro sarà dedicato al valore del suolo nelle Alpi, alla resilienza climatica, alla biodiversità, alla gestione dell’acqua e alla prevenzione dello scorrimento superficiale."
+  }
+ ],
+ "parole": 486,
+ "minuti": 2,
+ "fonte": {
+  "nome": "ISPRA",
+  "titolo": "Il World Soil Day e il Progetto SOIL: OurInvInsibleAlly",
+  "url": "https://www.isprambiente.gov.it/it/news/il-world-soil-day-e-il-progetto-soil-ourinvinsibleally",
+  "lingua": "it"
+ },
+ "generato": {
+  "testo": "gpt-5.6-terra",
+  "immagini": "gpt-image-2"
+ }
+}

@@ -1,6 +1,20 @@
 {
- "aggiornato": "2026-11-29T07:22:13.495Z",
+ "aggiornato": "2026-11-30T19:10:18.022Z",
  "articoli": [
+  {
+   "id": "2026-11-30-il-suolo-al-centro-del-progetto-soil-una-risorsa-per-le-alpi",
+   "data": "2026-11-30",
+   "titolo": "Il suolo al centro del progetto SOIL: una risorsa per le Alpi",
+   "sottotitolo": "A Quart un convegno dedicato al valore del suolo, tra resilienza climatica, biodiversità e gestione dell’acqua.",
+   "categoria": "Clima",
+   "minuti": 2,
+   "copertina": "immagini/2026-11-30-il-suolo-al-centro-del-progetto-soil-una-risorsa-per-le-alpi-copertina.webp",
+   "miniatura": "immagini/2026-11-30-il-suolo-al-centro-del-progetto-soil-una-risorsa-per-le-alpi-mini.webp",
+   "fonte": "ISPRA",
+   "fonteUrl": "https://www.isprambiente.gov.it/it/news/il-world-soil-day-e-il-progetto-soil-ourinvinsibleally",
+   "fonteTitolo": "Il World Soil Day e il Progetto SOIL: OurInvInsibleAlly",
+   "file": "articoli/2026-11-30-il-suolo-al-centro-del-progetto-soil-una-risorsa-per-le-alpi.json"
+  },
   {
    "id": "2026-11-29-bonifiche-e-acque-sotterranee-le-esperienze-del-friuli-venez",
    "data": "2026-11-29",
