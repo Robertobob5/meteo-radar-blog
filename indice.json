@@ -1,6 +1,20 @@
 {
- "aggiornato": "2026-11-30T19:10:18.022Z",
+ "aggiornato": "2026-12-01T07:21:49.380Z",
  "articoli": [
+  {
+   "id": "2026-12-01-ritardare-gli-impegni-climatici-aumenta-i-costi-e-allontana-",
+   "data": "2026-12-01",
+   "titolo": "Ritardare gli impegni climatici aumenta i costi e allontana gli obiettivi europei al 2040",
+   "sottotitolo": "Il progetto PRISMA analizza gli effetti dei rinvii nelle politiche climatiche e le strategie per adattamento, riduzione delle emissioni e resilienza.",
+   "categoria": "Clima",
+   "minuti": 3,
+   "copertina": "immagini/2026-12-01-ritardare-gli-impegni-climatici-aumenta-i-costi-e-allontana--copertina.webp",
+   "miniatura": "immagini/2026-12-01-ritardare-gli-impegni-climatici-aumenta-i-costi-e-allontana--mini.webp",
+   "fonte": "CMCC",
+   "fonteUrl": "https://www.cmcc.it/article/europes-climate-future-between-risk-resilience-and-the-path-to-2040",
+   "fonteTitolo": "Europe’s climate future, between risk, resilience and the path to 2040",
+   "file": "articoli/2026-12-01-ritardare-gli-impegni-climatici-aumenta-i-costi-e-allontana-.json"
+  },
   {
    "id": "2026-11-30-il-suolo-al-centro-del-progetto-soil-una-risorsa-per-le-alpi",
    "data": "2026-11-30",
