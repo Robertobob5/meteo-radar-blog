@@ -1,6 +1,20 @@
 {
- "aggiornato": "2026-12-01T07:21:49.380Z",
+ "aggiornato": "2026-12-02T07:21:50.102Z",
  "articoli": [
+  {
+   "id": "2026-12-02-neve-valanghe-e-ghiacciai-al-forte-di-bard-una-giornata-su-r",
+   "data": "2026-12-02",
+   "titolo": "Neve, valanghe e ghiacciai: al Forte di Bard una giornata su ricerca e monitoraggio",
+   "sottotitolo": "L’iniziativa riunisce il rendiconto della stagione invernale in Valle d’Aosta e Piemonte e le ricerche sulla criosfera valdostana.",
+   "categoria": "Clima",
+   "minuti": 3,
+   "copertina": "immagini/2026-12-02-neve-valanghe-e-ghiacciai-al-forte-di-bard-una-giornata-su-r-copertina.webp",
+   "miniatura": "immagini/2026-12-02-neve-valanghe-e-ghiacciai-al-forte-di-bard-una-giornata-su-r-mini.webp",
+   "fonte": "SNPA · le Arpa d’Italia",
+   "fonteUrl": "https://www.snpambiente.it/notizie/temi/montagna/neve-valanghe-e-ghiacciai-una-giornata-dedicata-alla-ricerca-e-al-monitoraggio-della-montagna/?utm_source=rss&utm_medium=rss&utm_campaign=neve-valanghe-e-ghiacciai-una-giornata-dedicata-alla-ricerca-e-al-monitoraggio-della-montagna",
+   "fonteTitolo": "Neve, valanghe e ghiacciai: una giornata dedicata alla ricerca e al monitoraggio della montagna",
+   "file": "articoli/2026-12-02-neve-valanghe-e-ghiacciai-al-forte-di-bard-una-giornata-su-r.json"
+  },
   {
    "id": "2026-12-01-ritardare-gli-impegni-climatici-aumenta-i-costi-e-allontana-",
    "data": "2026-12-01",
