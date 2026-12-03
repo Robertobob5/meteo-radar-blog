@@ -1,6 +1,20 @@
 {
- "aggiornato": "2026-12-02T07:21:50.102Z",
+ "aggiornato": "2026-12-03T07:16:07.676Z",
  "articoli": [
+  {
+   "id": "2026-12-03-il-cnr-irea-ricorda-giorgio-franceschetti-tra-elettromagneti",
+   "data": "2026-12-03",
+   "titolo": "Il Cnr-Irea ricorda Giorgio Franceschetti, tra elettromagnetismo e osservazione della Terra",
+   "sottotitolo": "La scomparsa dello scienziato che ha contribuito alla nascita dell’Irea e allo sviluppo del telerilevamento radar.",
+   "categoria": "Ricerca",
+   "minuti": 3,
+   "copertina": "immagini/2026-12-03-il-cnr-irea-ricorda-giorgio-franceschetti-tra-elettromagneti-copertina.webp",
+   "miniatura": "immagini/2026-12-03-il-cnr-irea-ricorda-giorgio-franceschetti-tra-elettromagneti-mini.webp",
+   "fonte": "CNR",
+   "fonteUrl": "https://www.cnr.it/it/news/14869/il-cnr-irea-ricorda-il-professor-giorgio-franceschetti",
+   "fonteTitolo": "Il Cnr-Irea ricorda il professor Giorgio Franceschetti",
+   "file": "articoli/2026-12-03-il-cnr-irea-ricorda-giorgio-franceschetti-tra-elettromagneti.json"
+  },
   {
    "id": "2026-12-02-neve-valanghe-e-ghiacciai-al-forte-di-bard-una-giornata-su-r",
    "data": "2026-12-02",
