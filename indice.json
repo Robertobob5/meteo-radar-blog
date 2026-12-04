@@ -1,6 +1,20 @@
 {
- "aggiornato": "2026-12-03T07:16:07.676Z",
+ "aggiornato": "2026-12-04T07:22:06.514Z",
  "articoli": [
+  {
+   "id": "2026-12-04-una-tempesta-eccezionalmente-umida-colpisce-la-california-me",
+   "data": "2026-12-04",
+   "titolo": "Una tempesta eccezionalmente umida colpisce la California meridionale",
+   "sottotitolo": "Piogge torrenziali, vento e temporali hanno interessato coste, montagne e deserti, con allagamenti e colate di fango.",
+   "categoria": "Atmosfera",
+   "minuti": 3,
+   "copertina": "immagini/2026-12-04-una-tempesta-eccezionalmente-umida-colpisce-la-california-me-copertina.webp",
+   "miniatura": "immagini/2026-12-04-una-tempesta-eccezionalmente-umida-colpisce-la-california-me-mini.webp",
+   "fonte": "NASA Science",
+   "fonteUrl": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/",
+   "fonteTitolo": "Major Storm Soaks Southern California",
+   "file": "articoli/2026-12-04-una-tempesta-eccezionalmente-umida-colpisce-la-california-me.json"
+  },
   {
    "id": "2026-12-03-il-cnr-irea-ricorda-giorgio-franceschetti-tra-elettromagneti",
    "data": "2026-12-03",
@@ -1669,6 +1683,15 @@
    "fonteTitolo": "Incontro Tematico: monitoraggio dei rifiuti fluviali metodi, strategie e sfide",
    "quando": "2026-11-29T07:21:21.978Z",
    "perche": "stessa storia di 2026-11-18-pulizia-e-monitoraggio-dei-rifiuti-sulle-sponde-del-reno-a-b"
+  },
+  {
+   "id": "2026-12-04-il-sistema-noaa-che-usa-i-satelliti-per-individuare-gli-ince",
+   "data": "2026-12-04",
+   "titolo": "Il sistema NOAA che usa i satelliti per individuare gli incendi più rapidamente",
+   "fonteUrl": "https://www.noaa.gov/news-release/noaa-advances-future-of-fire-detection",
+   "fonteTitolo": "NOAA advances the future of fire detection",
+   "quando": "2026-12-04T07:21:18.442Z",
+   "perche": "stessa storia di 2026-11-06-noaa-avvia-il-nuovo-sistema-di-previsioni-rapide-rrfs"
   }
  ]
 }

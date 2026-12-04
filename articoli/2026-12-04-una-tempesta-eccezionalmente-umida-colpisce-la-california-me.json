@@ -1,0 +1,80 @@
+{
+ "id": "2026-12-04-una-tempesta-eccezionalmente-umida-colpisce-la-california-me",
+ "data": "2026-12-04",
+ "scritto": "2026-12-04T07:22:06.514Z",
+ "titolo": "Una tempesta eccezionalmente umida colpisce la California meridionale",
+ "sottotitolo": "Piogge torrenziali, vento e temporali hanno interessato coste, montagne e deserti, con allagamenti e colate di fango.",
+ "categoria": "Atmosfera",
+ "copertina": "immagini/2026-12-04-una-tempesta-eccezionalmente-umida-colpisce-la-california-me-copertina.webp",
+ "copertinaAlt": "Una vasta tempesta sull'oceano Pacifico porta piogge intense verso la California meridionale.",
+ "miniatura": "immagini/2026-12-04-una-tempesta-eccezionalmente-umida-colpisce-la-california-me-mini.webp",
+ "blocchi": [
+  {
+   "tipo": "paragrafo",
+   "testo": "Il 1° dicembre 2026 una potente tempesta ha investito la California meridionale con piogge torrenziali, vento forte e temporali. Il sistema ha colpito le aree costiere da Santa Barbara verso sud, attraversando Los Angeles e San Diego fino alla parte settentrionale della Bassa California. I suoi effetti si sono però spinti anche verso l'interno, raggiungendo regioni montuose e desertiche."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "A rendere notevole l'evento sono stati una massa d'aria estremamente umida, una pressione atmosferica eccezionalmente bassa e tassi di pioggia molto elevati. In alcune località è caduta in poche ore una quantità di pioggia equivalente a quella di diversi mesi. Allagamenti pericolosi e colate di detriti sono stati diffusi nell'area interessata."
+  },
+  {
+   "tipo": "sottotitolo",
+   "testo": "L'acqua nell'atmosfera vista da NASA"
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Un'animazione del NASA Earth Observatory mostra il vapore acqueo precipitabile totale sull'oceano Pacifico orientale e sul Nord America occidentale, dalle 00:30 del 29 novembre alle 02:30 del 2 dicembre, in Tempo Universale. Il vapore acqueo precipitabile indica quanta acqua contiene una colonna d'aria se tutto il vapore in essa presente condensasse, cioè diventasse acqua liquida. Nell'animazione, le zone verdi corrispondono alle quantità più alte di umidità."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "I dati derivano da GEOS, il Goddard Earth Observing System della NASA: un sistema che usa osservazioni satellitari e modelli dei processi fisici per approssimare ciò che avviene nell'atmosfera. All'inizio della sequenza compare un fiume atmosferico, una fascia di aria ricca di umidità, diretta verso la costa della California settentrionale."
+  },
+  {
+   "tipo": "immagine",
+   "alt": "Schema dell'umidità atmosferica sul Pacifico orientale e sull'ovest del Nord America.",
+   "didascalia": "L'animazione NASA segue il vapore acqueo precipitabile prima e durante il passaggio della tempesta.",
+   "file": "immagini/2026-12-04-una-tempesta-eccezionalmente-umida-colpisce-la-california-me-1.webp"
+  },
+  {
+   "tipo": "sottotitolo",
+   "testo": "Dall'oceano alla costa"
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Dopo il passaggio del fiume atmosferico, la corrente a getto si è incurvata verso sud e ha guidato verso la California meridionale un sistema di bassa pressione in sviluppo sul Pacifico. La corrente a getto è una fascia di venti molto forti alle alte quote dell'atmosfera. Avvicinandosi alla costa, la bassa pressione si è intensificata interagendo sia con l'umidità residua del fiume atmosferico sia con temperature della superficie del mare calde da record."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Il Servizio meteorologico nazionale degli Stati Uniti aveva previsto che la pressione al livello del mare nella California meridionale potesse avvicinarsi o scendere sotto minimi record per l'inizio di dicembre: un segnale della forza del sistema. Anche il vapore acqueo precipitabile risultava eccezionalmente alto per il periodo dell'anno. L'aria molto umida e instabile ha favorito intensità di pioggia comprese fra 1 e 2 pollici all'ora, cioè fra 2,5 e 5 centimetri, e localmente superiori."
+  },
+  {
+   "tipo": "sottotitolo",
+   "testo": "Accumuli, record e conseguenze"
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Gli accumuli sono stati notevoli e in alcuni casi da record. Il valore più alto dell'evento, 10,37 pollici, pari a 26,34 centimetri, è stato misurato a Thousand Oaks, nella contea di Ventura. Numerose località hanno superato i record di pioggia del 1° dicembre. Long Beach ha registrato 4,06 pollici, ovvero 10,3 centimetri, mentre Lancaster, ai margini del deserto del Mojave, ha ricevuto 4,67 pollici, pari a 11,9 centimetri: entrambe hanno segnato nuovi record giornalieri assoluti."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Nella Valle della Morte si è verificata la terza giornata più piovosa mai registrata e durante la tempesta è caduto quasi l'80% della precipitazione annua normale del luogo. Il maltempo ha provocato rapidi innalzamenti dei fiumi, strade sommerse, frane di rocce e fango e alberi abbattuti. Le condizioni rischiose hanno reso necessari soccorsi in acqua, chiusure di scuole e cancellazioni di voli in tutta la regione."
+  },
+  {
+   "tipo": "riquadro",
+   "titolo": "In breve",
+   "testo": "La tempesta ha unito una bassa pressione molto intensa, aria eccezionalmente umida e temperature marine calde da record. Entro la mattina del 2 dicembre la pioggia stava diminuendo e gli avvisi per inondazioni improvvise e maltempo intenso nella California meridionale erano stati revocati. Il sistema si è poi spostato sul sud-ovest desertico, portando pioggia e allagamenti nel Nevada meridionale e in Arizona."
+  }
+ ],
+ "parole": 588,
+ "minuti": 3,
+ "fonte": {
+  "nome": "NASA Science",
+  "titolo": "Major Storm Soaks Southern California",
+  "url": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/",
+  "lingua": "en"
+ },
+ "generato": {
+  "testo": "gpt-5.6-terra",
+  "immagini": "gpt-image-2"
+ }
+}
