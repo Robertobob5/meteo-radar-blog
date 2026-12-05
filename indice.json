@@ -1,6 +1,20 @@
 {
- "aggiornato": "2026-12-04T07:22:06.514Z",
+ "aggiornato": "2026-12-05T07:21:49.594Z",
  "articoli": [
+  {
+   "id": "2026-12-05-fotografie-storiche-e-modelli-3d-per-misurare-i-cambiamenti-",
+   "data": "2026-12-05",
+   "titolo": "Fotografie storiche e modelli 3D per misurare i cambiamenti dei luoghi",
+   "sottotitolo": "Una metodologia INGV collega immagini d’archivio e rilievi moderni per studiare edifici, paesaggi e condizioni ambientali del passato.",
+   "categoria": "Ricerca",
+   "minuti": 4,
+   "copertina": "immagini/2026-12-05-fotografie-storiche-e-modelli-3d-per-misurare-i-cambiamenti--copertina.webp",
+   "miniatura": "immagini/2026-12-05-fotografie-storiche-e-modelli-3d-per-misurare-i-cambiamenti--mini.webp",
+   "fonte": "INGV Ambiente",
+   "fonteUrl": "https://ingvambiente.com/2026/12/04/fotografie-storiche-modelli-3d/",
+   "fonteTitolo": "Quando le fotografie del passato diventano strumenti di ricerca",
+   "file": "articoli/2026-12-05-fotografie-storiche-e-modelli-3d-per-misurare-i-cambiamenti-.json"
+  },
   {
    "id": "2026-12-04-una-tempesta-eccezionalmente-umida-colpisce-la-california-me",
    "data": "2026-12-04",

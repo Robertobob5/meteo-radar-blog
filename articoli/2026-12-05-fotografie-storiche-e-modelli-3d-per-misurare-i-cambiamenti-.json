@@ -1,0 +1,96 @@
+{
+ "id": "2026-12-05-fotografie-storiche-e-modelli-3d-per-misurare-i-cambiamenti-",
+ "data": "2026-12-05",
+ "scritto": "2026-12-05T07:21:49.594Z",
+ "titolo": "Fotografie storiche e modelli 3D per misurare i cambiamenti dei luoghi",
+ "sottotitolo": "Una metodologia INGV collega immagini d’archivio e rilievi moderni per studiare edifici, paesaggi e condizioni ambientali del passato.",
+ "categoria": "Ricerca",
+ "copertina": "immagini/2026-12-05-fotografie-storiche-e-modelli-3d-per-misurare-i-cambiamenti--copertina.webp",
+ "copertinaAlt": "Un canale con edifici storici rappresentato insieme a un modello tridimensionale a punti.",
+ "miniatura": "immagini/2026-12-05-fotografie-storiche-e-modelli-3d-per-misurare-i-cambiamenti--mini.webp",
+ "blocchi": [
+  {
+   "tipo": "paragrafo",
+   "testo": "Fotografie, cartoline e immagini d’archivio non mostrano soltanto l’aspetto passato di città, edifici e paesaggi. Possono conservare tracce delle trasformazioni del territorio, delle modifiche delle coste e di eventi che hanno cambiato luoghi e strutture. Il loro valore diventa particolarmente importante quando si vogliono studiare epoche per cui non esistono misurazioni strumentali, rilievi dettagliati o altre osservazioni scientifiche."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Usare queste immagini per ricavare informazioni quantitative, però, non è immediato. Una fotografia restituisce ciò che era visibile in un preciso momento, ma non indica necessariamente le dimensioni reali degli oggetti o la loro posizione nello spazio. Spesso non sono note nemmeno le caratteristiche della fotocamera, il punto esatto dello scatto o le eventuali deformazioni introdotte dal supporto fotografico. Per questo confrontare una fotografia antica con le misure raccolte oggi richiede un metodo capace di collegare le due rappresentazioni in modo verificabile."
+  },
+  {
+   "tipo": "sottotitolo",
+   "testo": "Dal rilievo moderno all’immagine d’archivio"
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "La metodologia sviluppata nell’ambito della ricerca INGV mette in relazione fotografie storiche e modelli tridimensionali moderni. Questi ultimi possono essere ottenuti con la fotogrammetria, una tecnica che ricostruisce forme e superfici a partire da fotografie, oppure con il laser scanning, un rilievo che acquisisce molti punti nello spazio. I modelli possono essere formati da milioni di punti, ciascuno associato a una posizione precisa: nel loro insieme descrivono geometria, forme, dimensioni e caratteristiche dell’oggetto rilevato."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Il collegamento parte da elementi riconoscibili sia nella fotografia sia nel modello 3D: per esempio angoli delle finestre, cornicioni o altre parti architettoniche rimaste invariate. Questi riferimenti consentono di allineare l’immagine storica a una vista del modello tridimensionale. Le informazioni visive contenute nella fotografia possono così essere trasferite sui punti del modello attuale, mantenendo un legame controllabile con la geometria misurata oggi."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Il procedimento è chiamato texturizzazione: in questo caso, è l’applicazione delle informazioni visive di un’immagine alla superficie o ai punti di un modello 3D. Il metodo non si limita a produrre una sovrapposizione che sembri corretta. Include infatti un controllo degli errori di allineamento, utile per stimare quanto siano affidabili confronti e analisi quantitative."
+  },
+  {
+   "tipo": "immagine",
+   "alt": "Una fotografia storica e un modello tridimensionale di edifici lungo un canale messi in corrispondenza.",
+   "didascalia": "Elementi architettonici riconoscibili permettono di allineare un’immagine storica con un rilievo tridimensionale contemporaneo.",
+   "file": "immagini/2026-12-05-fotografie-storiche-e-modelli-3d-per-misurare-i-cambiamenti--1.webp"
+  },
+  {
+   "tipo": "sottotitolo",
+   "testo": "Historica, tra calcoli automatici e controllo umano"
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Per applicare la procedura è stato sviluppato Historica, un codice informatico che unisce elaborazioni automatiche e scelte guidate dall’operatore. Il software svolge i calcoli, mentre chi usa lo strumento seleziona i riferimenti corrispondenti nelle due rappresentazioni e verifica il risultato. L’algoritmo considera la proiezione del modello 3D su un piano come uno scatto fotografico e trasforma l’immagine storica su quella attuale mediante una trasformazione affine, cioè un’operazione geometrica che consente di adattare posizione, orientamento e proporzioni dell’immagine."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "La procedura comprende strumenti per valutare la qualità delle immagini e misurare gli scarti tra i punti scelti per l’allineamento. Questi controlli servono a individuare le corrispondenze meno affidabili e a capire quando sia necessario rivedere le scelte effettuate. L’obiettivo non è attribuire alle vecchie fotografie dati che non possiedono, ma recuperare le informazioni che hanno conservato e rapportarle alle misure disponibili nel presente."
+  },
+  {
+   "tipo": "sottotitolo",
+   "testo": "Il caso del porto canale di Cesenatico"
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Un’applicazione della metodologia riguarda il porto canale di Cesenatico. In una fotografia datata tra la fine dell’Ottocento e i primi anni del Novecento sono riconoscibili gli edifici affacciati sul canale, le murature delle banchine e le tracce lasciate dall’acqua sulle superfici. Questi elementi sono stati messi a confronto con un modello tridimensionale contemporaneo ottenuto da un rilievo fotogrammetrico eseguito nel 2023."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Le strutture architettoniche presenti in entrambe le epoche hanno fornito riferimenti comuni. Ciò ha permesso di trasferire sul modello moderno le informazioni relative alla posizione dell’acqua osservata nella fotografia storica. L’analisi ha stimato una differenza altimetrica di circa 1,8 metri fra il livello marino ricostruito per l’inizio del Novecento e quello osservato nel rilievo contemporaneo."
+  },
+  {
+   "tipo": "riquadro",
+   "titolo": "Un risultato da interpretare con prudenza",
+   "testo": "La differenza osservata nel porto canale non è una misura diretta dell’innalzamento medio del mare nell’ultimo secolo. Il livello dell’acqua è infatti influenzato dalle oscillazioni di marea e dalle condizioni meteorologiche, fattori che introducono incertezze significative nella ricostruzione. Il caso mostra soprattutto che, se elaborate e confrontate con rilievi moderni, le immagini storiche possono offrire informazioni quantitative sulle condizioni ambientali del passato."
+  },
+  {
+   "tipo": "sottotitolo",
+   "testo": "Anche immagini diverse dalle fotografie tradizionali"
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "La procedura è stata sperimentata anche con un’immagine termografica della facciata di Corte Isolani, a Bologna. La termografia è una rappresentazione visiva legata alle temperature delle superfici. In questo test la rappresentazione a colori dell’immagine è stata trasferita su un modello tridimensionale della facciata. Non essendo disponibili i dati radiometrici originali, non sono stati ricostruiti valori di temperatura: sono state trasferite soltanto le informazioni visive dell’immagine."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "La ricerca fa parte del progetto TEXANI, dedicato alla texturizzazione di immagini antiche. Fra gli obiettivi futuri è previsto lo sviluppo di un software gratuito e open-source, cioè con codice accessibile e utilizzabile liberamente, dotato di un’interfaccia intuitiva anche per utenti non specialisti. La prospettiva è trasformare gli archivi visivi in una risorsa non solo per osservare com’era un luogo, ma anche per studiare come è cambiato."
+  }
+ ],
+ "parole": 807,
+ "minuti": 4,
+ "fonte": {
+  "nome": "INGV Ambiente",
+  "titolo": "Quando le fotografie del passato diventano strumenti di ricerca",
+  "url": "https://ingvambiente.com/2026/12/04/fotografie-storiche-modelli-3d/",
+  "lingua": "it"
+ },
+ "generato": {
+  "testo": "gpt-5.6-terra",
+  "immagini": "gpt-image-2"
+ }
+}
