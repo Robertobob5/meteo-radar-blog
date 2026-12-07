@@ -1,6 +1,20 @@
 {
- "aggiornato": "2026-12-05T07:21:49.594Z",
+ "aggiornato": "2026-12-07T07:21:25.851Z",
  "articoli": [
+  {
+   "id": "2026-12-07-incendio-ad-argenta-arpae-avvia-i-controlli-sulla-qualita-de",
+   "data": "2026-12-07",
+   "titolo": "Incendio ad Argenta, Arpae avvia i controlli sulla qualità dell’aria",
+   "sottotitolo": "Dopo il rogo in un’azienda di recupero rifiuti, sono state effettuate misure dirette e avviati campionamenti per diversi inquinanti.",
+   "categoria": "Aria",
+   "minuti": 2,
+   "copertina": "immagini/2026-12-07-incendio-ad-argenta-arpae-avvia-i-controlli-sulla-qualita-de-copertina.webp",
+   "miniatura": "immagini/2026-12-07-incendio-ad-argenta-arpae-avvia-i-controlli-sulla-qualita-de-mini.webp",
+   "fonte": "Arpae Emilia-Romagna",
+   "fonteUrl": "https://www.arpae.it/it/notizie/incendio-in-un2019azienda-di-recupero-rifiuti-ad-argenta-fe",
+   "fonteTitolo": "Incendio in un’azienda di recupero rifiuti ad Argenta (FE)",
+   "file": "articoli/2026-12-07-incendio-ad-argenta-arpae-avvia-i-controlli-sulla-qualita-de.json"
+  },
   {
    "id": "2026-12-05-fotografie-storiche-e-modelli-3d-per-misurare-i-cambiamenti-",
    "data": "2026-12-05",

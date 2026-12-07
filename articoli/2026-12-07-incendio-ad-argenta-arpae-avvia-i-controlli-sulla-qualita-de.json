@@ -1,0 +1,70 @@
+{
+ "id": "2026-12-07-incendio-ad-argenta-arpae-avvia-i-controlli-sulla-qualita-de",
+ "data": "2026-12-07",
+ "scritto": "2026-12-07T07:21:25.851Z",
+ "titolo": "Incendio ad Argenta, Arpae avvia i controlli sulla qualità dell’aria",
+ "sottotitolo": "Dopo il rogo in un’azienda di recupero rifiuti, sono state effettuate misure dirette e avviati campionamenti per diversi inquinanti.",
+ "categoria": "Aria",
+ "copertina": "immagini/2026-12-07-incendio-ad-argenta-arpae-avvia-i-controlli-sulla-qualita-de-copertina.webp",
+ "copertinaAlt": "Illustrazione di un piazzale industriale in fiamme con strumenti di monitoraggio dell’aria all’esterno.",
+ "miniatura": "immagini/2026-12-07-incendio-ad-argenta-arpae-avvia-i-controlli-sulla-qualita-de-mini.webp",
+ "blocchi": [
+  {
+   "tipo": "paragrafo",
+   "testo": "Nella notte tra sabato 5 e domenica 6 dicembre, un incendio è divampato intorno all’una presso Argeco, azienda situata in via Nicolò Copernico ad Argenta, in provincia di Ferrara. La ditta svolge attività di recupero di rifiuti non pericolosi provenienti dalla raccolta differenziata nel territorio comunale. Su richiesta dei Vigili del fuoco di Ferrara, il servizio di Pronta disponibilità di Arpae è intervenuto per valutare le possibili ricadute ambientali dell’evento."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "All’arrivo dei tecnici dell’Agenzia, l’incendio era ancora in corso. Le fiamme interessavano il piazzale destinato al ricevimento e allo stoccaggio dei materiali, dove erano presenti circa 700 tonnellate di materiale. Il fuoco lambiva la recinzione perimetrale dell’area dello stabilimento, mentre la colonna di fumo era visibile da lontano."
+  },
+  {
+   "tipo": "sottotitolo",
+   "testo": "Materiali stoccati e prime verifiche"
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Secondo le informazioni raccolte durante l’intervento, il rogo ha coinvolto spazi esterni dedicati allo stoccaggio di materiali vari, fra cui plastica. Dopo avere verificato le condizioni del luogo, Arpae e Ausl hanno concordato l’avvio delle misure sulla qualità dell’aria sia vicino al perimetro esterno dell’azienda sia in alcuni punti prossimi ad Argenta."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Per queste prime verifiche è stata usata strumentazione a lettura diretta, cioè apparecchi che consentono di ottenere misure direttamente sul posto. Le rilevazioni sono state effettuate ad altezza d’uomo. I dati iniziali hanno mostrato valori molto bassi per i composti organici volatili, indicati con la sigla Cov, e valori inferiori ai limiti di rilevabilità per gli altri inquinanti misurati. Il limite di rilevabilità è il livello sotto il quale uno strumento non riesce a distinguere una sostanza con la propria misura."
+  },
+  {
+   "tipo": "sottotitolo",
+   "testo": "Campionamenti in corso nel centro abitato"
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "I controlli non si fermano alle misure immediate. Sempre in accordo con Ausl, i tecnici Arpae hanno collocato campionatori passivi nei pressi del centro abitato di Argenta per misurare aldeidi e Cov. I campionatori passivi sono dispositivi che raccolgono le sostanze presenti nell’aria senza una lettura immediata sul posto: il materiale raccolto viene poi analizzato."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "In mattinata è stato inoltre posizionato un campionatore ad alto volume per verificare la presenza di diossine, furani e Pcb. Si tratta delle sostanze oggetto di questa ulteriore fase di monitoraggio. I risultati delle misure sull’aria saranno comunicati da Arpae non appena disponibili."
+  },
+  {
+   "tipo": "sottotitolo",
+   "testo": "Attenzione anche alle acque e ai rifiuti dopo il rogo"
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Nel corso dell’intervento Arpae ha anche verificato la gestione delle acque utilizzate per lo spegnimento dell’incendio. Al termine della fase emergenziale, l’Agenzia provvederà inoltre a controllare che la gestione dei rifiuti prodotti dalla combustione avvenga nel rispetto delle norme."
+  },
+  {
+   "tipo": "riquadro",
+   "titolo": "In breve",
+   "testo": "L’incendio ha interessato il piazzale esterno di un’azienda di recupero di rifiuti non pericolosi ad Argenta. Le prime misure dirette hanno rilevato valori molto bassi di Cov e valori sotto i limiti di rilevabilità per gli altri inquinanti misurati. Sono in corso campionamenti per aldeidi, Cov, diossine, furani e Pcb; i risultati saranno resi noti quando disponibili."
+  }
+ ],
+ "parole": 466,
+ "minuti": 2,
+ "fonte": {
+  "nome": "Arpae Emilia-Romagna",
+  "titolo": "Incendio in un’azienda di recupero rifiuti ad Argenta (FE)",
+  "url": "https://www.arpae.it/it/notizie/incendio-in-un2019azienda-di-recupero-rifiuti-ad-argenta-fe",
+  "lingua": "it"
+ },
+ "generato": {
+  "testo": "gpt-5.6-terra",
+  "immagini": "gpt-image-2"
+ }
+}
