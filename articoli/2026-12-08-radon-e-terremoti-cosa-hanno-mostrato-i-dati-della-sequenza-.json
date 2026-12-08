@@ -1,0 +1,100 @@
+{
+ "id": "2026-12-08-radon-e-terremoti-cosa-hanno-mostrato-i-dati-della-sequenza-",
+ "data": "2026-12-08",
+ "scritto": "2026-12-08T07:22:07.400Z",
+ "titolo": "Radon e terremoti: cosa hanno mostrato i dati della sequenza del 2016-2017",
+ "sottotitolo": "Due stazioni di monitoraggio hanno registrato anomalie del gas prima della scossa più forte, ma l’effetto del meteo rende ancora complessa ogni applicazione predittiva.",
+ "categoria": "Terremoti",
+ "copertina": "immagini/2026-12-08-radon-e-terremoti-cosa-hanno-mostrato-i-dati-della-sequenza--copertina.webp",
+ "copertinaAlt": "Illustrazione del radon che risale dal sottosuolo attraverso fratture nelle rocce verso due strumenti di monitoraggio.",
+ "miniatura": "immagini/2026-12-08-radon-e-terremoti-cosa-hanno-mostrato-i-dati-della-sequenza--mini.webp",
+ "blocchi": [
+  {
+   "tipo": "paragrafo",
+   "testo": "Un gas liberato dalle rocce può aiutare a osservare i processi che precedono un forte terremoto? La sequenza sismica che ha interessato l’Italia centrale tra il 2016 e il 2017 ha offerto un’occasione di studio rara: per la prima volta erano disponibili serie temporali continue, cioè registrazioni raccolte senza interruzioni nel tempo, delle emissioni di radon in area epicentrale."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Il radon è un gas naturale radioattivo. Si origina dal decadimento radioattivo naturale di elementi presenti in tracce nei minerali del suolo e delle rocce, in particolare quelle magmatiche e vulcaniche, oltre che nei materiali da costruzione che ne derivano. Proprio perché radioattivo, può essere rilevato anche quando è presente in quantità minime. È inoltre un gas nobile, quindi non reagisce con rocce, suolo o acqua: le sue variazioni possono riflettere soprattutto i processi fisici che ne regolano il movimento nel sottosuolo."
+  },
+  {
+   "tipo": "sottotitolo",
+   "testo": "Perché il radon è osservato nel sottosuolo"
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Il radon ha un tempo di dimezzamento di 3,82 giorni: è il tempo necessario perché metà degli atomi di un isotopo radioattivo decada in un altro elemento. Questa caratteristica gli permette di raggiungere la superficie prima di decadere, ma senza accumularsi a lungo. Per questo può diventare un indicatore di cambiamenti recenti e rapidi."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Esperimenti di laboratorio hanno mostrato una correlazione fra lo stress delle rocce prima di una rottura sismica e le variazioni delle emissioni di radon. Nella fase di dilatanza, cioè quando nella roccia si aprono microfratture e si riorganizzano i pori, aumentano volume e permeabilità. Il gas può così fuoriuscire più facilmente dai minerali e risalire verso il suolo, modificando le concentrazioni misurate in superficie."
+  },
+  {
+   "tipo": "immagine",
+   "alt": "Schema di rocce con microfratture che favoriscono la risalita del radon.",
+   "didascalia": "L’apertura di microfratture e la modifica dei pori nelle rocce possono facilitare la migrazione del radon verso la superficie.",
+   "file": "immagini/2026-12-08-radon-e-terremoti-cosa-hanno-mostrato-i-dati-della-sequenza--1.webp"
+  },
+  {
+   "tipo": "sottotitolo",
+   "testo": "Le due stazioni vicine alla sequenza"
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "La sequenza di Amatrice-Visso-Norcia ha colpito il centro Italia dall’agosto del 2016 all’inizio del 2017. Il terremoto del 30 ottobre 2016, di magnitudo momento Mw 6.5, è stato l’evento più forte della sequenza. La magnitudo momento è una misura legata all’energia rilasciata da un terremoto. L’intera sequenza ha causato oltre 300 vittime e danni stimati in più di 23 miliardi di euro."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Già dal 2010, a circa 11 chilometri dall’epicentro del primo evento del 24 agosto 2016, era attiva la stazione CTTR. Fa parte della rete IRON dell’INGV, una rete permanente dedicata al monitoraggio continuo e a lungo termine del radon nel suolo su scala regionale. Una seconda stazione, NRCA, era stata installata a Norcia il giorno successivo alla prima scossa. La disponibilità di dati raccolti così vicino agli epicentri ha reso possibile confrontare le variazioni del gas con l’evoluzione della sismicità."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Circa due settimane prima della scossa più forte, entrambe le stazioni hanno registrato un evidente picco nella concentrazione di radon. L’anomalia è risultata particolarmente marcata alla stazione di Norcia, molto vicina alla faglia interessata dalla rottura. La concentrazione nel suolo è espressa in Becquerel per metro cubo, un’unità che indica quanti decadimenti radioattivi avvengono ogni secondo in un metro cubo di gas."
+  },
+  {
+   "tipo": "sottotitolo",
+   "testo": "Dall’osservazione a un possibile segnale automatico"
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Per non affidarsi solo all’osservazione visiva dei grafici, i ricercatori hanno applicato un algoritmo di rilevamento. L’algoritmo esamina i dati attraverso una finestra mobile, confrontando la concentrazione media giornaliera con medie calcolate su periodi più lunghi. Quando il valore supera una soglia critica e rimane elevato nel tempo, produce un allarme. Poiché può analizzare i nuovi dati man mano che arrivano, il metodo può essere usato anche in tempo reale."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Nelle due serie di radon, il sistema ha generato un allarme circa 11 giorni prima della scossa principale di Norcia. Alla stazione CTTR, attiva da più tempo, ha segnalato in anticipo anche l’evento che ha avviato la sequenza. Altre verifiche hanno individuato una variazione drastica nelle serie storiche circa due settimane prima della scossa principale. Confrontando il radon con l’energia sismica rilasciata, la massima correlazione è emersa anticipando di 12 giorni gli eventi sismici. Sono risultati che suggeriscono come le fluttuazioni del gas abbiano accompagnato la fase preparatoria del terremoto."
+  },
+  {
+   "tipo": "riquadro",
+   "titolo": "In breve",
+   "testo": "Le due stazioni hanno rilevato un segnale simile prima della scossa più forte. Tuttavia un’anomalia di radon non equivale a una previsione affidabile: pioggia, vento e temperatura possono modificare il trasporto del gas e produrre segnali difficili da distinguere da quelli legati ai processi nella crosta."
+  },
+  {
+   "tipo": "sottotitolo",
+   "testo": "Il limite decisivo è l’atmosfera"
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "La difficoltà principale consiste nel separare il segnale endogeno, associato ai processi interni della Terra, da quello esogeno, indotto dalle condizioni meteorologiche. Precipitazioni, vento e cambiamenti della temperatura superficiale modificano infatti il modo in cui il radon si muove nei materiali porosi del terreno. Possono generare variazioni che durano da poche ore fino a un anno."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "La pioggia, per esempio, può sigillare il suolo e ostacolare la normale fuoriuscita del gas. Le correzioni matematiche applicate per rimuovere l’effetto delle precipitazioni hanno confermato i picchi associati ai terremoti principali, ma hanno anche amplificato artificialmente i valori del radon. L’algoritmo è così diventato troppo sensibile, producendo molti falsi allarmi. Anche il filtraggio delle oscillazioni stagionali dovute alla temperatura non ha dato il risultato atteso: ha finito per cancellare quasi tutto il segnale. I falsi allarmi si concentrano soprattutto nei passaggi fra una stagione e l’altra."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Il caso di Amatrice-Visso-Norcia mostra quindi sia il potenziale sia i limiti del monitoraggio del radon. Il segnale simile registrato da due stazioni diverse prima della scossa più forte indica l’espressione di un fenomeno profondo nella crosta terrestre. Ma per interpretarlo correttamente non basta uno strumento isolato: servono reti di monitoraggio fitte e permanenti. In questo modo il radon potrebbe diventare un importante alleato della sismologia tradizionale nello studio delle manifestazioni più distruttive del pianeta."
+  }
+ ],
+ "parole": 911,
+ "minuti": 5,
+ "fonte": {
+  "nome": "INGV Terremoti",
+  "titolo": "Il radon e i segnali che precedono i terremoti: il caso della sequenza sismica in Italia centrale del 2016-2017",
+  "url": "https://ingvterremoti.com/2026/12/07/il-radon-e-i-segnali-che-precedono-i-terremoti-il-caso-della-sequenza-sismica-in-italia-centrale-del-2016-2017/",
+  "lingua": "it"
+ },
+ "generato": {
+  "testo": "gpt-5.6-terra",
+  "immagini": "gpt-image-2"
+ }
+}

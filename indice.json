@@ -1,6 +1,20 @@
 {
- "aggiornato": "2026-12-07T07:21:25.851Z",
+ "aggiornato": "2026-12-08T07:22:07.404Z",
  "articoli": [
+  {
+   "id": "2026-12-08-radon-e-terremoti-cosa-hanno-mostrato-i-dati-della-sequenza-",
+   "data": "2026-12-08",
+   "titolo": "Radon e terremoti: cosa hanno mostrato i dati della sequenza del 2016-2017",
+   "sottotitolo": "Due stazioni di monitoraggio hanno registrato anomalie del gas prima della scossa più forte, ma l’effetto del meteo rende ancora complessa ogni applicazione predittiva.",
+   "categoria": "Terremoti",
+   "minuti": 5,
+   "copertina": "immagini/2026-12-08-radon-e-terremoti-cosa-hanno-mostrato-i-dati-della-sequenza--copertina.webp",
+   "miniatura": "immagini/2026-12-08-radon-e-terremoti-cosa-hanno-mostrato-i-dati-della-sequenza--mini.webp",
+   "fonte": "INGV Terremoti",
+   "fonteUrl": "https://ingvterremoti.com/2026/12/07/il-radon-e-i-segnali-che-precedono-i-terremoti-il-caso-della-sequenza-sismica-in-italia-centrale-del-2016-2017/",
+   "fonteTitolo": "Il radon e i segnali che precedono i terremoti: il caso della sequenza sismica in Italia centrale del 2016-2017",
+   "file": "articoli/2026-12-08-radon-e-terremoti-cosa-hanno-mostrato-i-dati-della-sequenza-.json"
+  },
   {
    "id": "2026-12-07-incendio-ad-argenta-arpae-avvia-i-controlli-sulla-qualita-de",
    "data": "2026-12-07",
@@ -1720,6 +1734,15 @@
    "fonteTitolo": "NOAA advances the future of fire detection",
    "quando": "2026-12-04T07:21:18.442Z",
    "perche": "stessa storia di 2026-11-06-noaa-avvia-il-nuovo-sistema-di-previsioni-rapide-rrfs"
+  },
+  {
+   "id": "2026-12-08-a-civita-di-bagnoregio-un-radar-terrestre-monitora-l-evoluzi",
+   "data": "2026-12-08",
+   "titolo": "A Civita di Bagnoregio un radar terrestre monitora l’evoluzione delle frane",
+   "fonteUrl": "https://www.isprambiente.gov.it/it/news/la-prevenzione-del-rischio-idrogeologico-ha-un-nuovo-alleato",
+   "fonteTitolo": "La prevenzione del rischio idrogeologico ha un nuovo alleato: un radar sentinella per monitorare l’evoluzione delle frane",
+   "quando": "2026-12-08T07:21:15.006Z",
+   "perche": "stessa storia di 2026-11-24-a-civita-di-bagnoregio-un-radar-terrestre-per-seguire-gli-sp"
   }
  ]
 }
