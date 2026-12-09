@@ -1,0 +1,96 @@
+{
+ "id": "2026-12-09-in-amazzonia-i-satelliti-cercano-gli-incendi-nascosti-sotto-",
+ "data": "2026-12-09",
+ "scritto": "2026-12-09T07:21:40.729Z",
+ "titolo": "In Amazzonia i satelliti cercano gli incendi nascosti sotto la foresta",
+ "sottotitolo": "In Brasile, l’analisi dettagliata dei dati satellitari individua molti possibili focolai piccoli e poco intensi che i sistemi automatici possono non rilevare.",
+ "categoria": "Clima",
+ "copertina": "immagini/2026-12-09-in-amazzonia-i-satelliti-cercano-gli-incendi-nascosti-sotto--copertina.webp",
+ "copertinaAlt": "Illustrazione della foresta amazzonica con piccoli incendi vicino alle aree disboscate.",
+ "miniatura": "immagini/2026-12-09-in-amazzonia-i-satelliti-cercano-gli-incendi-nascosti-sotto--mini.webp",
+ "blocchi": [
+  {
+   "tipo": "paragrafo",
+   "testo": "Nella stagione secca del 2026, gli incendi hanno colpito con particolare gravità le foreste pluviali della regione di Santarém, nel Pará occidentale, in Brasile. Per seguire l’emergenza, gli scienziati della NASA stanno affiancando ai normali sistemi di monitoraggio una lettura più approfondita dei dati satellitari. L’obiettivo è trovare incendi più piccoli, più freddi e quindi più difficili da distinguere automaticamente dallo spazio."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Questa ricerca ha già portato all’individuazione di decine di migliaia di possibili incendi, chiamati incendi candidati. Non sono segnali classificati subito come focolai dai programmi automatici, ma aree in cui le osservazioni indicano temperature superiori a quelle circostanti. Incrociando queste informazioni con mappe della copertura del suolo e con la posizione di incendi confermati, i ricercatori ritengono con un alto grado di confidenza che molti di questi segnali corrispondano davvero a incendi."
+  },
+  {
+   "tipo": "sottotitolo",
+   "testo": "Una stagione secca fuori dall’ordinario"
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Gli incendi sono comuni nel Pará occidentale, dove l’espansione di allevamento, agricoltura e attività di disboscamento ha alimentato la deforestazione nel corso dei decenni. Durante la stagione secca vengono regolarmente bruciati campi e pascoli; ogni anno nuove porzioni di foresta vengono abbattute e incendiate."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Nel 2026, però, la situazione è stata insolita. A ottobre, nel comune di Uruará, il sistema brasiliano BDQueimadas ha segnalato circa 350 anomalie termiche al giorno: più che in qualsiasi altro comune e oltre il doppio del numero abituale. Un’anomalia termica, o punto caldo, è un’area che il satellite rileva come più calda dell’ambiente vicino e che può indicare la presenza di un incendio."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Con un forte El Niño nel Pacifico, il Brasile settentrionale è stato insolitamente secco. Incendi che in altri anni sarebbero rimasti confinati ai pascoli si sono così propagati nelle foreste pluviali adiacenti, trasformandosi in incendi boschivi destinati probabilmente a continuare fino all’arrivo delle piogge stagionali. Molti roghi hanno avuto intensità eccezionale e si sono diffusi rapidamente lungo il suolo della foresta."
+  },
+  {
+   "tipo": "immagine",
+   "alt": "Visualizzazione satellitare di foresta, terreni disboscati e aree recentemente bruciate.",
+   "didascalia": "Nelle immagini a falsi colori, la foresta appare verde, le aree bruciate di recente scure e i segnali degli incendi arancioni.",
+   "file": "immagini/2026-12-09-in-amazzonia-i-satelliti-cercano-gli-incendi-nascosti-sotto--1.webp"
+  },
+  {
+   "tipo": "sottotitolo",
+   "testo": "Perché alcuni roghi sfuggono agli algoritmi"
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "I sistemi satellitari di rilevamento degli incendi offrono a vigili del fuoco, gestori del territorio e ricercatori una visione quasi in tempo reale dei luoghi in cui stanno bruciando focolai. Uno degli strumenti principali è FIRMS, la piattaforma della NASA che rende disponibili i rilevamenti di incendi attivi ottenuti dai satelliti NASA e NOAA."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Gli algoritmi automatici sono progettati per essere prudenti: segnalano solo i segnali di fuoco più chiari, così da ridurre i falsi allarmi. Questa cautela, tuttavia, può lasciare fuori gli incendi deboli che avanzano sulla superficie del suolo sotto una fitta copertura di chiome. Anche il fumo denso e le nuvole possono schermare o indebolire il segnale osservato dal satellite."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Il controllo svolto presso il Goddard Space Flight Center della NASA esamina direttamente i dati di VIIRS, uno strumento satellitare sensibile alla radiazione nell’infrarosso. L’algoritmo standard valuta la temperatura di brillantezza, cioè quanta radiazione nel medio infrarosso viene rilevata rispetto alle zone vicine. Sotto la volta della foresta, un incendio può far aumentare questa temperatura senza superare la soglia necessaria per essere registrato come punto caldo."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "L’analisi di Shane Coffield, ricercatore dell’Università del Maryland presso Goddard, indica che il numero effettivo dei punti caldi potrebbe essere doppio rispetto a quello mostrato dagli algoritmi automatici. Schemi simili sono emersi anche nei comuni vicini di Santarém, Mojuí dos Campos, Placas e Aveiro."
+  },
+  {
+   "tipo": "sottotitolo",
+   "testo": "Dati diversi per capire dove e come brucia"
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Un’altra analisi usa i dati armonizzati di Landsat e Sentinel-2, indicati come HLS. Questi sensori hanno una risoluzione spaziale elevata, cioè riescono a distinguere dettagli più piccoli sul terreno, e sono quindi più adatti a individuare incendi di dimensioni ridotte. Effettuano però osservazioni meno frequenti rispetto a VIIRS."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Le immagini Landsat aiutano inoltre a ricostruire il contesto dell’uso del suolo. Nelle immagini della zona di Santarém molti incendi sembrano iniziare nei pascoli e poi estendersi nelle foreste circostanti. Un dettaglio importante in paesaggi tropicali molto frammentati, dove la sola posizione di un punto caldo non basta sempre a chiarire l’origine e il comportamento dell’incendio."
+  },
+  {
+   "tipo": "riquadro",
+   "titolo": "In breve",
+   "testo": "I ricercatori stanno condividendo le localizzazioni degli incendi candidati con MapBiomas, rete brasiliana di organizzazioni non governative, università e aziende tecnologiche. Il dato più utile non è soltanto quanti focolai vengono contati: contano anche la loro posizione e il tipo di incendio. Un rogo in un pascolo ha infatti emissioni di carbonio e conseguenze ecologiche molto diverse da un incendio nella foresta pluviale intatta."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Nel breve periodo, queste informazioni aggiuntive possono aiutare a localizzare e combattere gli incendi. Nel lungo periodo, possono migliorare la conoscenza degli incendi del sottobosco: roghi diffusi sotto la copertura forestale, che possono essere più estesi e distruttivi di quanto molti rilevamenti automatici riescano a mostrare."
+  }
+ ],
+ "parole": 759,
+ "minuti": 4,
+ "fonte": {
+  "nome": "NASA Science",
+  "titolo": "Hunting for Hidden Fires in the Amazon",
+  "url": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/",
+  "lingua": "en"
+ },
+ "generato": {
+  "testo": "gpt-5.6-terra",
+  "immagini": "gpt-image-2"
+ }
+}

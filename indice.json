@@ -1,6 +1,20 @@
 {
- "aggiornato": "2026-12-08T07:22:07.404Z",
+ "aggiornato": "2026-12-09T07:21:40.729Z",
  "articoli": [
+  {
+   "id": "2026-12-09-in-amazzonia-i-satelliti-cercano-gli-incendi-nascosti-sotto-",
+   "data": "2026-12-09",
+   "titolo": "In Amazzonia i satelliti cercano gli incendi nascosti sotto la foresta",
+   "sottotitolo": "In Brasile, l’analisi dettagliata dei dati satellitari individua molti possibili focolai piccoli e poco intensi che i sistemi automatici possono non rilevare.",
+   "categoria": "Clima",
+   "minuti": 4,
+   "copertina": "immagini/2026-12-09-in-amazzonia-i-satelliti-cercano-gli-incendi-nascosti-sotto--copertina.webp",
+   "miniatura": "immagini/2026-12-09-in-amazzonia-i-satelliti-cercano-gli-incendi-nascosti-sotto--mini.webp",
+   "fonte": "NASA Science",
+   "fonteUrl": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/",
+   "fonteTitolo": "Hunting for Hidden Fires in the Amazon",
+   "file": "articoli/2026-12-09-in-amazzonia-i-satelliti-cercano-gli-incendi-nascosti-sotto-.json"
+  },
   {
    "id": "2026-12-08-radon-e-terremoti-cosa-hanno-mostrato-i-dati-della-sequenza-",
    "data": "2026-12-08",
