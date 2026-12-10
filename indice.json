@@ -1,6 +1,20 @@
 {
- "aggiornato": "2026-12-09T07:21:40.729Z",
+ "aggiornato": "2026-12-10T07:22:01.382Z",
  "articoli": [
+  {
+   "id": "2026-12-10-il-calore-estivo-del-mediterraneo-puo-alimentare-le-perturba",
+   "data": "2026-12-10",
+   "titolo": "Il calore estivo del Mediterraneo può alimentare le perturbazioni autunnali",
+   "sottotitolo": "Le boe di ISPRA seguono temperatura, onde e correnti per osservare un mare che trattiene a lungo il calore.",
+   "categoria": "Mare",
+   "minuti": 3,
+   "copertina": "immagini/2026-12-10-il-calore-estivo-del-mediterraneo-puo-alimentare-le-perturba-copertina.webp",
+   "miniatura": "immagini/2026-12-10-il-calore-estivo-del-mediterraneo-puo-alimentare-le-perturba-mini.webp",
+   "fonte": "ISPRA",
+   "fonteUrl": "https://www.isprambiente.gov.it/it/news/maltempo-il-mediterraneo-ha-la-memoria-lunga-il-calore-dellestate-alimenta-le-perturbazioni-autunnali",
+   "fonteTitolo": "Maltempo, il Mediterraneo ha la memoria lunga: il calore dell'estate alimenta le perturbazioni autunnali",
+   "file": "articoli/2026-12-10-il-calore-estivo-del-mediterraneo-puo-alimentare-le-perturba.json"
+  },
   {
    "id": "2026-12-09-in-amazzonia-i-satelliti-cercano-gli-incendi-nascosti-sotto-",
    "data": "2026-12-09",

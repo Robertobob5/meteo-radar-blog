@@ -1,0 +1,84 @@
+{
+ "id": "2026-12-10-il-calore-estivo-del-mediterraneo-puo-alimentare-le-perturba",
+ "data": "2026-12-10",
+ "scritto": "2026-12-10T07:22:01.382Z",
+ "titolo": "Il calore estivo del Mediterraneo può alimentare le perturbazioni autunnali",
+ "sottotitolo": "Le boe di ISPRA seguono temperatura, onde e correnti per osservare un mare che trattiene a lungo il calore.",
+ "categoria": "Mare",
+ "copertina": "immagini/2026-12-10-il-calore-estivo-del-mediterraneo-puo-alimentare-le-perturba-copertina.webp",
+ "copertinaAlt": "Illustrazione del mare Mediterraneo caldo sotto nuvole temporalesche, con una boa di monitoraggio.",
+ "miniatura": "immagini/2026-12-10-il-calore-estivo-del-mediterraneo-puo-alimentare-le-perturba-mini.webp",
+ "blocchi": [
+  {
+   "tipo": "paragrafo",
+   "testo": "Il Mediterraneo non smette di essere caldo appena finisce l'estate. Le stagioni possono cambiare più rapidamente della temperatura dell'acqua: il mare trattiene una parte del calore accumulato e lo restituisce gradualmente all'atmosfera. In determinate condizioni, questo scambio può influenzare l'evoluzione delle perturbazioni autunnali. Per seguirlo, ISPRA ha potenziato una rete di boe che osserva il mare italiano dalla costa al largo, dalla superficie fino alle acque profonde."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "I dati dell'agosto 2026 descrivono temperature superficiali molto elevate. Secondo il servizio europeo Copernicus Marine, nel Tirreno meridionale e nel Canale di Sicilia le temperature superficiali massime giornaliere hanno raggiunto valori compresi tra 31 e 32,5 gradi. Le medie mensili hanno superato i 29-30 gradi in gran parte del Tirreno, mentre nel Canale di Sicilia aree estese sono andate oltre i 31 gradi."
+  },
+  {
+   "tipo": "sottotitolo",
+   "testo": "Le misure dirette lungo le coste"
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Le rilevazioni delle boe confermano questo quadro. A Palermo sono stati misurati 31,9 gradi, rispetto a un massimo di 30,6 nel 2025; a Ponza 31,8, contro 29,6 dell'anno precedente. Seguono Cetraro con 31,7 gradi, Crotone con 31,6, La Spezia con 31,1 e Marina di Ragusa con 31. Ad Ancona, Cagliari e Catania i picchi sono stati compresi tra 30,7 e 30,9 gradi."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Anche le temperature medie dell'intero mese sono risultate elevate: 30 gradi a Palermo, 29,8 a Cetraro, 29,6 a Ponza, 29,3 a Marina di Ragusa, 29,1 a Cagliari e Catania e 29 a Siniscola. Il confronto con la climatologia di agosto tra il 2008 e il 2025 evidenzia una tendenza al riscaldamento. In quel periodo, le temperature medie mensili erano generalmente comprese tra 23 e 26 gradi nel Mar Ligure e nell'Alto Adriatico, e tra 28 e 30 gradi nel Canale di Sicilia e nel basso Ionio. Nel mese di agosto, l'aumento indicato è di 0,10 gradi all'anno nel Tirreno centro-settentrionale e di 0,14 nel Mar Ligure."
+  },
+  {
+   "tipo": "immagine",
+   "alt": "Schema illustrato di una boa che misura il mare dalla superficie alle acque profonde.",
+   "didascalia": "Le boe raccolgono misure in superficie e in profondità, integrando le osservazioni satellitari.",
+   "file": "immagini/2026-12-10-il-calore-estivo-del-mediterraneo-puo-alimentare-le-perturba-1.webp"
+  },
+  {
+   "tipo": "sottotitolo",
+   "testo": "Come il mare trasferisce energia all'atmosfera"
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Quando aria fredda e un mare che ha accumulato calore si incontrano, il Mediterraneo può trasferire energia e umidità all'atmosfera attraverso evaporazione e scambi termici. L'evaporazione è il passaggio dell'acqua allo stato di vapore. In condizioni favorevoli, questi processi possono contribuire allo sviluppo di sistemi convettivi organizzati, cioè strutture temporalesche alimentate dai moti ascendenti dell'aria, di temporali autorigeneranti e di precipitazioni intense."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Il calore del mare può inoltre concorrere, insieme ad altri fattori, alla formazione dei Medicane: cicloni mediterranei con alcune caratteristiche tropicali. Non è però la sola causa dei singoli eventi estremi. Il ruolo del Mediterraneo va letto all'interno di condizioni più ampie, ma la temperatura dell'acqua è uno degli elementi che possono influenzare l'intensità delle perturbazioni."
+  },
+  {
+   "tipo": "sottotitolo",
+   "testo": "Un segnale anche per gli ecosistemi"
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Il riscaldamento delle acque riguarda anche gli ecosistemi marini. Le ondate di calore marine possono provocare stress, sbiancamento e mortalità di gorgonie, coralli e spugne. La tropicalizzazione, cioè l'espansione di condizioni e specie tipiche di acque più calde, favorisce inoltre alcune specie non native e può alterare gli equilibri biologici."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Un altro processo osservato è la maggiore stratificazione delle acque, vale a dire la separazione più netta tra strati con caratteristiche diverse. Questo può ostacolare il rimescolamento verticale e ridurre gli scambi di nutrienti e ossigeno. In particolari condizioni, negli ambienti costieri possono così verificarsi ipossia o anossia: rispettivamente una quantità scarsa o assente di ossigeno disciolto nell'acqua, con possibili morie di pesci e altri organismi marini."
+  },
+  {
+   "tipo": "riquadro",
+   "titolo": "In breve",
+   "testo": "Le reti RON, Rete Ondametrica Nazionale, e ROCA, Rete Ondametrica e Correntometrica di Altura, contano 27 boe: sedici costiere e undici di altura. Trasmettono dati ogni 30 minuti e misurano onde, correnti superficiali e profonde, parametri meteorologici e temperature a diverse profondità. Le osservazioni dirette servono anche a verificare le stime satellitari di Copernicus, ricostruire serie storiche e migliorare i modelli previsionali."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Nel 2025 la temperatura media superficiale dei mari italiani ha mostrato un'anomalia di più di un grado rispetto al trentennio 1991-2020, risultando la seconda più elevata dal 1982 dopo il 2024, secondo il Rapporto SNPA. Per ISPRA, la rete potenziata nell'ambito del progetto MER consente di rafforzare l'osservazione delle interazioni tra mare e atmosfera, la ricerca oceanografica e la tutela degli ecosistemi."
+  }
+ ],
+ "parole": 675,
+ "minuti": 3,
+ "fonte": {
+  "nome": "ISPRA",
+  "titolo": "Maltempo, il Mediterraneo ha la memoria lunga: il calore dell'estate alimenta le perturbazioni autunnali",
+  "url": "https://www.isprambiente.gov.it/it/news/maltempo-il-mediterraneo-ha-la-memoria-lunga-il-calore-dellestate-alimenta-le-perturbazioni-autunnali",
+  "lingua": "it"
+ },
+ "generato": {
+  "testo": "gpt-5.6-terra",
+  "immagini": "gpt-image-2"
+ }
+}
