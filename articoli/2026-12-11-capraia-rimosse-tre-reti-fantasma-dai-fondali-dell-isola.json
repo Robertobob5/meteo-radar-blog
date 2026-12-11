@@ -1,0 +1,72 @@
+{
+ "id": "2026-12-11-capraia-rimosse-tre-reti-fantasma-dai-fondali-dell-isola",
+ "data": "2026-12-11",
+ "scritto": "2026-12-11T07:22:26.080Z",
+ "titolo": "Capraia, rimosse tre reti fantasma dai fondali dell’isola",
+ "sottotitolo": "L’intervento ha interessato una prateria di Posidonia oceanica e il Coralligeno, con valutazioni preliminari sul rischio ecologico.",
+ "categoria": "Mare",
+ "copertina": "immagini/2026-12-11-capraia-rimosse-tre-reti-fantasma-dai-fondali-dell-isola-copertina.webp",
+ "copertinaAlt": "Illustrazione di fondali marini presso un’isola, con reti recuperate con l’aiuto di subacquei e di un’imbarcazione.",
+ "miniatura": "immagini/2026-12-11-capraia-rimosse-tre-reti-fantasma-dai-fondali-dell-isola-mini.webp",
+ "blocchi": [
+  {
+   "tipo": "paragrafo",
+   "testo": "Nelle acque dell’Isola di Capraia sono state rimosse tre reti fantasma, cioè reti abbandonate sui fondali. L’operazione si è svolta dal primo al quattro dicembre nell’ambito di una nuova azione di replicabilità del progetto LIFE STRONG SEA. I recuperi hanno riguardato fondali compresi tra quindici e quaranta metri di profondità, in un’area che comprende una prateria di Posidonia oceanica e il Coralligeno. La Posidonia oceanica e il Coralligeno sono habitat dei fondali indicati nella notizia come interessati dall’intervento."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Capraia è descritta come una delle perle del Parco Nazionale Arcipelago Toscano e come uno scrigno di straordinaria biodiversità. Proprio per questo, prima della rimozione, gli operatori scientifici subacquei di ISPRA hanno svolto indagini preliminari. Lo scopo era valutare il rischio ecologico e stabilire la priorità di rimozione delle reti presenti sul fondo. Non si è quindi trattato soltanto di un recupero in mare: la fase iniziale ha permesso di esaminare le condizioni dell’intervento prima di procedere alle operazioni."
+  },
+  {
+   "tipo": "sottotitolo",
+   "testo": "Dalla segnalazione alle indagini preliminari"
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "L’intervento è partito dalla segnalazione del Capraia Diving Center, indicato come impegnato da sempre nella custodia dei fondali dell’isola. Le valutazioni di ISPRA sono state effettuate attraverso un protocollo scientifico standardizzato messo a punto nel progetto LIFE STRONG SEA. Un protocollo scientifico standardizzato è una procedura definita e adottata per svolgere una valutazione in modo organizzato. In questo caso, il protocollo è stato usato per considerare il rischio ecologico e la priorità con cui intervenire sulle reti abbandonate."
+  },
+  {
+   "tipo": "immagine",
+   "alt": "Illustrazione di una rete abbandonata su un fondale con prateria marina e rocce.",
+   "didascalia": "Le reti recuperate si trovavano su una prateria di Posidonia oceanica e sul Coralligeno.",
+   "file": "immagini/2026-12-11-capraia-rimosse-tre-reti-fantasma-dai-fondali-dell-isola-1.webp"
+  },
+  {
+   "tipo": "sottotitolo",
+   "testo": "Le operazioni di rimozione"
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Le azioni di conservazione e ripristino degli habitat sono state realizzate da ISPRA. Hanno collaborato la Capitaneria di Porto di Livorno e l’Ufficio locale marittimo di Capraia Isola, mentre il diving center ha fornito supporto operativo. Per il salpaggio delle reti, cioè il loro recupero dal mare verso la superficie, è stato impiegato il peschereccio Iolanda II. Le diverse attività hanno quindi coinvolto segnalazione, indagini, rimozione in acqua, recupero delle reti e gestione successiva del materiale."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "La rimozione in mare è stata effettuata dal quinto Nucleo Operatori Subacquei del Corpo delle Capitanerie di Porto-Guardia Costiera. Gli operatori hanno agito seguendo le indicazioni dei biologi ISPRA. Secondo quanto comunicato, i fondali di Capraia sono stati liberati con un impatto minimo sugli habitat coinvolti dall’intervento. Questo elemento è parte integrante delle attività svolte: le indagini preliminari e le indicazioni dei biologi hanno accompagnato il recupero delle reti dai fondali dell’isola."
+  },
+  {
+   "tipo": "sottotitolo",
+   "testo": "Quanto materiale è stato recuperato"
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Nel complesso sono stati rimossi circa quattrocentotrenta metri di reti. Il materiale recuperato corrisponde a trecentodieci chilogrammi e a 3,2 metri cubi di rifiuti marini. Una parte delle reti verrà riutilizzata dai pescatori locali per l’assemblaggio di nuove reti. Le parti che non potranno essere recuperate saranno invece avviate allo smaltimento secondo normativa dal Comune di Capraia Isola, che si è attivato subito per l’occasione."
+  },
+  {
+   "tipo": "riquadro",
+   "titolo": "In breve",
+   "testo": "Tre reti fantasma sono state recuperate nelle acque di Capraia tra quindici e quaranta metri di profondità. Prima dell’intervento, ISPRA ha svolto indagini sul rischio ecologico e sulla priorità di rimozione. Le operazioni hanno coinvolto ISPRA, Capitaneria di Porto, Ufficio locale marittimo, Capraia Diving Center, il peschereccio Iolanda II e il quinto Nucleo Operatori Subacquei della Guardia Costiera. Parte del materiale sarà riutilizzata, mentre quella non recuperabile sarà smaltita secondo normativa."
+  }
+ ],
+ "parole": 533,
+ "minuti": 3,
+ "fonte": {
+  "nome": "ISPRA",
+  "titolo": "Capraia, il mare torna a respirare: rimosse tre reti fantasma dai fondali dell’isola",
+  "url": "https://www.isprambiente.gov.it/it/news/capraia-il-mare-torna-a-respirare-rimosse-tre-reti-fantasma-dai-fondali-dell2019isola",
+  "lingua": "it"
+ },
+ "generato": {
+  "testo": "gpt-5.6-terra",
+  "immagini": "gpt-image-2"
+ }
+}

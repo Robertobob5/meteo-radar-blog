@@ -1,6 +1,20 @@
 {
- "aggiornato": "2026-12-10T07:22:01.382Z",
+ "aggiornato": "2026-12-11T07:22:26.080Z",
  "articoli": [
+  {
+   "id": "2026-12-11-capraia-rimosse-tre-reti-fantasma-dai-fondali-dell-isola",
+   "data": "2026-12-11",
+   "titolo": "Capraia, rimosse tre reti fantasma dai fondali dell’isola",
+   "sottotitolo": "L’intervento ha interessato una prateria di Posidonia oceanica e il Coralligeno, con valutazioni preliminari sul rischio ecologico.",
+   "categoria": "Mare",
+   "minuti": 3,
+   "copertina": "immagini/2026-12-11-capraia-rimosse-tre-reti-fantasma-dai-fondali-dell-isola-copertina.webp",
+   "miniatura": "immagini/2026-12-11-capraia-rimosse-tre-reti-fantasma-dai-fondali-dell-isola-mini.webp",
+   "fonte": "ISPRA",
+   "fonteUrl": "https://www.isprambiente.gov.it/it/news/capraia-il-mare-torna-a-respirare-rimosse-tre-reti-fantasma-dai-fondali-dell2019isola",
+   "fonteTitolo": "Capraia, il mare torna a respirare: rimosse tre reti fantasma dai fondali dell’isola",
+   "file": "articoli/2026-12-11-capraia-rimosse-tre-reti-fantasma-dai-fondali-dell-isola.json"
+  },
   {
    "id": "2026-12-10-il-calore-estivo-del-mediterraneo-puo-alimentare-le-perturba",
    "data": "2026-12-10",
