@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-12-le-piogge-autunnali-ribaltano-la-siccita-nell-area-dei-four-",
+ "data": "2026-12-12",
+ "scritto": "2026-12-12T07:22:08.301Z",
+ "titolo": "Le piogge autunnali ribaltano la siccità nell’area dei Four Corners",
+ "sottotitolo": "Le mappe NASA delle acque sotterranee mostrano il rapido effetto delle piogge tra settembre e dicembre 2026.",
+ "categoria": "Clima",
+ "copertina": "immagini/2026-12-12-le-piogge-autunnali-ribaltano-la-siccita-nell-area-dei-four--copertina.webp",
+ "copertinaAlt": "Un paesaggio diviso tra siccità e terreno bagnato dalle piogge, con l’acqua che raggiunge il sottosuolo.",
+ "miniatura": "immagini/2026-12-12-le-piogge-autunnali-ribaltano-la-siccita-nell-area-dei-four--mini.webp",
+ "blocchi": [
+  {
+   "tipo": "paragrafo",
+   "testo": "Tre mesi possono cambiare profondamente il quadro idrico di un territorio. Nell’area dei Four Corners, che comprende Arizona, Utah, Colorado e New Mexico, l’inizio di settembre 2026 era segnato da condizioni diffuse di siccità o di anomala aridità. All’inizio di dicembre, dopo una serie di piogge insolitamente intense, la situazione appariva molto diversa anche nelle stime dell’acqua presente nel sottosuolo."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Secondo i dati del U.S. Drought Monitor e della NASA, all’inizio di settembre quasi tutta la regione ricadeva in una condizione di anomala aridità o siccità. Circa il 30 per cento dell’area dei quattro Stati si trovava nelle classi di siccità estrema o eccezionale, le due categorie più intense della scala usata dal monitoraggio statunitense. All’inizio di dicembre, la quota di territorio ancora oltre quella soglia era scesa al 3 per cento."
+  },
+  {
+   "tipo": "sottotitolo",
+   "testo": "Dalle precipitazioni all’acqua nel sottosuolo"
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Il cambiamento non riguarda soltanto ciò che si osserva in superficie. Le mappe NASA della falda superficiale, cioè dell’acqua sotterranea più vicina alla superficie, confrontano la quantità d’acqua presente con i valori del lungo periodo compreso fra il 1948 e il 2014. In queste immagini il blu indica quantità d’acqua superiori al normale, mentre arancione e rosso segnalano valori inferiori."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Il confronto tra la situazione del 7 settembre e quella del 7 dicembre evidenzia quanto le piogge autunnali abbiano modificato le condizioni su vasta scala. Le elaborazioni stimano quanta parte delle precipitazioni cadute fra settembre, ottobre e novembre sia filtrata al di sotto di 2 metri di profondità. Le precipitazioni medie nei quattro Stati, considerate insieme in quei tre mesi, sono state le più alte mai registrate, secondo il National Center for Environmental Information della NOAA."
+  },
+  {
+   "tipo": "immagine",
+   "alt": "Una rappresentazione a confronto di una fase più secca e di una fase più umida nelle acque sotterranee.",
+   "didascalia": "Le mappe confrontano la quantità di acqua sotterranea superficiale con i valori del lungo periodo.",
+   "file": "immagini/2026-12-12-le-piogge-autunnali-ribaltano-la-siccita-nell-area-dei-four--1.webp"
+  },
+  {
+   "tipo": "sottotitolo",
+   "testo": "Due grandi episodi di pioggia, ma anche alluvioni"
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Fra la fine di ottobre e l’inizio di novembre, la regione è stata colpita da due importanti tempeste di pioggia consecutive, che hanno provocato gravi danni da alluvione. Una comprendeva i resti dell’uragano Trudy; l’altra era un fiume atmosferico, una fascia dell’atmosfera che trasporta grandi quantità di vapore acqueo. A queste si sono aggiunti altri eventi piovosi autunnali che hanno interessato la regione."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Secondo la fonte NASA, questi eventi e le altre piogge potrebbero essere stati influenzati dall’attuale El Niño. Si tratta di un andamento caratterizzato da un insolito riscaldamento delle acque dell’oceano Pacifico tropicale centrale e orientale. Il caso dei Four Corners mostra così due aspetti dello stesso passaggio: da una parte il sollievo rispetto alla siccità, dall’altra gli impatti distruttivi delle precipitazioni molto intense."
+  },
+  {
+   "tipo": "sottotitolo",
+   "testo": "Il ruolo dei satelliti GRACE"
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Le stime derivano da un modello della superficie terrestre e da un sistema di assimilazione dei dati, sviluppati da scienziati del Goddard Space Flight Center della NASA. L’assimilazione dei dati è il processo con cui osservazioni diverse vengono integrate in un modello per ottenere una ricostruzione continua delle condizioni ambientali."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Il sistema usa le osservazioni di accumulo d’acqua delle missioni GRACE e GRACE-FO. GRACE ha operato dal 2002 al 2017, mentre GRACE-FO raccoglie dati dal 2018. Queste osservazioni vengono combinate con dati meteorologici di lungo periodo: precipitazioni, temperatura e radiazione solare misurate da fonti a terra e dallo spazio. Il risultato è una serie continua delle condizioni di umidità del suolo e delle acque sotterranee che risale al 1948."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "I pozzi forniscono misure dirette e complementari delle acque sotterranee, ma non sono distribuiti in modo uniforme e in alcune aree sono del tutto assenti. Le osservazioni GRACE aiutano quindi a colmare queste lacune. I dati su acque sotterranee e umidità del suolo basati su GRACE vengono usati ogni settimana anche dal U.S. Drought Monitor per contribuire alla mappatura dell’intensità della siccità."
+  },
+  {
+   "tipo": "riquadro",
+   "titolo": "In breve",
+   "testo": "A settembre 2026 quasi tutta l’area dei Four Corners era in condizioni di aridità o siccità. Dopo le intense piogge autunnali, la parte del territorio nelle categorie di siccità estrema o eccezionale è passata da circa il 30 per cento al 3 per cento. Le mappe NASA mostrano che il cambiamento è visibile anche nelle stime della falda superficiale."
+  },
+  {
+   "tipo": "sottotitolo",
+   "testo": "Mappe utili soprattutto su grandi aree"
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "L’attuale sistema di modellazione ha una risoluzione relativamente ampia: ogni cella della griglia misura approssimativamente 14 chilometri per 11. Per questo è più adatto a cogliere cambiamenti estesi che variazioni piccole e localizzate. Un aggiornamento atteso per il sistema nordamericano di assimilazione dei dati terrestri dovrebbe aumentare di dieci volte la risoluzione: le celle passerebbero a circa 1 chilometro per 1 chilometro. Questo renderebbe le mappe più utili su scale vicine a quella di un singolo campo agricolo, non soltanto di una contea o di uno Stato."
+  }
+ ],
+ "parole": 745,
+ "minuti": 4,
+ "fonte": {
+  "nome": "NASA Science",
+  "titolo": "A Wet Turnaround for the Four Corners",
+  "url": "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/",
+  "lingua": "en"
+ },
+ "generato": {
+  "testo": "gpt-5.6-terra",
+  "immagini": "gpt-image-2"
+ }
+}

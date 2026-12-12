@@ -1,6 +1,20 @@
 {
- "aggiornato": "2026-12-11T07:22:26.080Z",
+ "aggiornato": "2026-12-12T07:22:08.308Z",
  "articoli": [
+  {
+   "id": "2026-12-12-le-piogge-autunnali-ribaltano-la-siccita-nell-area-dei-four-",
+   "data": "2026-12-12",
+   "titolo": "Le piogge autunnali ribaltano la siccità nell’area dei Four Corners",
+   "sottotitolo": "Le mappe NASA delle acque sotterranee mostrano il rapido effetto delle piogge tra settembre e dicembre 2026.",
+   "categoria": "Clima",
+   "minuti": 4,
+   "copertina": "immagini/2026-12-12-le-piogge-autunnali-ribaltano-la-siccita-nell-area-dei-four--copertina.webp",
+   "miniatura": "immagini/2026-12-12-le-piogge-autunnali-ribaltano-la-siccita-nell-area-dei-four--mini.webp",
+   "fonte": "NASA Science",
+   "fonteUrl": "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/",
+   "fonteTitolo": "A Wet Turnaround for the Four Corners",
+   "file": "articoli/2026-12-12-le-piogge-autunnali-ribaltano-la-siccita-nell-area-dei-four-.json"
+  },
   {
    "id": "2026-12-11-capraia-rimosse-tre-reti-fantasma-dai-fondali-dell-isola",
    "data": "2026-12-11",
@@ -1785,6 +1799,15 @@
    "fonteTitolo": "La prevenzione del rischio idrogeologico ha un nuovo alleato: un radar sentinella per monitorare l’evoluzione delle frane",
    "quando": "2026-12-08T07:21:15.006Z",
    "perche": "stessa storia di 2026-11-24-a-civita-di-bagnoregio-un-radar-terrestre-per-seguire-gli-sp"
+  },
+  {
+   "id": "2026-12-12-quando-le-grandi-eruzioni-cambiano-il-clima-e-la-storia-euro",
+   "data": "2026-12-12",
+   "titolo": "Quando le grandi eruzioni cambiano il clima e la storia europea",
+   "fonteUrl": "https://ingvvulcani.com/2026/12/11/lombra-del-vulcano-come-le-grandi-eruzioni-del-passato-hanno-influenzato-il-clima-e-la-storia-europea/",
+   "fonteTitolo": "L’ombra del vulcano: come le grandi eruzioni del passato hanno influenzato il clima e la storia europea.",
+   "quando": "2026-12-12T07:21:17.849Z",
+   "perche": "stessa storia di 2026-11-20-le-misure-del-mare-di-tre-secoli-fa-aiutano-a-ricostruire-il"
   }
  ]
 }
