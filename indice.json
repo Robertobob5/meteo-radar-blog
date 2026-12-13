@@ -1,6 +1,20 @@
 {
- "aggiornato": "2026-12-12T07:22:08.308Z",
+ "aggiornato": "2026-12-13T07:21:44.786Z",
  "articoli": [
+  {
+   "id": "2026-12-13-shake-game-porta-la-prevenzione-sismica-nel-videogioco",
+   "data": "2026-12-13",
+   "titolo": "Shake Game porta la prevenzione sismica nel videogioco",
+   "sottotitolo": "Il progetto della Sezione di Pisa dell’INGV mostra come le scosse e gli interventi tempestivi possano cambiare il destino di un edificio.",
+   "categoria": "Terremoti",
+   "minuti": 3,
+   "copertina": "immagini/2026-12-13-shake-game-porta-la-prevenzione-sismica-nel-videogioco-copertina.webp",
+   "miniatura": "immagini/2026-12-13-shake-game-porta-la-prevenzione-sismica-nel-videogioco-mini.webp",
+   "fonte": "INGV Terremoti",
+   "fonteUrl": "https://ingvterremoti.com/2026/12/11/shake-game-il-videogioco-sulla-prevenzione-sismica-presentato-a-lucca-comics-games-2026/",
+   "fonteTitolo": "Shake Game: il videogioco sulla prevenzione sismica presentato a Lucca Comics & Games 2026",
+   "file": "articoli/2026-12-13-shake-game-porta-la-prevenzione-sismica-nel-videogioco.json"
+  },
   {
    "id": "2026-12-12-le-piogge-autunnali-ribaltano-la-siccita-nell-area-dei-four-",
    "data": "2026-12-12",

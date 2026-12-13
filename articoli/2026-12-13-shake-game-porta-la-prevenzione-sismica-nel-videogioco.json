@@ -1,0 +1,72 @@
+{
+ "id": "2026-12-13-shake-game-porta-la-prevenzione-sismica-nel-videogioco",
+ "data": "2026-12-13",
+ "scritto": "2026-12-13T07:21:44.785Z",
+ "titolo": "Shake Game porta la prevenzione sismica nel videogioco",
+ "sottotitolo": "Il progetto della Sezione di Pisa dell’INGV mostra come le scosse e gli interventi tempestivi possano cambiare il destino di un edificio.",
+ "categoria": "Terremoti",
+ "copertina": "immagini/2026-12-13-shake-game-porta-la-prevenzione-sismica-nel-videogioco-copertina.webp",
+ "copertinaAlt": "Illustrazione di una casa sottoposta a una scossa, con una stazione sismica e due personaggi immaginari del gioco.",
+ "miniatura": "immagini/2026-12-13-shake-game-porta-la-prevenzione-sismica-nel-videogioco-mini.webp",
+ "blocchi": [
+  {
+   "tipo": "paragrafo",
+   "testo": "Un videogioco per avvicinare ragazze, ragazzi e adulti alla prevenzione dal rischio sismico: è questo l’obiettivo di Shake Game, progettato da un gruppo di ricerca della Sezione di Pisa dell’Istituto Nazionale di Geofisica e Vulcanologia. Il gioco trasforma l’esperienza virtuale in un modo per osservare una relazione molto concreta: a una scossa più forte può corrispondere un danneggiamento più evidente dell’edificio, mentre interventi realizzati in tempo possono ridurre drasticamente l’impatto del sisma."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "La proposta è stata presentata ufficialmente durante Lucca Comics & Games 2026. Per l’occasione, la Sezione di Pisa dell’INGV ha partecipato alla manifestazione con uno stand insieme a Io Non Rischio, gestito da ANPAS. L’incontro con il pubblico ha puntato a sensibilizzare giovani e giovanissimi sui temi della sicurezza e della prevenzione sismica attraverso il gioco."
+  },
+  {
+   "tipo": "sottotitolo",
+   "testo": "Dal salto del giocatore alla risposta dell’edificio"
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "In Shake Game i giocatori possono produrre un piccolo terremoto, registrato da una stazione sismica. La stazione sismica è il punto del gioco in cui viene registrato il terremoto prodotto. L’azione parte dal salto: più forte è il salto del giocatore, maggiore è il danneggiamento visibile sulla struttura. Il gioco mostra quindi in tempo reale come l’edificio risponde alle scosse."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "La dinamica non si limita a mostrare il danno. Shake Game mette al centro anche la possibilità di intervenire prima che l’impatto diventi più grave. Realizzando tempestivi interventi di prevenzione, il giocatore può infatti ridurre drasticamente l’effetto del sisma sull’edificio. È questo il messaggio che guida il progetto: la prevenzione dal rischio sismico viene presentata come un’azione capace di fare una differenza visibile nella risposta della casa alle scosse."
+  },
+  {
+   "tipo": "immagine",
+   "alt": "Schema illustrato di una casa che risponde a una scossa, con danni diversi in presenza di interventi di prevenzione.",
+   "didascalia": "Nel gioco la forza del salto e gli interventi di prevenzione modificano il danneggiamento visibile dell’edificio.",
+   "file": "immagini/2026-12-13-shake-game-porta-la-prevenzione-sismica-nel-videogioco-1.webp"
+  },
+  {
+   "tipo": "sottotitolo",
+   "testo": "Una sfida tra danno e sicurezza"
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "La sfida di Shake Game ha due protagonisti. Da una parte c’è Fratturion, il personaggio cattivo intenzionato a far crollare l’edificio. Dall’altra c’è la dottoressa Resilia, impegnata a mettere in sicurezza la casa. I due ruoli rendono immediata l’idea al centro del videogioco: da un lato il danneggiamento causato dalle scosse, dall’altro gli interventi che servono a prevenirne o ridurne l’impatto."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Durante la manifestazione, gli ospiti più piccoli si sono divertiti a saltare oppure a essere rapidi nel prevenire i danni. Anche le persone più grandi hanno scelto di cimentarsi nel videogioco. L’esperienza allo stand ha così coinvolto pubblici diversi attorno allo stesso tema, usando una sfida virtuale per parlare di sicurezza e prevenzione sismica."
+  },
+  {
+   "tipo": "riquadro",
+   "titolo": "In breve",
+   "testo": "Shake Game è un videogioco ideato da un gruppo di ricerca della Sezione di Pisa dell’INGV. Permette di produrre un piccolo terremoto registrato da una stazione sismica e di vedere in tempo reale la risposta di un edificio. Salti più forti portano a danni più visibili, mentre interventi tempestivi di prevenzione possono ridurre drasticamente l’impatto del sisma. Il gioco è stato presentato a Lucca Comics & Games 2026."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "La presentazione di Shake Game propone quindi un percorso semplice da seguire anche per chi non ha familiarità con questi temi: si osserva una scossa, si vede la reazione della struttura e si sperimenta il valore di un intervento di prevenzione. In questo modo il videogioco collega il gesto del giocare a un messaggio sulla sicurezza, senza separare il divertimento dalla possibilità di comprendere perché la prevenzione dal rischio sismico sia importante."
+  }
+ ],
+ "parole": 525,
+ "minuti": 3,
+ "fonte": {
+  "nome": "INGV Terremoti",
+  "titolo": "Shake Game: il videogioco sulla prevenzione sismica presentato a Lucca Comics & Games 2026",
+  "url": "https://ingvterremoti.com/2026/12/11/shake-game-il-videogioco-sulla-prevenzione-sismica-presentato-a-lucca-comics-games-2026/",
+  "lingua": "it"
+ },
+ "generato": {
+  "testo": "gpt-5.6-terra",
+  "immagini": "gpt-image-2"
+ }
+}
