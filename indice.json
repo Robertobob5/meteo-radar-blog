@@ -1,6 +1,20 @@
 {
- "aggiornato": "2026-12-13T07:21:44.786Z",
+ "aggiornato": "2026-12-14T07:21:48.366Z",
  "articoli": [
+  {
+   "id": "2026-12-14-le-acque-della-california-costiera-raggiungono-temperature-r",
+   "data": "2026-12-14",
+   "titolo": "Le acque della California costiera raggiungono temperature record",
+   "sottotitolo": "Un’ondata di calore marina, il rafforzamento di El Niño e il riscaldamento dell’oceano si stanno sommando lungo la costa.",
+   "categoria": "Mare",
+   "minuti": 4,
+   "copertina": "immagini/2026-12-14-le-acque-della-california-costiera-raggiungono-temperature-r-copertina.webp",
+   "miniatura": "immagini/2026-12-14-le-acque-della-california-costiera-raggiungono-temperature-r-mini.webp",
+   "fonte": "NASA Science",
+   "fonteUrl": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
+   "fonteTitolo": "Record Heat in California’s Coastal Waters",
+   "file": "articoli/2026-12-14-le-acque-della-california-costiera-raggiungono-temperature-r.json"
+  },
   {
    "id": "2026-12-13-shake-game-porta-la-prevenzione-sismica-nel-videogioco",
    "data": "2026-12-13",
