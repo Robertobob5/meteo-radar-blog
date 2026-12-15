@@ -1,0 +1,108 @@
+{
+ "id": "2026-12-15-dieci-anni-di-emso-eric-lo-ionio-osservato-dal-fondo-del-mar",
+ "data": "2026-12-15",
+ "scritto": "2026-12-15T07:22:29.688Z",
+ "titolo": "Dieci anni di EMSO ERIC: lo Ionio osservato dal fondo del mare",
+ "sottotitolo": "Dagli osservatori sottomarini dell’INGV a una rete europea che studia terremoti, correnti e cambiamenti del mare profondo.",
+ "categoria": "Mare",
+ "copertina": "immagini/2026-12-15-dieci-anni-di-emso-eric-lo-ionio-osservato-dal-fondo-del-mar-copertina.webp",
+ "copertinaAlt": "Un osservatorio sul fondale dello Ionio collegato alla costa da un cavo sottomarino.",
+ "miniatura": "immagini/2026-12-15-dieci-anni-di-emso-eric-lo-ionio-osservato-dal-fondo-del-mar-mini.webp",
+ "blocchi": [
+  {
+   "tipo": "paragrafo",
+   "testo": "Al largo di Catania, a oltre duemila metri sotto la superficie dello Ionio, strumenti collegati alla terraferma registrano terremoti, correnti, temperatura e suoni del mare. I dati arrivano a terra in tempo reale. Questo sistema di osservazione è parte di una storia iniziata con le prime stazioni sottomarine e diventata, nel tempo, una rete europea dedicata allo studio del mare profondo e della colonna d’acqua, cioè la massa d’acqua compresa tra la superficie e il fondale."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Nel dicembre 2026 EMSO ERIC celebra dieci anni dalla sua costituzione. EMSO è l’infrastruttura europea per l’osservazione multidisciplinare del fondale e dell’acqua marina; ERIC significa Consorzio europeo per le infrastrutture di ricerca. L’INGV ha avuto un ruolo fin dalle origini del percorso, sviluppando tecnologie e competenze per portare le misure geofisiche e oceanografiche là dove le reti di monitoraggio terrestri non arrivano."
+  },
+  {
+   "tipo": "sottotitolo",
+   "testo": "Perché osservare il mare profondo"
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Per un Paese con circa 8000 chilometri di costa, estendere le osservazioni oltre la terraferma è un’esigenza scientifica naturale. Negli oceani avvengono processi collegati fra loro: circolazione delle masse d’acqua, scambi di calore e carbonio, interazioni tra la circolazione marina profonda e la crosta terrestre. Alcuni si sviluppano in pochi secondi, altri attraversano interi decenni."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Anche terremoti, faglie e strutture vulcaniche proseguono sotto il mare. Studiare questi fenomeni richiede di avvicinare gli strumenti ai luoghi in cui avvengono e di mantenere attive le osservazioni per tempi lunghi. Il mare profondo, però, è difficilmente accessibile: pressione, corrosione e necessità di ridurre i consumi rendono indispensabili soluzioni tecnologiche specifiche."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Le radici di questa esperienza risalgono al progetto europeo GEOSTAR, avviato nel 1995. L’obiettivo era realizzare un osservatorio multidisciplinare in grado di ospitare sensori geofisici e oceanografici e lavorare autonomamente per mesi ad alte profondità. I progetti successivi hanno permesso di perfezionare questi sistemi in diverse aree del Mediterraneo, nell’Atlantico e in Antartide. Sincronizzare i sensori, isolare il sismometro dalle vibrazioni della struttura e calibrare gli strumenti oceanografici sono passaggi essenziali per ottenere dati affidabili."
+  },
+  {
+   "tipo": "immagine",
+   "alt": "Schema del mare con un osservatorio sul fondo e strumenti disposti lungo la colonna d’acqua.",
+   "didascalia": "Le osservazioni sul fondale e nella colonna d’acqua permettono di seguire insieme processi geofisici e marini.",
+   "file": "immagini/2026-12-15-dieci-anni-di-emso-eric-lo-ionio-osservato-dal-fondo-del-mar-1.webp"
+  },
+  {
+   "tipo": "sottotitolo",
+   "testo": "Dallo Ionio dati in tempo reale"
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Lo Ionio occidentale è un laboratorio particolarmente adatto a questo tipo di ricerca. La Sicilia orientale è sismicamente attiva, si affaccia su strutture sommerse complesse ed è vicina all’Etna. Nello stesso tempo, lo Ionio è un crocevia della circolazione mediterranea, dove acque di diversa provenienza si incontrano e si mescolano. Un monitoraggio continuo può quindi affrontare, contemporaneamente, domande sulla Terra solida e sul funzionamento del mare."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Nel 2005 la collaborazione con INFN ha consentito di collegare gli osservatori di fondo mare dell’INGV alla terraferma attraverso un cavo elettro-ottico lungo circa 28 chilometri. Il cavo porta energia all’osservatorio multiparametrico NEMO-SN1 e trasmette i dati in tempo reale. Un osservatorio multiparametrico riunisce strumenti che misurano più caratteristiche fisiche e ambientali nello stesso luogo."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Durante l’eruzione dell’Etna del marzo 2013, NEMO-SN1 registrò un intenso tremore vulcanico. Alcune ore più tardi, uno strumento acustico usato per misurare le correnti marine rilevò un aumento del segnale riflesso, associato all’arrivo di particelle di cenere negli strati d’acqua più profondi. Lo stesso evento è stato così osservato attraverso il vulcano, l’atmosfera e il mare. L’osservatorio, oggi integrato anche nella rete sismica europea EIDA, contribuisce allo studio della crosta terrestre, del mantello e delle sorgenti sismiche in ambiente marino, oltre a sostenere lo sviluppo di sistemi di monitoraggio degli tsunami in mare aperto nel Mediterraneo."
+  },
+  {
+   "tipo": "sottotitolo",
+   "testo": "Le tracce del cambiamento nelle profondità"
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Il mare profondo non è immobile. Anche oltre duemila metri l’acqua cambia temperatura e salinità ed è attraversata da dinamiche in evoluzione. Uno studio basato su dati raccolti nel 2002–2003 e nel 2012–2013 ha mostrato perturbazioni di onde interne a grandi profondità. Le onde interne sono oscillazioni che si propagano fra strati d’acqua con densità diversa; la loro dinamica è influenzata dalle maree e dall’interazione con le forme del fondale."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Queste interazioni possono favorire il rimescolamento delle acque profonde, contribuendo a ridistribuire energia e calore immagazzinati dal mare su tempi lunghi. Le misure aiutano quindi a capire come possono cambiare la circolazione marina e il trasporto del calore sottratto all’atmosfera. Sotto i mille metri le osservazioni sono ancora frammentarie nello spazio e nel tempo: per distinguere riscaldamento, oscillazioni naturali e cambiamenti della circolazione servono serie continue e prolungate."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Nel 2026 un lavoro su Earth System Science Data ha pubblicato e condiviso serie oceanografiche controllate e armonizzate provenienti da diversi osservatori. Rendere confrontabili dati raccolti durante missioni differenti e con strumenti diversi consente di riutilizzarli per nuove analisi e per verificare i modelli."
+  },
+  {
+   "tipo": "sottotitolo",
+   "testo": "Una rete europea, nuovi strumenti nello Ionio"
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Nel 2006 EMSO è stato incluso nella prima roadmap europea di ESFRI, il forum che individua infrastrutture considerate prioritarie per il futuro della ricerca in Europa. Due anni più tardi è iniziato il progetto preparatorio per costruirne la governance, coordinato dall’INGV. Nel settembre 2016 è nato EMSO ERIC, fondato da Italia, Francia, Grecia, Irlanda, Portogallo, Romania, Spagna e Regno Unito."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Nel 2026 EMSO ERIC riunisce otto Paesi membri, con 14 infrastrutture regionali in 21 siti dall’Atlantico settentrionale al Mediterraneo e al Mar Nero. Nel complesso vengono misurate circa 125 variabili marine. L’INGV ospita la sede legale del consorzio, rappresenta l’Italia e coordina la partecipazione italiana."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Nel nodo Western Ionian Sea, al largo di Catania, alla fine del 2023 è stata raggiunta la configurazione attuale: gli osservatori sul fondale CALIPSO e DIONE, insieme a GALATEA, una linea di strumenti ancorata al fondo che osserva un chilometro e mezzo di colonna d’acqua. L’infrastruttura comprende anche uno SMART Cable di 21 chilometri: un cavo di telecomunicazione con sensori integrati per temperatura, pressione e movimenti del fondale. Oltre a trasmettere informazioni, il cavo diventa così un osservatorio distribuito lungo il proprio percorso."
+  },
+  {
+   "tipo": "riquadro",
+   "titolo": "In breve",
+   "testo": "EMSO ERIC mette in comune osservatori, tecnologie, competenze e dati per studiare il mare profondo. I dati prodotti servono a indagare terremoti e rischi naturali, osservare le trasformazioni del mare e comprenderne lo stato anche alle grandi profondità. L’infrastruttura è accessibile anche come laboratorio condiviso: ricercatori e imprese possono testare strumenti, svolgere esperimenti, effettuare misure e sviluppare applicazioni usando servizi già disponibili."
+  }
+ ],
+ "parole": 993,
+ "minuti": 5,
+ "fonte": {
+  "nome": "INGV Ambiente",
+  "titolo": "Dieci anni di EMSO ERIC : dallo Ionio all’Europa l’esperienza dell’INGV",
+  "url": "https://ingvambiente.com/2026/12/15/dieci-anni-di-emso-eric-dallo-ionio-alleuropa-lesperienza-dellingv/",
+  "lingua": "it"
+ },
+ "generato": {
+  "testo": "gpt-5.6-terra",
+  "immagini": "gpt-image-2"
+ }
+}
