@@ -1,6 +1,20 @@
 {
- "aggiornato": "2026-12-15T07:22:29.688Z",
+ "aggiornato": "2026-12-16T07:22:22.423Z",
  "articoli": [
+  {
+   "id": "2026-12-16-le-shakemap-storiche-trasformano-le-testimonianze-del-passat",
+   "data": "2026-12-16",
+   "titolo": "Le ShakeMap storiche trasformano le testimonianze del passato in mappe dello scuotimento",
+   "sottotitolo": "L’iniziativa ShakeMap-EU ricostruisce gli effetti dei terremoti storici in Italia e in Europa anche dove non esistono registrazioni strumentali.",
+   "categoria": "Terremoti",
+   "minuti": 4,
+   "copertina": "immagini/2026-12-16-le-shakemap-storiche-trasformano-le-testimonianze-del-passat-copertina.webp",
+   "miniatura": "immagini/2026-12-16-le-shakemap-storiche-trasformano-le-testimonianze-del-passat-mini.webp",
+   "fonte": "INGV Terremoti",
+   "fonteUrl": "https://ingvterremoti.com/2026/12/15/ricostruire-lo-scuotimento-dei-terremoti-del-passato-le-shakemap-storiche-dellitalia-e-delleuropa/",
+   "fonteTitolo": "Ricostruire lo scuotimento dei terremoti del passato: le ShakeMap storiche dell’Italia e dell’Europa",
+   "file": "articoli/2026-12-16-le-shakemap-storiche-trasformano-le-testimonianze-del-passat.json"
+  },
   {
    "id": "2026-12-15-dieci-anni-di-emso-eric-lo-ionio-osservato-dal-fondo-del-mar",
    "data": "2026-12-15",
@@ -1850,6 +1864,15 @@
    "fonteTitolo": "L’ombra del vulcano: come le grandi eruzioni del passato hanno influenzato il clima e la storia europea.",
    "quando": "2026-12-12T07:21:17.849Z",
    "perche": "stessa storia di 2026-11-20-le-misure-del-mare-di-tre-secoli-fa-aiutano-a-ricostruire-il"
+  },
+  {
+   "id": "2026-12-16-cnr-itc-tra-le-cento-storie-dell-innovazione-per-la-sicurezz",
+   "data": "2026-12-16",
+   "titolo": "CNR-ITC tra le cento storie dell’innovazione per la sicurezza sismica",
+   "fonteUrl": "https://www.cnr.it/it/news/14902/l-istituto-per-le-tecnologie-della-costruzione-tra-le-100-italian-stories-seismic-safety-l-italia-che-innova-per-la-sicurezza-sismica",
+   "fonteTitolo": "L'Istituto per le Tecnologie della Costruzione tra le 100 Italian Stories - Seismic Safety: l'Italia che innova per la sicurezza sismica",
+   "quando": "2026-12-16T07:21:17.496Z",
+   "perche": "stessa storia di 2026-08-26-una-story-map-ripercorre-la-sequenza-sismica-del-2016-17-e-l"
   }
  ]
 }

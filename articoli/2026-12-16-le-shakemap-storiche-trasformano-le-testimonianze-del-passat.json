@@ -1,0 +1,96 @@
+{
+ "id": "2026-12-16-le-shakemap-storiche-trasformano-le-testimonianze-del-passat",
+ "data": "2026-12-16",
+ "scritto": "2026-12-16T07:22:22.422Z",
+ "titolo": "Le ShakeMap storiche trasformano le testimonianze del passato in mappe dello scuotimento",
+ "sottotitolo": "L’iniziativa ShakeMap-EU ricostruisce gli effetti dei terremoti storici in Italia e in Europa anche dove non esistono registrazioni strumentali.",
+ "categoria": "Terremoti",
+ "copertina": "immagini/2026-12-16-le-shakemap-storiche-trasformano-le-testimonianze-del-passat-copertina.webp",
+ "copertinaAlt": "Illustrazione di documenti storici che diventano una mappa colorata dello scuotimento sismico.",
+ "miniatura": "immagini/2026-12-16-le-shakemap-storiche-trasformano-le-testimonianze-del-passat-mini.webp",
+ "blocchi": [
+  {
+   "tipo": "paragrafo",
+   "testo": "Quando avviene un terremoto, le mappe dello scuotimento sismico, chiamate ShakeMap, aiutano a descrivere come le vibrazioni si sono distribuite sul territorio. Per gli eventi recenti queste mappe uniscono le misure delle stazioni sismiche ai modelli che stimano come lo scuotimento diminuisca allontanandosi dall’epicentro, cioè dal punto della superficie terrestre sopra la zona in cui ha origine il sisma. Ma gran parte della storia sismica europea precede le reti di monitoraggio moderne: per molti terremoti avvenuti nei secoli passati non esiste alcun sismogramma."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "L’iniziativa europea ShakeMap-EU, coordinata dall’INGV, applica ora lo stesso approccio anche ai terremoti storici. L’obiettivo è ricostruire mappe continue dello scuotimento partendo dalle testimonianze raccolte nei documenti del passato. Cronache, lettere, relazioni tecniche e materiali d’archivio possono infatti conservare descrizioni degli effetti prodotti da una scossa su persone, edifici e ambiente."
+  },
+  {
+   "tipo": "sottotitolo",
+   "testo": "Dalle fonti storiche ai dati sul terreno"
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Queste descrizioni vengono analizzate dalla sismologia storica e trasformate in osservazioni macrosismiche: sono valutazioni degli effetti del terremoto in una determinata località. A ogni località viene assegnato un grado di intensità macrosismica, in base a ciò che le fonti raccontano, per esempio edifici crollati o danneggiati oppure una scossa soltanto avvertita dalla popolazione. I singoli dati sono indicati come punti di dati macrosismici."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "La loro distribuzione geografica permette di stimare, attraverso algoritmi calibrati appositamente, la localizzazione e la magnitudo del terremoto. Il software ShakeMap combina poi le osservazioni disponibili con modelli scientifici che descrivono l’attenuazione dello scuotimento, cioè la sua diminuzione con la distanza dall’epicentro. Tiene inoltre conto delle caratteristiche del terreno, che in alcune aree possono amplificare le vibrazioni."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Il risultato non è soltanto una raccolta di punti, ma un campo continuo dello scuotimento sull’intero territorio colpito, comprese le aree per le quali non sono disponibili testimonianze. Oltre all’intensità macrosismica, le mappe possono rappresentare parametri fisici come l’accelerazione di picco del suolo, cioè la massima accelerazione subita dal terreno durante la scossa, la velocità di picco del suolo e le accelerazioni spettrali, usate per descrivere la risposta del terreno a vibrazioni di caratteristiche diverse."
+  },
+  {
+   "tipo": "immagine",
+   "alt": "Schema visivo del passaggio da osservazioni sparse a una mappa continua dello scuotimento.",
+   "didascalia": "Le osservazioni raccolte località per località possono diventare una stima continua dello scuotimento.",
+   "file": "immagini/2026-12-16-le-shakemap-storiche-trasformano-le-testimonianze-del-passat-1.webp"
+  },
+  {
+   "tipo": "sottotitolo",
+   "testo": "Il banco di prova italiano"
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Prima dell’estensione europea, il metodo è stato sviluppato e verificato in Italia. Il paese dispone del Database Macrosismico Italiano, una banca dati particolarmente ricca di informazioni sugli effetti dei terremoti. Da questo lavoro è nato un atlante di ShakeMap storiche dedicato a 79 terremoti avvenuti in Italia tra il 1117 e il 1968, con magnitudo pari o superiore a 6.0. L’atlante è stato costruito a partire da 12.632 punti di intensità."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Questo archivio ha permesso anche di confrontare due modi di configurare ShakeMap per gli eventi storici. Un primo metodo stima il moto del suolo con un modello di attenuazione e converte poi quella stima in intensità; il secondo usa una relazione diretta tra intensità, magnitudo e distanza. La verifica ha mostrato una buona stabilità in tutti i casi analizzati. La prima configurazione, però, ha raggiunto una maggiore concordanza con i dati osservati ed è stata scelta per l’Atlante delle ShakeMap Storiche."
+  },
+  {
+   "tipo": "sottotitolo",
+   "testo": "Una base comune per l’Europa"
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Per ricostruire lo scuotimento su scala europea servono dati omogenei sulla localizzazione, sulla magnitudo e sulle intensità macrosismiche. Per questo sono state usate due piattaforme dell’infrastruttura di ricerca europea EPOS. AHEAD raccoglie dati, parametri e bibliografia sui terremoti storici da nodi regionali, studi dedicati a singoli eventi e cataloghi regionali. EPICA è invece un catalogo continentale dei terremoti precedenti alle registrazioni strumentali."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Nel periodo compreso tra il 1000 e il 1899, EPICA e AHEAD contano 583 terremoti con magnitudo pari o superiore a 5.5. EPICA seleziona gli studi più completi quando sono disponibili più ricostruzioni dello stesso evento e ricalcola localizzazioni e magnitudo con criteri omogenei, senza fermarsi ai confini nazionali. Lo scopo è rendere confrontabili in tutta Europa le ricostruzioni dello scuotimento storico, perché ottenute secondo lo stesso schema."
+  },
+  {
+   "tipo": "riquadro",
+   "titolo": "Dove trovare le mappe",
+   "testo": "Le ShakeMap storiche europee sono disponibili sul sito ShakeMap-EU, nella sezione ARCHIVE. Per ciascun terremoto sono consultabili e scaricabili mappe di intensità macrosismica, accelerazione di picco del suolo, velocità di picco del suolo e accelerazione spettrale. Ogni evento riporta anche il riferimento allo studio storico da cui deriva il campo macrosismico."
+  },
+  {
+   "tipo": "sottotitolo",
+   "testo": "Perché queste ricostruzioni contano"
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Le ShakeMap storiche danno una forma quantitativa moderna a osservazioni raccolte nel corso dei secoli. Per la ricerca, permettono di confrontare terremoti storici e strumentali in un formato comune e di verificare i modelli che descrivono l’attenuazione dello scuotimento. Per gli studi su pericolosità e rischio sismico, estendono le informazioni oltre l’epoca delle misure dirette: gli ingegneri sismici possono descrivere gli eventi del passato anche in termini di accelerazione e velocità del suolo, a supporto di scenari, analisi di vulnerabilità e valutazioni del rischio."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "C’è infine un valore specifico per i dati macrosismici stessi. Le testimonianze storiche, oltre a raccontare ciò che accadde in singole località, trovano nuove applicazioni quantitative. Le ShakeMap storiche diventano così un ponte fra sismologia, ingegneria e storia: documenti antichi e studi storico-sismologici contribuiscono a costruire una lettura coerente dello scuotimento dei grandi terremoti del passato."
+  }
+ ],
+ "parole": 823,
+ "minuti": 4,
+ "fonte": {
+  "nome": "INGV Terremoti",
+  "titolo": "Ricostruire lo scuotimento dei terremoti del passato: le ShakeMap storiche dell’Italia e dell’Europa",
+  "url": "https://ingvterremoti.com/2026/12/15/ricostruire-lo-scuotimento-dei-terremoti-del-passato-le-shakemap-storiche-dellitalia-e-delleuropa/",
+  "lingua": "it"
+ },
+ "generato": {
+  "testo": "gpt-5.6-terra",
+  "immagini": "gpt-image-2"
+ }
+}
