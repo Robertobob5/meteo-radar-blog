@@ -1,0 +1,80 @@
+{
+ "id": "2026-12-17-terra-conclude-quasi-27-anni-di-osservazioni-della-terra",
+ "data": "2026-12-17",
+ "scritto": "2026-12-17T07:21:37.058Z",
+ "titolo": "Terra conclude quasi 27 anni di osservazioni della Terra",
+ "sottotitolo": "L’ultima immagine del satellite NASA confronta la costa del Golfo con una delle sue prime riprese del 2000.",
+ "categoria": "Spazio",
+ "copertina": "immagini/2026-12-17-terra-conclude-quasi-27-anni-di-osservazioni-della-terra-copertina.webp",
+ "copertinaAlt": "Illustrazione della costa del Golfo e del delta del Mississippi osservati dallo spazio.",
+ "miniatura": "immagini/2026-12-17-terra-conclude-quasi-27-anni-di-osservazioni-della-terra-mini.webp",
+ "blocchi": [
+  {
+   "tipo": "paragrafo",
+   "testo": "Il satellite Terra della NASA ha concluso le sue osservazioni scientifiche dopo quasi 27 anni di attività. La sua ultima immagine della Terra mette a confronto due momenti della stessa area: la costa del Golfo, dalla fascia costiera del Texas meridionale fino al delta del Mississippi. A sinistra c’è una delle prime scene riprese dallo strumento MODIS il 24 febbraio 2000; a destra, l’ultima ripresa della medesima zona, acquisita il 30 novembre 2026."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Terra ha smesso di raccogliere dati scientifici il 1° dicembre 2026, ma quel giorno non era passato sopra questa parte del pianeta. Le due immagini non mostrano con la stessa chiarezza il paesaggio: nella scena del 2000 le nuvole coprono gran parte delle terre emerse, mentre il mare al largo appare per lo più libero. Nell’immagine più recente il cielo è in gran parte sereno, tranne che sulla Louisiana orientale e in alcune aree offshore."
+  },
+  {
+   "tipo": "sottotitolo",
+   "testo": "Una serie quotidiana oltre le nuvole"
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Le nubi rendono difficile riconoscere, in questo singolo confronto, molti dei cambiamenti avvenuti tra terra e acqua nel delta. Ma le osservazioni quotidiane di Terra hanno permesso di colmare questi vuoti nel tempo. I dati di MODIS hanno aiutato gli scienziati a quantificare, nell’arco di due decenni, le variazioni della concentrazione di sedimenti nel delta: i sedimenti sono particelle trasportate dall’acqua."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Lo stesso insieme di dati ha inoltre mostrato le inondazioni lungo la costa del Golfo dopo l’uragano Katrina nel 2005 e l’uragano Harvey nel 2017, e ha documentato la chiazza di petrolio rimasta vicino al delta nel 2010. La forza della missione non è stata quindi soltanto la singola immagine, ma la continuità delle osservazioni ripetute giorno dopo giorno."
+  },
+  {
+   "tipo": "immagine",
+   "alt": "Confronto visivo fra una costa del Golfo nuvolosa e una quasi serena, con il delta del Mississippi.",
+   "didascalia": "Le immagini di Terra permettono di confrontare lo stesso territorio in momenti diversi, anche quando le nuvole limitano la vista.",
+   "file": "immagini/2026-12-17-terra-conclude-quasi-27-anni-di-osservazioni-della-terra-1.webp"
+  },
+  {
+   "tipo": "sottotitolo",
+   "testo": "Gli strumenti a bordo"
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Terra era stato lanciato il 18 dicembre 1999 come primo satellite di punta dell’Earth Observing System, una flotta progettata per studiare il pianeta come un sistema connesso. Oltre a MODIS, lo strumento che acquisiva immagini a risoluzione moderata, il satellite portava altri quattro strumenti. Insieme hanno offerto osservazioni della superficie, dell’atmosfera e dell’energia del pianeta."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "ASTER ha raccolto immagini stereo, cioè immagini della stessa zona viste da prospettive diverse, usate per produrre un modello digitale globale delle elevazioni. CERES ha fornito dati per calcolare quanta energia la Terra assorbe e quanta ne rimanda nello spazio. MISR ha osservato il pianeta da più angolazioni, ricavando l’altezza di fumo e pennacchi vulcanici e informazioni su altre particelle sospese nell’aria. MOPITT ha seguito il monossido di carbonio prodotto da incendi e inquinamento."
+  },
+  {
+   "tipo": "sottotitolo",
+   "testo": "Un archivio che resta disponibile"
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Nel corso della missione, MODIS ha registrato anche alcuni grandi cambiamenti del pianeta: il continuo restringimento del lago d’Aral nell’Asia centrale e il collasso della piattaforma di ghiaccio Larsen B in Antartide. Insieme alle osservazioni dello strumento MODIS sul satellite Aqua della NASA, i dati hanno aiutato a mappare le tendenze globali di aumento della vegetazione."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "MODIS è stato l’ultimo strumento di Terra a essere spento. Il carburante rimasto servirà a ridurre l’orbita del veicolo prima della sua completa dismissione. La missione era stata progettata per sei anni, ma lascia un archivio di quasi 27 anni che gli scienziati possono continuare a consultare. Aqua continua a raccogliere dati MODIS simili, passando però nel pomeriggio anziché al mattino; gli strumenti VIIRS sui satelliti NOAA-20 e NOAA-21 proseguono la serie delle osservazioni quotidiane."
+  },
+  {
+   "tipo": "riquadro",
+   "titolo": "In breve",
+   "testo": "Terra ha osservato la Terra dal 1999 al 2026. La sua prima e ultima vista della costa del Golfo mostrano il valore di una lunga serie di immagini: seguire nel tempo sedimenti, inondazioni, fumo, ghiacci, vegetazione e altri cambiamenti del pianeta."
+  }
+ ],
+ "parole": 584,
+ "minuti": 3,
+ "fonte": {
+  "nome": "NASA Science",
+  "titolo": "Terra’s Parting Shot",
+  "url": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
+  "lingua": "en"
+ },
+ "generato": {
+  "testo": "gpt-5.6-terra",
+  "immagini": "gpt-image-2"
+ }
+}

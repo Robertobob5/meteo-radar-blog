@@ -1,6 +1,20 @@
 {
- "aggiornato": "2026-12-16T07:22:22.423Z",
+ "aggiornato": "2026-12-17T07:21:37.058Z",
  "articoli": [
+  {
+   "id": "2026-12-17-terra-conclude-quasi-27-anni-di-osservazioni-della-terra",
+   "data": "2026-12-17",
+   "titolo": "Terra conclude quasi 27 anni di osservazioni della Terra",
+   "sottotitolo": "L’ultima immagine del satellite NASA confronta la costa del Golfo con una delle sue prime riprese del 2000.",
+   "categoria": "Spazio",
+   "minuti": 3,
+   "copertina": "immagini/2026-12-17-terra-conclude-quasi-27-anni-di-osservazioni-della-terra-copertina.webp",
+   "miniatura": "immagini/2026-12-17-terra-conclude-quasi-27-anni-di-osservazioni-della-terra-mini.webp",
+   "fonte": "NASA Science",
+   "fonteUrl": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
+   "fonteTitolo": "Terra’s Parting Shot",
+   "file": "articoli/2026-12-17-terra-conclude-quasi-27-anni-di-osservazioni-della-terra.json"
+  },
   {
    "id": "2026-12-16-le-shakemap-storiche-trasformano-le-testimonianze-del-passat",
    "data": "2026-12-16",
