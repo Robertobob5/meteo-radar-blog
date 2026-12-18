@@ -1,0 +1,84 @@
+{
+ "id": "2026-12-18-dati-e-gemelli-digitali-per-rendere-le-citta-piu-resilienti-",
+ "data": "2026-12-18",
+ "scritto": "2026-12-18T07:21:44.955Z",
+ "titolo": "Dati e Gemelli Digitali per rendere le città più resilienti al clima",
+ "sottotitolo": "Al G7 Ambiente di Parigi, il CNR ha presentato un approccio per collegare conoscenze, modelli e politiche urbane.",
+ "categoria": "Clima",
+ "copertina": "immagini/2026-12-18-dati-e-gemelli-digitali-per-rendere-le-citta-piu-resilienti--copertina.webp",
+ "copertinaAlt": "Illustrazione di una città con edifici, aree verdi e dati ambientali collegati tra loro.",
+ "miniatura": "immagini/2026-12-18-dati-e-gemelli-digitali-per-rendere-le-citta-piu-resilienti--mini.webp",
+ "blocchi": [
+  {
+   "tipo": "paragrafo",
+   "testo": "Come si prepara una città alle conseguenze del cambiamento climatico? La risposta non riguarda soltanto il singolo edificio, ma il modo in cui edifici, infrastrutture, ambiente e caratteristiche sociali di un territorio si influenzano reciprocamente. Questo è stato uno dei temi al centro del confronto del G7 Ambiente svoltosi a Parigi, dove il CNR ha portato un contributo dedicato all’uso integrato di dati, modelli e strumenti di simulazione per rafforzare la resilienza climatica urbana."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "L’incontro, riunito dalla presidenza francese del G7, era dedicato agli obiettivi della Real Estate Resilience for Prosperity Partnership, una collaborazione orientata a rendere più resilienti al clima gli edifici e le città. Al tavolo erano presenti rappresentanti istituzionali, organizzazioni internazionali ed esperti scientifici, insieme ai Paesi del G7 e all’Unione europea. Hanno partecipato anche organismi e reti impegnati nella resilienza climatica, nello sviluppo urbano sostenibile e nella governance delle politiche di adattamento."
+  },
+  {
+   "tipo": "sottotitolo",
+   "testo": "Ridurre la vulnerabilità del patrimonio costruito"
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Il confronto ha posto l’attenzione sulla vulnerabilità del patrimonio costruito, cioè dell’insieme di edifici e strutture presenti nelle città, rispetto alle ondate di calore e alle inondazioni. Per affrontare questi rischi, i partecipanti hanno evidenziato la necessità di strategie comuni: dati più accessibili e interoperabili, buone pratiche condivise e strumenti innovativi capaci di sostenere le politiche pubbliche. Per interoperabilità si intende la possibilità di usare e mettere in relazione informazioni provenienti da sistemi diversi."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "L’Italia ha contribuito attraverso il Ministero dell’Ambiente e della Sicurezza Energetica e la Presidenza del Consiglio dei Ministri, con il contributo scientifico del Consiglio Nazionale delle Ricerche. Il contributo italiano ha messo in valore il legame fra politiche nazionali di adattamento, esperienze dei territori e strumenti avanzati per conoscere e simulare i sistemi urbani."
+  },
+  {
+   "tipo": "immagine",
+   "alt": "Schema illustrato di una città esposta al caldo e al rischio di inondazione.",
+   "didascalia": "Ondate di calore e inondazioni sono fra i rischi considerati nel confronto sulla resilienza del patrimonio costruito.",
+   "file": "immagini/2026-12-18-dati-e-gemelli-digitali-per-rendere-le-citta-piu-resilienti--1.webp"
+  },
+  {
+   "tipo": "sottotitolo",
+   "testo": "La città come sistema interconnesso"
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "In questo contesto, il CISC CNR ha presentato l’esperienza dell’Urban Intelligence Science Hub, un approccio scientifico e metodologico che integra dati ambientali e territoriali, ontologie, Gemelli Digitali e sistemi di supporto alle decisioni. I sistemi di supporto alle decisioni sono strumenti che aiutano a collegare le informazioni disponibili alle scelte da compiere. L’obiettivo è mettere a disposizione delle politiche pubbliche una base di conoscenza più coordinata."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "La proposta parte dalla città intesa come un sistema complesso e interconnesso. In questa prospettiva, la resilienza di un edificio non dipende esclusivamente dalle sue caratteristiche: contano anche le condizioni ambientali, le infrastrutture e gli aspetti sociali del contesto urbano in cui si trova. Per questo la conoscenza dei rischi climatici richiede di tenere insieme elementi diversi, anziché considerarli separatamente."
+  },
+  {
+   "tipo": "sottotitolo",
+   "testo": "Un linguaggio comune per confrontare le informazioni"
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Un elemento centrale del contributo scientifico riguarda l’impiego di un’ontologia condivisa. In questo caso, un’ontologia è una base semantica comune, cioè un insieme condiviso di significati per organizzare e mettere in relazione le informazioni. Il suo impiego può armonizzare i dati raccolti attraverso i questionari dell’OCSE e rendere confrontabili dati, indicatori e buone pratiche dei Paesi membri del G7."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "L’approccio proposto dal CNR punta così a superare la frammentazione delle informazioni e a sostenere metodologie comuni per valutare la resilienza climatica del patrimonio costruito. Il messaggio presentato al G7 è la necessità di una metodologia condivisa che metta in relazione dati, modelli, scenari e politiche pubbliche, senza perdere le specificità dei singoli territori e rendendo al tempo stesso confrontabili le esperienze dei diversi Paesi."
+  },
+  {
+   "tipo": "riquadro",
+   "titolo": "In breve",
+   "testo": "Il CNR ha presentato al G7 un approccio basato sull’integrazione di dati ambientali e territoriali, Gemelli Digitali e strumenti di supporto alle decisioni. La finalità è costruire conoscenze confrontabili e utili a politiche capaci di anticipare i rischi climatici, passando dalla resilienza dei singoli edifici a quella dell’intera città."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Secondo il contributo del CNR, la Scienza delle Città può offrire un apporto concreto alla costruzione di politiche pubbliche orientate ad anticipare i rischi climatici e a guidare uno sviluppo urbano più sostenibile, sicuro e inclusivo. La sfida indicata dal confronto di Parigi è quindi condividere metodi e informazioni, così che la conoscenza prodotta in contesti diversi possa diventare una risorsa comune per le città."
+  }
+ ],
+ "parole": 656,
+ "minuti": 3,
+ "fonte": {
+  "nome": "CNR",
+  "titolo": "Il CNR al G7 Ambiente di Parigi: Urban Intelligence e Gemelli Digitali per la resilienza climatica delle città",
+  "url": "https://www.cnr.it/it/news/14918/il-cnr-al-g7-ambiente-di-parigi-urban-intelligence-e-gemelli-digitali-per-la-resilienza-climatica-delle-citta",
+  "lingua": "it"
+ },
+ "generato": {
+  "testo": "gpt-5.6-terra",
+  "immagini": "gpt-image-2"
+ }
+}

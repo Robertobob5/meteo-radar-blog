@@ -1,6 +1,20 @@
 {
- "aggiornato": "2026-12-17T07:21:37.058Z",
+ "aggiornato": "2026-12-18T07:21:44.955Z",
  "articoli": [
+  {
+   "id": "2026-12-18-dati-e-gemelli-digitali-per-rendere-le-citta-piu-resilienti-",
+   "data": "2026-12-18",
+   "titolo": "Dati e Gemelli Digitali per rendere le città più resilienti al clima",
+   "sottotitolo": "Al G7 Ambiente di Parigi, il CNR ha presentato un approccio per collegare conoscenze, modelli e politiche urbane.",
+   "categoria": "Clima",
+   "minuti": 3,
+   "copertina": "immagini/2026-12-18-dati-e-gemelli-digitali-per-rendere-le-citta-piu-resilienti--copertina.webp",
+   "miniatura": "immagini/2026-12-18-dati-e-gemelli-digitali-per-rendere-le-citta-piu-resilienti--mini.webp",
+   "fonte": "CNR",
+   "fonteUrl": "https://www.cnr.it/it/news/14918/il-cnr-al-g7-ambiente-di-parigi-urban-intelligence-e-gemelli-digitali-per-la-resilienza-climatica-delle-citta",
+   "fonteTitolo": "Il CNR al G7 Ambiente di Parigi: Urban Intelligence e Gemelli Digitali per la resilienza climatica delle città",
+   "file": "articoli/2026-12-18-dati-e-gemelli-digitali-per-rendere-le-citta-piu-resilienti-.json"
+  },
   {
    "id": "2026-12-17-terra-conclude-quasi-27-anni-di-osservazioni-della-terra",
    "data": "2026-12-17",
