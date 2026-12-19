@@ -1,0 +1,64 @@
+{
+ "id": "2026-12-19-wind-chill-la-mappa-di-arpa-veneto-mostra-il-freddo-percepit",
+ "data": "2026-12-19",
+ "scritto": "2026-12-19T07:21:47.586Z",
+ "titolo": "Wind Chill: la mappa di Arpa Veneto mostra il freddo percepito",
+ "sottotitolo": "Un servizio online riunisce l’indice di raffreddamento delle stazioni nivometeorologiche e i dati orari recenti.",
+ "categoria": "Atmosfera",
+ "copertina": "immagini/2026-12-19-wind-chill-la-mappa-di-arpa-veneto-mostra-il-freddo-percepit-copertina.webp",
+ "copertinaAlt": "Paesaggio montano invernale con neve, vento e una stazione meteorologica sullo sfondo.",
+ "miniatura": "immagini/2026-12-19-wind-chill-la-mappa-di-arpa-veneto-mostra-il-freddo-percepit-mini.webp",
+ "blocchi": [
+  {
+   "tipo": "paragrafo",
+   "testo": "Arpa Veneto ha reso disponibile una mappa dedicata all’indice Wind Chill, cioè all’indice di raffreddamento che indica la temperatura percepita dal corpo umano quando bassa temperatura e vento agiscono insieme. Il servizio utilizza le stazioni della rete nivometeorologica, la rete che raccoglie osservazioni su neve e condizioni meteorologiche."
+  },
+  {
+   "tipo": "sottotitolo",
+   "testo": "Perché il vento fa sentire più freddo"
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Quando la pelle è esposta al vento, il corpo può percepire una temperatura più bassa di quella effettiva. Il vento favorisce infatti la dispersione di calore e accentua la sensazione di freddo. La percezione e gli effetti del raffreddamento restano però soggettivi, perché dipendono anche dalle condizioni fisiche personali."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "L’effetto Wind Chill è particolarmente importante per la sicurezza di appassionati e professionisti che frequentano l’alta quota in inverno. In condizioni particolari, può essere un elemento rilevante anche nelle zone di pianura più ventilate."
+  },
+  {
+   "tipo": "immagine",
+   "alt": "Una stazione di monitoraggio in un ambiente montano innevato attraversato dal vento.",
+   "didascalia": "L’indice combina l’effetto della bassa temperatura e del vento sulla temperatura percepita.",
+   "file": "immagini/2026-12-19-wind-chill-la-mappa-di-arpa-veneto-mostra-il-freddo-percepit-1.webp"
+  },
+  {
+   "tipo": "sottotitolo",
+   "testo": "Dati orari e colori sulla mappa"
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "La mappa presenta l’indice di raffreddamento per le stazioni della rete nivometeorologica di Arpa Veneto. Selezionando un punto della mappa, è possibile accedere ai dati orari degli ultimi tre giorni della stazione scelta."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "I colori aiutano a valutare visivamente l’andamento complessivo dell’indice nel periodo considerato. In questo modo la mappa offre una lettura immediata delle condizioni di raffreddamento rilevate dalle diverse stazioni."
+  },
+  {
+   "tipo": "riquadro",
+   "titolo": "In breve",
+   "testo": "Il nuovo servizio online di Arpa Veneto mostra l’indice Wind Chill nelle stazioni della rete nivometeorologica. L’indice descrive come vento e bassa temperatura possano far percepire un freddo maggiore rispetto alla temperatura effettiva, con dati orari disponibili per gli ultimi tre giorni."
+  }
+ ],
+ "parole": 248,
+ "minuti": 2,
+ "fonte": {
+  "nome": "SNPA · le Arpa d’Italia",
+  "titolo": "Indice Wind Chill, il nuovo servizio online di Arpa Veneto",
+  "url": "https://www.snpambiente.it/notizie/temi/meteo/indice-wind-chill-il-nuovo-servizio-online-di-arpa-veneto/?utm_source=rss&utm_medium=rss&utm_campaign=indice-wind-chill-il-nuovo-servizio-online-di-arpa-veneto",
+  "lingua": "it"
+ },
+ "generato": {
+  "testo": "gpt-5.6-terra",
+  "immagini": "gpt-image-2"
+ }
+}

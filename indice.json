@@ -1,6 +1,20 @@
 {
- "aggiornato": "2026-12-18T07:21:44.955Z",
+ "aggiornato": "2026-12-19T07:21:47.586Z",
  "articoli": [
+  {
+   "id": "2026-12-19-wind-chill-la-mappa-di-arpa-veneto-mostra-il-freddo-percepit",
+   "data": "2026-12-19",
+   "titolo": "Wind Chill: la mappa di Arpa Veneto mostra il freddo percepito",
+   "sottotitolo": "Un servizio online riunisce l’indice di raffreddamento delle stazioni nivometeorologiche e i dati orari recenti.",
+   "categoria": "Atmosfera",
+   "minuti": 2,
+   "copertina": "immagini/2026-12-19-wind-chill-la-mappa-di-arpa-veneto-mostra-il-freddo-percepit-copertina.webp",
+   "miniatura": "immagini/2026-12-19-wind-chill-la-mappa-di-arpa-veneto-mostra-il-freddo-percepit-mini.webp",
+   "fonte": "SNPA · le Arpa d’Italia",
+   "fonteUrl": "https://www.snpambiente.it/notizie/temi/meteo/indice-wind-chill-il-nuovo-servizio-online-di-arpa-veneto/?utm_source=rss&utm_medium=rss&utm_campaign=indice-wind-chill-il-nuovo-servizio-online-di-arpa-veneto",
+   "fonteTitolo": "Indice Wind Chill, il nuovo servizio online di Arpa Veneto",
+   "file": "articoli/2026-12-19-wind-chill-la-mappa-di-arpa-veneto-mostra-il-freddo-percepit.json"
+  },
   {
    "id": "2026-12-18-dati-e-gemelli-digitali-per-rendere-le-citta-piu-resilienti-",
    "data": "2026-12-18",
