@@ -1,6 +1,20 @@
 {
- "aggiornato": "2026-12-19T07:21:47.586Z",
+ "aggiornato": "2026-12-20T07:22:05.792Z",
  "articoli": [
+  {
+   "id": "2026-12-20-fflora-una-rete-europea-per-il-ripristino-di-foreste-e-acque",
+   "data": "2026-12-20",
+   "titolo": "FFLORA, una rete europea per il ripristino di foreste e acque dolci",
+   "sottotitolo": "ARPA Lazio parteciperà al progetto europeo dedicato a ricerca, sperimentazione e collaborazione territoriale.",
+   "categoria": "Clima",
+   "minuti": 3,
+   "copertina": "immagini/2026-12-20-fflora-una-rete-europea-per-il-ripristino-di-foreste-e-acque-copertina.webp",
+   "miniatura": "immagini/2026-12-20-fflora-una-rete-europea-per-il-ripristino-di-foreste-e-acque-mini.webp",
+   "fonte": "SNPA · le Arpa d’Italia",
+   "fonteUrl": "https://www.snpambiente.it/notizie/temi/report-intertematici/cambiamenti-climatici/arpa-lazio-partner-del-progetto-fflora-per-il-ripristino-degli-ecosistemi-forestali-e-di-acqua-dolce/?utm_source=rss&utm_medium=rss&utm_campaign=arpa-lazio-partner-del-progetto-fflora-per-il-ripristino-degli-ecosistemi-forestali-e-di-acqua-dolce",
+   "fonteTitolo": "ARPA Lazio partner del progetto FFLORA per il ripristino degli ecosistemi forestali e di acqua dolce",
+   "file": "articoli/2026-12-20-fflora-una-rete-europea-per-il-ripristino-di-foreste-e-acque.json"
+  },
   {
    "id": "2026-12-19-wind-chill-la-mappa-di-arpa-veneto-mostra-il-freddo-percepit",
    "data": "2026-12-19",
