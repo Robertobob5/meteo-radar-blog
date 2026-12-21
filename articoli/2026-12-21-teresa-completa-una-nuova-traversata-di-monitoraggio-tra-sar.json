@@ -1,0 +1,82 @@
+{
+ "id": "2026-12-21-teresa-completa-una-nuova-traversata-di-monitoraggio-tra-sar",
+ "data": "2026-12-21",
+ "scritto": "2026-12-21T07:22:27.493Z",
+ "titolo": "Teresa completa una nuova traversata di monitoraggio tra Sardegna e Maiorca",
+ "sottotitolo": "L’aliante sottomarino del CNR-ISMAR ha raccolto dati su temperatura, salinità e turbolenza nel Mediterraneo occidentale.",
+ "categoria": "Mare",
+ "copertina": "immagini/2026-12-21-teresa-completa-una-nuova-traversata-di-monitoraggio-tra-sar-copertina.webp",
+ "copertinaAlt": "Illustrazione di un aliante sottomarino che raccoglie dati nel Mediterraneo.",
+ "miniatura": "immagini/2026-12-21-teresa-completa-una-nuova-traversata-di-monitoraggio-tra-sar-mini.webp",
+ "blocchi": [
+  {
+   "tipo": "paragrafo",
+   "testo": "Si è conclusa con successo una nuova missione di Teresa, il glider del CNR-ISMAR impegnato nel Mediterraneo occidentale. Un glider, letteralmente un aliante sottomarino, è un veicolo autonomo che compie misure oceanografiche lungo percorsi prestabiliti. La missione fa parte di SMART, il programma di monitoraggio oceanografico Sardinia-Mallorca Repeated Transect, dedicato a osservazioni ripetute nel bacino tra Sardegna e Maiorca."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "SMART è una delle serie osservative più importanti e longeve del Mediterraneo occidentale. Il programma è stato avviato nel 2015 per realizzare osservazioni ripetute lungo una sezione significativa di questo mare. Nel corso degli anni, le missioni effettuate con i glider hanno costruito una serie temporale, cioè un insieme di dati raccolti in momenti successivi, utile per seguire nel tempo le condizioni fisiche del bacino."
+  },
+  {
+   "tipo": "sottotitolo",
+   "testo": "Come si muove un aliante sottomarino"
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Teresa si muove grazie alle variazioni della propria galleggiabilità e all’azione delle ali. La galleggiabilità è la capacità di un corpo di salire o scendere nell’acqua. Questo modo di procedere permette al veicolo di operare in mare per settimane o mesi, mentre raccoglie dati e li trasmette periodicamente via satellite. Non si tratta quindi di una singola misura in un punto: il glider percorre una rotta e osserva il mare durante il viaggio."
+  },
+  {
+   "tipo": "immagine",
+   "alt": "Schema visivo di un aliante sottomarino che sale e scende nell’acqua.",
+   "didascalia": "Il glider avanza alternando immersioni e risalite grazie alle variazioni di galleggiabilità e alle ali.",
+   "file": "immagini/2026-12-21-teresa-completa-una-nuova-traversata-di-monitoraggio-tra-sar-1.webp"
+  },
+  {
+   "tipo": "sottotitolo",
+   "testo": "Profili verticali del Mediterraneo occidentale"
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Nella missione appena terminata, Teresa ha attraversato il bacino tra Sardegna e Maiorca e ha acquisito profili verticali di temperatura, salinità e altri parametri. Un profilo verticale descrive come una misura cambia dalla superficie verso gli strati più profondi dell’acqua. Temperatura e salinità, cioè la quantità di sale disciolto nell’acqua, sono fra le proprietà osservate per comprendere lo stato e l’evoluzione del Mediterraneo occidentale."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Il veicolo è inoltre dotato di uno speciale sensore per misurare la turbolenza del mare. La turbolenza indica i movimenti irregolari dell’acqua. Insieme, queste osservazioni consentono di monitorare la circolazione delle masse d’acqua, la variabilità stagionale e gli effetti dei cambiamenti climatici sull’ambiente marino. Le masse d’acqua sono porzioni di mare con proprietà fisiche proprie, come temperatura e salinità."
+  },
+  {
+   "tipo": "sottotitolo",
+   "testo": "Una raccolta di dati che continua nel tempo"
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Le missioni del programma SMART hanno prodotto migliaia di profili oceanografici e una serie temporale definita unica dalla fonte del CNR. I dati hanno permesso di documentare la variabilità fisica del bacino, l’evoluzione delle proprietà delle masse d’acqua e numerosi eventi oceanografici di interesse scientifico. I risultati del programma sono stati recentemente descritti in un articolo pubblicato sulla rivista internazionale Earth System Science Data."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "I dati raccolti da Teresa contribuiscono alle infrastrutture europee e internazionali di osservazione degli oceani. Sono una risorsa per la comunità scientifica, per i servizi di previsione oceanica e per il monitoraggio degli effetti dei cambiamenti climatici nel Mediterraneo. La previsione oceanica riguarda l’osservazione e l’uso dei dati sullo stato del mare."
+  },
+  {
+   "tipo": "immagine",
+   "alt": "Aliante sottomarino in traversata tra due coste, con misure dalla superficie agli strati profondi.",
+   "didascalia": "Durante la traversata, Teresa raccoglie profili verticali delle proprietà dell’acqua.",
+   "file": "immagini/2026-12-21-teresa-completa-una-nuova-traversata-di-monitoraggio-tra-sar-2.webp"
+  },
+  {
+   "tipo": "riquadro",
+   "titolo": "In breve",
+   "testo": "La missione appena conclusa è la decima missione SMART. Nel 2026 Teresa ha operato per 92 giorni e nell’ultima missione ha percorso quasi 1000 miglia nautiche. Il programma SMART è attivo dal 2015 e raccoglie osservazioni continue nel Mediterraneo occidentale con cadenza semestrale o annuale. Il successo della missione conferma il ruolo dei glider nelle attività del CNR e il valore di programmi osservativi a lungo termine, capaci di fornire informazioni continue e ad alta risoluzione in aree marine di rilevanza ambientale e climatica."
+  }
+ ],
+ "parole": 539,
+ "minuti": 3,
+ "fonte": {
+  "nome": "CNR",
+  "titolo": "L'aliante sottomarino \"Teresa\" del CNR-ISMAR completa una nuova missione nel Mediterraneo occidentale",
+  "url": "https://www.cnr.it/it/news/14922/l-aliante-sottomarino-teresa-del-cnr-ismar-completa-una-nuova-missione-nel-mediterraneo-occidentale",
+  "lingua": "it"
+ },
+ "generato": {
+  "testo": "gpt-5.6-terra",
+  "immagini": "gpt-image-2"
+ }
+}

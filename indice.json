@@ -1,6 +1,20 @@
 {
- "aggiornato": "2026-12-20T07:22:05.792Z",
+ "aggiornato": "2026-12-21T07:22:27.494Z",
  "articoli": [
+  {
+   "id": "2026-12-21-teresa-completa-una-nuova-traversata-di-monitoraggio-tra-sar",
+   "data": "2026-12-21",
+   "titolo": "Teresa completa una nuova traversata di monitoraggio tra Sardegna e Maiorca",
+   "sottotitolo": "L’aliante sottomarino del CNR-ISMAR ha raccolto dati su temperatura, salinità e turbolenza nel Mediterraneo occidentale.",
+   "categoria": "Mare",
+   "minuti": 3,
+   "copertina": "immagini/2026-12-21-teresa-completa-una-nuova-traversata-di-monitoraggio-tra-sar-copertina.webp",
+   "miniatura": "immagini/2026-12-21-teresa-completa-una-nuova-traversata-di-monitoraggio-tra-sar-mini.webp",
+   "fonte": "CNR",
+   "fonteUrl": "https://www.cnr.it/it/news/14922/l-aliante-sottomarino-teresa-del-cnr-ismar-completa-una-nuova-missione-nel-mediterraneo-occidentale",
+   "fonteTitolo": "L'aliante sottomarino \"Teresa\" del CNR-ISMAR completa una nuova missione nel Mediterraneo occidentale",
+   "file": "articoli/2026-12-21-teresa-completa-una-nuova-traversata-di-monitoraggio-tra-sar.json"
+  },
   {
    "id": "2026-12-20-fflora-una-rete-europea-per-il-ripristino-di-foreste-e-acque",
    "data": "2026-12-20",
