@@ -1,6 +1,20 @@
 {
- "aggiornato": "2026-12-23T07:22:08.726Z",
+ "aggiornato": "2026-12-24T13:51:45.821Z",
  "articoli": [
+  {
+   "id": "2026-12-24-in-calabria-catturato-un-pesce-tropicale-mai-segnalato-prima",
+   "data": "2026-12-24",
+   "titolo": "In Calabria catturato un pesce tropicale mai segnalato prima nel Mediterraneo",
+   "sottotitolo": "L’identificazione del pesce balestra maculato è molto probabile, ma attende la conferma dell’analisi genetica dell’ISPRA.",
+   "categoria": "Mare",
+   "minuti": 2,
+   "copertina": "immagini/2026-12-24-in-calabria-catturato-un-pesce-tropicale-mai-segnalato-prima-copertina.webp",
+   "miniatura": "immagini/2026-12-24-in-calabria-catturato-un-pesce-tropicale-mai-segnalato-prima-mini.webp",
+   "fonte": "ISPRA",
+   "fonteUrl": "https://www.isprambiente.gov.it/it/news/natale-pescato-in-calabria-un-pesce-tropicale-mai-segnalato-prima-nel-mediterraneo",
+   "fonteTitolo": "Natale, pescato in Calabria un pesce tropicale mai segnalato prima nel Mediterraneo",
+   "file": "articoli/2026-12-24-in-calabria-catturato-un-pesce-tropicale-mai-segnalato-prima.json"
+  },
   {
    "id": "2026-12-23-una-forte-tempesta-invernale-attraversa-gli-stati-uniti-cent",
    "data": "2026-12-23",
