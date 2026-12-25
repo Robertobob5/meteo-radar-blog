@@ -1,6 +1,20 @@
 {
- "aggiornato": "2026-12-24T13:51:45.821Z",
+ "aggiornato": "2026-12-25T07:22:10.923Z",
  "articoli": [
+  {
+   "id": "2026-12-25-in-islanda-i-troll-di-natale-escono-dalle-grotte-di-lava",
+   "data": "2026-12-25",
+   "titolo": "In Islanda i Troll di Natale escono dalle grotte di lava",
+   "sottotitolo": "La tradizione dei Jólasveinar intreccia le feste natalizie con i paesaggi vulcanici dell’Islanda.",
+   "categoria": "Vulcani",
+   "minuti": 4,
+   "copertina": "immagini/2026-12-25-in-islanda-i-troll-di-natale-escono-dalle-grotte-di-lava-copertina.webp",
+   "miniatura": "immagini/2026-12-25-in-islanda-i-troll-di-natale-escono-dalle-grotte-di-lava-mini.webp",
+   "fonte": "INGV Vulcani",
+   "fonteUrl": "https://ingvvulcani.com/2026/12/24/natale-in-islanda-dai-tunnel-di-lava-spuntano-i-troll/",
+   "fonteTitolo": "Natale in Islanda: dai tunnel di lava spuntano i Troll!",
+   "file": "articoli/2026-12-25-in-islanda-i-troll-di-natale-escono-dalle-grotte-di-lava.json"
+  },
   {
    "id": "2026-12-24-in-calabria-catturato-un-pesce-tropicale-mai-segnalato-prima",
    "data": "2026-12-24",
