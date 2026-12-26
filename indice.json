@@ -1,6 +1,20 @@
 {
- "aggiornato": "2026-12-25T07:22:10.923Z",
+ "aggiornato": "2026-12-26T13:00:40.505Z",
  "articoli": [
+  {
+   "id": "2026-12-26-sumatra-2004-il-terremoto-e-lo-tsunami-nell-oceano-indiano",
+   "data": "2026-12-26",
+   "titolo": "Sumatra 2004: il terremoto e lo tsunami nell’Oceano Indiano",
+   "sottotitolo": "Il ricordo del sisma che colpì la regione di Banda Aceh e del maremoto che attraversò l’Oceano Indiano.",
+   "categoria": "Terremoti",
+   "minuti": 2,
+   "copertina": "immagini/2026-12-26-sumatra-2004-il-terremoto-e-lo-tsunami-nell-oceano-indiano-copertina.webp",
+   "miniatura": "immagini/2026-12-26-sumatra-2004-il-terremoto-e-lo-tsunami-nell-oceano-indiano-mini.webp",
+   "fonte": "INGV Terremoti",
+   "fonteUrl": "https://ingvterremoti.com/2026/12/26/sumatra-2004-lo-tsunami-nelloceano-indiano-del-26-dicembre/",
+   "fonteTitolo": "Sumatra 2004 | Lo tsunami nell’Oceano Indiano del 26 dicembre",
+   "file": "articoli/2026-12-26-sumatra-2004-il-terremoto-e-lo-tsunami-nell-oceano-indiano.json"
+  },
   {
    "id": "2026-12-25-in-islanda-i-troll-di-natale-escono-dalle-grotte-di-lava",
    "data": "2026-12-25",

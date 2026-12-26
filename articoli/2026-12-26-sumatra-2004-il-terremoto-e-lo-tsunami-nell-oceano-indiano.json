@@ -1,0 +1,86 @@
+{
+ "id": "2026-12-26-sumatra-2004-il-terremoto-e-lo-tsunami-nell-oceano-indiano",
+ "data": "2026-12-26",
+ "scritto": "2026-12-26T13:00:40.505Z",
+ "titolo": "Sumatra 2004: il terremoto e lo tsunami nell’Oceano Indiano",
+ "sottotitolo": "Il ricordo del sisma che colpì la regione di Banda Aceh e del maremoto che attraversò l’Oceano Indiano.",
+ "categoria": "Terremoti",
+ "copertina": "immagini/2026-12-26-sumatra-2004-il-terremoto-e-lo-tsunami-nell-oceano-indiano-copertina.webp",
+ "copertinaAlt": "Illustrazione dell’Oceano Indiano con onde di tsunami che si propagano dall’Indonesia settentrionale.",
+ "miniatura": "immagini/2026-12-26-sumatra-2004-il-terremoto-e-lo-tsunami-nell-oceano-indiano-mini.webp",
+ "blocchi": [
+  {
+   "tipo": "paragrafo",
+   "testo": "La mattina del 26 dicembre 2004, alle 7:58 ora locale, un terremoto di magnitudo 9.2 colpì la regione di Banda Aceh, in Indonesia. Fu un evento violento, seguito circa venti minuti dopo da un maremoto di proporzioni gigantesche."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Il termine maremoto indica un insieme di onde generate in mare che può raggiungere le coste con effetti distruttivi. In questo caso, le onde colpirono le coste dell’Indonesia settentrionale e attraversarono l’intero Oceano Indiano, spazzando via intere città."
+  },
+  {
+   "tipo": "immagine",
+   "alt": "Schema illustrato di un terremoto sottomarino e della propagazione di onde verso una costa.",
+   "didascalia": "Un maremoto può propagarsi attraverso un intero bacino oceanico.",
+   "file": "immagini/2026-12-26-sumatra-2004-il-terremoto-e-lo-tsunami-nell-oceano-indiano-1.webp"
+  },
+  {
+   "tipo": "sottotitolo",
+   "testo": "Un impatto che attraversò l’oceano"
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Le conseguenze furono gravissime: oltre 250.000 vittime in diversi Paesi asiatici e africani. L’ampiezza dell’impatto è legata anche al fatto che il maremoto non rimase confinato vicino all’area colpita dal terremoto, ma percorse l’intero Oceano Indiano."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Nel 2004 l’Oceano Indiano non disponeva di un sistema di allerta precoce capace di avvisare in tempo le popolazioni costiere. Un sistema di questo tipo serve a monitorare gli eventi e a diffondere avvisi, con l’obiettivo di aiutare chi vive sulle coste a non farsi trovare impreparato."
+  },
+  {
+   "tipo": "riquadro",
+   "titolo": "In breve",
+   "testo": "Il terremoto di magnitudo 9.2 colpì la regione di Banda Aceh alle 7:58 ora locale. Circa venti minuti dopo arrivò il maremoto, che attraversò l’Oceano Indiano e provocò oltre 250.000 vittime in diversi Paesi asiatici e africani."
+  },
+  {
+   "tipo": "sottotitolo",
+   "testo": "Dalla tragedia alla prevenzione"
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Da quella tragedia nacque una nuova consapevolezza globale sul rischio maremoto. In seguito furono sviluppati sistemi avanzati di monitoraggio. Per l’Italia, questo percorso portò alla nascita del Centro Allerta Tsunami dell’INGV nel 2013."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "La prevenzione, però, passa anche dalla memoria. Ricordare quanto accadde significa comprendere meglio i rischi legati ai terremoti e ai maremoti. In questo ricordo trovano spazio anche le storie di chi sopravvisse, fra cui Tilly Smith e Martunis, due bambini diventati simbolo di quel giorno."
+  },
+  {
+   "tipo": "immagine",
+   "alt": "Illustrazione di strumenti per il monitoraggio del mare vicino a una costa.",
+   "didascalia": "Il monitoraggio è una parte essenziale dei sistemi di allerta.",
+   "file": "immagini/2026-12-26-sumatra-2004-il-terremoto-e-lo-tsunami-nell-oceano-indiano-2.webp"
+  },
+  {
+   "tipo": "sottotitolo",
+   "testo": "Un racconto tra cronaca, dati e testimonianze"
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "L’evento è ripercorso nel video “Sumatra 2004”, attraverso la cronaca, i dati scientifici e le testimonianze di chi c’era. Il video fa parte di “Storie di terremoti e maremoti”, rubrica del canale YouTube di INGVterremoti dedicata al racconto di questi eventi."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Il progetto utilizza anche le story map, mappe narrative digitali che uniscono informazioni geografiche e racconto. La Story Map dedicata a Sumatra 2004, insieme alle altre disponibili, permette di ripercorrere questa tragedia mantenendo al centro il valore della conoscenza e della preparazione."
+  }
+ ],
+ "parole": 373,
+ "minuti": 2,
+ "fonte": {
+  "nome": "INGV Terremoti",
+  "titolo": "Sumatra 2004 | Lo tsunami nell’Oceano Indiano del 26 dicembre",
+  "url": "https://ingvterremoti.com/2026/12/26/sumatra-2004-lo-tsunami-nelloceano-indiano-del-26-dicembre/",
+  "lingua": "it"
+ },
+ "generato": {
+  "testo": "gpt-5.6-terra",
+  "immagini": "gpt-image-2"
+ }
+}
