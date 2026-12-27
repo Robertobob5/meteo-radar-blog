@@ -1,0 +1,94 @@
+{
+ "id": "2026-12-27-washington-e-galapagos-perche-il-clima-non-e-solo-la-media-d",
+ "data": "2026-12-27",
+ "scritto": "2026-12-27T13:15:21.684Z",
+ "titolo": "Washington e Galápagos: perché il clima non è solo la media del tempo",
+ "sottotitolo": "Il confronto tra due luoghi mostra come oceano, Sole, venti e superficie terrestre definiscano ritmi climatici molto diversi.",
+ "categoria": "Clima",
+ "copertina": "immagini/2026-12-27-washington-e-galapagos-perche-il-clima-non-e-solo-la-media-d-copertina.webp",
+ "copertinaAlt": "Illustrazione divisa tra la primavera a Washington e le isole Galápagos circondate dall'oceano.",
+ "miniatura": "immagini/2026-12-27-washington-e-galapagos-perche-il-clima-non-e-solo-la-media-d-mini.webp",
+ "blocchi": [
+  {
+   "tipo": "paragrafo",
+   "testo": "Dire che il clima è la media del tempo atmosferico è utile, ma non basta. La media delle condizioni giorno per giorno descrive una parte del clima, non spiega da sola perché le stagioni arrivino in un certo momento, quanto cambino le temperature nel corso dell'anno e perché questi ritmi siano diversi da un luogo all'altro. Il confronto tra Washington, D.C., e le isole Galápagos, nel Pacifico equatoriale orientale, rende evidente questa differenza."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "A Washington è primavera: fioriscono i tulipani, alberi e prati sono verdi, il polline è presente e, anche se possono restare mattine fresche, l'inverno è finito e l'estate è davanti. Alle Galápagos la situazione stagionale è diversa. Le famose tartarughe giganti delle isole sono già nel periodo più caldo dell'anno. Non è una coincidenza: marzo è anche il momento in cui la temperatura della superficie marina circostante raggiunge i valori più elevati dell'anno."
+  },
+  {
+   "tipo": "sottotitolo",
+   "testo": "La lingua fredda dell'oceano"
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Verso settembre, nelle Galápagos si rafforza e si espande verso ovest una lingua di acqua più fredda, chiamata “lingua fredda”. Questo cambiamento è legato ai venti prevalenti da est e alla ripresa della risalita di acqua fredda lungo la costa del Sud America. La risalita, o upwelling, è il movimento con cui acqua più fredda emerge verso la superficie. La vicinanza delle isole a questa fascia marina contribuisce a scandire le loro stagioni."
+  },
+  {
+   "tipo": "immagine",
+   "alt": "Schema del Pacifico equatoriale con una fascia di acqua più fredda che si estende verso ovest.",
+   "didascalia": "La lingua fredda del Pacifico orientale contribuisce al ritmo stagionale delle Galápagos.",
+   "file": "immagini/2026-12-27-washington-e-galapagos-perche-il-clima-non-e-solo-la-media-d-1.webp"
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Alle Galápagos, El Niño e La Niña sono inoltre importanti nel definire le condizioni meteorologiche. Durante El Niño la temperatura dell'aria in superficie tende a essere più alta, mentre durante La Niña tende a essere più bassa. Nel corso del 2024, un El Niño forte ha aumentato le temperature dell'aria sulle isole; il successivo graduale passaggio verso La Niña ha portato un raffreddamento."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "A Washington, invece, il tempo quotidiano è molto più variabile. I sistemi meteorologici che attraversano rapidamente gli Stati Uniti producono cambiamenti caotici da un giorno all'altro, fenomeni che non si verificano nei Tropici profondi nello stesso modo. Nel confronto delle temperature giornaliere del 2024, Washington mostra un intervallo di circa 34 gradi Celsius, mentre alle Galápagos l'intervallo è inferiore a 11 gradi Celsius. L'oceano che circonda le isole rende le variazioni quotidiane più lente e meno ampie."
+  },
+  {
+   "tipo": "sottotitolo",
+   "testo": "Il Sole guida Washington, ma con un ritardo"
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Per costruire una climatologia, cioè il quadro medio delle condizioni di un luogo, si possono mediare le temperature di ogni giorno del calendario su un periodo di 30 anni. La curva ottenuta mostra il ciclo stagionale: a Washington i valori sono più alti in estate e più bassi in inverno. Tuttavia, questa curva non dice da sola che cosa produca il ciclo."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "A Washington, come in molte città delle medie latitudini, il ciclo solare determina in gran parte quando arrivano le stagioni. L'inclinazione dell'asse terrestre fa variare la radiazione solare in arrivo, detta anche insolazione: in estate ne arriva di più e le temperature sono più alte, in inverno ne arriva meno e le temperature diminuiscono. Il massimo e il minimo della temperatura arrivano però approssimativamente un mese dopo il massimo e il minimo dell'insolazione."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Questo ritardo dipende in parte dalla vicinanza della regione di Washington all'Atlantico. L'acqua marina ha una grande inerzia termica, cioè non cambia temperatura rapidamente come l'aria. Anche suolo e atmosfera non rispondono subito ai cambiamenti dell'insolazione: la superficie ha bisogno di tempo per scaldarsi o raffreddarsi."
+  },
+  {
+   "tipo": "immagine",
+   "alt": "Illustrazione che confronta il ciclo stagionale di una città delle medie latitudini con quello di isole equatoriali.",
+   "didascalia": "A Washington pesa soprattutto il ciclo della luce solare; alle Galápagos il mare circostante ha un ruolo centrale.",
+   "file": "immagini/2026-12-27-washington-e-galapagos-perche-il-clima-non-e-solo-la-media-d-2.webp"
+  },
+  {
+   "tipo": "sottotitolo",
+   "testo": "Molti elementi formano il clima"
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Il ciclo solare non è l'unico elemento che definisce il clima di un posto. Contano anche l'estensione media delle nubi, che può raffreddare o riscaldare a seconda del tipo di nube, l'altitudine, generalmente associata a temperature più basse in montagna, e la superficie terrestre, che può essere tundra ghiacciata, foresta o città costruita. Su una scala ancora più ampia, è fondamentale anche la composizione dei gas nell'atmosfera: senza di essi la Terra sarebbe gelida."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Nel Pacifico equatoriale orientale, il ritmo delle temperature delle Galápagos non è legato in modo forte alla quantità di radiazione solare in arrivo, che varia molto meno rispetto a Washington. Qui agisce un insieme di processi: traiettoria e intensità dei venti sul mare, forza della risalita di acqua fredda al largo del Sud America, spostamenti della zona di convergenza intertropicale, una fascia di temporali e piogge intense che in genere si trova a nord dell'equatore ma si avvicina all'equatore tra febbraio e aprile, strati di nubi stratocumuli e nebbia chiamata Garúa."
+  },
+  {
+   "tipo": "riquadro",
+   "titolo": "In breve",
+   "testo": "Tempo e clima sono inseparabili, ma il clima non è soltanto una media. Oceano, atmosfera, superficie terrestre e loro interazioni stabiliscono l'ampiezza e la stagionalità del clima; queste, a loro volta, contribuiscono a definire l'intervallo e il ritmo del tempo quotidiano. Per questo la risposta cambia profondamente tra Washington e le Galápagos."
+  }
+ ],
+ "parole": 774,
+ "minuti": 4,
+ "fonte": {
+  "nome": "NOAA Climate.gov · ENSO",
+  "titolo": "More than just weather: how climate shapes life in Washington, D.C., and the Galapagos",
+  "url": "https://www.climate.gov/news-features/blogs/enso/more-just-weather-how-climate-shapes-life-washington-dc-and-galapagos",
+  "lingua": "en"
+ },
+ "generato": {
+  "testo": "gpt-5.6-terra",
+  "immagini": "gpt-image-2"
+ }
+}

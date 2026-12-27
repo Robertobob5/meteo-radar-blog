@@ -1,6 +1,20 @@
 {
- "aggiornato": "2026-12-26T13:00:40.505Z",
+ "aggiornato": "2026-12-27T13:15:21.684Z",
  "articoli": [
+  {
+   "id": "2026-12-27-washington-e-galapagos-perche-il-clima-non-e-solo-la-media-d",
+   "data": "2026-12-27",
+   "titolo": "Washington e Galápagos: perché il clima non è solo la media del tempo",
+   "sottotitolo": "Il confronto tra due luoghi mostra come oceano, Sole, venti e superficie terrestre definiscano ritmi climatici molto diversi.",
+   "categoria": "Clima",
+   "minuti": 4,
+   "copertina": "immagini/2026-12-27-washington-e-galapagos-perche-il-clima-non-e-solo-la-media-d-copertina.webp",
+   "miniatura": "immagini/2026-12-27-washington-e-galapagos-perche-il-clima-non-e-solo-la-media-d-mini.webp",
+   "fonte": "NOAA Climate.gov · ENSO",
+   "fonteUrl": "https://www.climate.gov/news-features/blogs/enso/more-just-weather-how-climate-shapes-life-washington-dc-and-galapagos",
+   "fonteTitolo": "More than just weather: how climate shapes life in Washington, D.C., and the Galapagos",
+   "file": "articoli/2026-12-27-washington-e-galapagos-perche-il-clima-non-e-solo-la-media-d.json"
+  },
   {
    "id": "2026-12-26-sumatra-2004-il-terremoto-e-lo-tsunami-nell-oceano-indiano",
    "data": "2026-12-26",
