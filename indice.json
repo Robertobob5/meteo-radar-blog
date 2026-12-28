@@ -1,6 +1,20 @@
 {
- "aggiornato": "2026-12-27T13:15:21.684Z",
+ "aggiornato": "2026-12-28T07:21:50.459Z",
  "articoli": [
+  {
+   "id": "2026-12-28-cibo-e-giustizia-climatica-il-peso-crescente-sulle-piccole-i",
+   "data": "2026-12-28",
+   "titolo": "Cibo e giustizia climatica: il peso crescente sulle piccole isole",
+   "sottotitolo": "Le ondate di calore e la siccità rendono più difficile l’accesso a un’alimentazione affidabile, soprattutto per chi ha contribuito meno alle emissioni.",
+   "categoria": "Clima",
+   "minuti": 3,
+   "copertina": "immagini/2026-12-28-cibo-e-giustizia-climatica-il-peso-crescente-sulle-piccole-i-copertina.webp",
+   "miniatura": "immagini/2026-12-28-cibo-e-giustizia-climatica-il-peso-crescente-sulle-piccole-i-mini.webp",
+   "fonte": "CMCC",
+   "fonteUrl": "https://www.cmcc.it/article/from-small-island-states-to-the-african-continent-climate-injustice-is-also-a-matter-of-food",
+   "fonteTitolo": "From small island states to the African continent climate injustice is also a matter of food",
+   "file": "articoli/2026-12-28-cibo-e-giustizia-climatica-il-peso-crescente-sulle-piccole-i.json"
+  },
   {
    "id": "2026-12-27-washington-e-galapagos-perche-il-clima-non-e-solo-la-media-d",
    "data": "2026-12-27",

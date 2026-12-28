@@ -1,0 +1,76 @@
+{
+ "id": "2026-12-28-cibo-e-giustizia-climatica-il-peso-crescente-sulle-piccole-i",
+ "data": "2026-12-28",
+ "scritto": "2026-12-28T07:21:50.458Z",
+ "titolo": "Cibo e giustizia climatica: il peso crescente sulle piccole isole",
+ "sottotitolo": "Le ondate di calore e la siccità rendono più difficile l’accesso a un’alimentazione affidabile, soprattutto per chi ha contribuito meno alle emissioni.",
+ "categoria": "Clima",
+ "copertina": "immagini/2026-12-28-cibo-e-giustizia-climatica-il-peso-crescente-sulle-piccole-i-copertina.webp",
+ "copertinaAlt": "Un paesaggio insulare con terreno coltivato arido, vegetazione rada e mare sullo sfondo.",
+ "miniatura": "immagini/2026-12-28-cibo-e-giustizia-climatica-il-peso-crescente-sulle-piccole-i-mini.webp",
+ "blocchi": [
+  {
+   "tipo": "paragrafo",
+   "testo": "Il cambiamento climatico e la giustizia sono strettamente legati. Il rapporto appare particolarmente evidente quando si guarda ai gruppi svantaggiati e ai sistemi alimentari: l’insieme delle attività che permettono di rendere disponibile cibo sano e affidabile. Le conseguenze di ondate di calore e siccità non riguardano soltanto le condizioni meteorologiche. Possono tradursi nella difficoltà di accedere con continuità a un’alimentazione adeguata, con effetti sul benessere e sulla produttività."
+  },
+  {
+   "tipo": "sottotitolo",
+   "testo": "Un segnale dalle piccole isole"
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Nel solo 2023, in 26 piccoli Stati insulari in via di sviluppo, altri 2,7 milioni di persone hanno sperimentato insicurezza alimentare a causa di ondate di calore e siccità più frequenti. L’insicurezza alimentare indica una condizione in cui non è garantito un accesso affidabile al cibo. Quel dato corrisponde a quasi il 5% della popolazione complessiva dei 26 Stati considerati."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Si tratta di una fotografia circoscritta, ma inserita in un quadro più ampio. In media, i Paesi a basso reddito sono meno in grado di assicurare cibo sano e affidabile rispetto ai Paesi ad alto reddito. La differenza ha implicazioni che vanno dal benessere delle persone alla produttività. Quando calore e siccità diventano più frequenti, questa fragilità può quindi pesare in modo particolare dove la possibilità di garantire cibo affidabile è già più limitata."
+  },
+  {
+   "tipo": "immagine",
+   "alt": "Uno schema visivo mostra il collegamento fra caldo, siccità, terreno arido e disponibilità di cibo su una piccola isola.",
+   "didascalia": "Ondate di calore e siccità più frequenti possono rendere meno sicuro l’accesso al cibo.",
+   "file": "immagini/2026-12-28-cibo-e-giustizia-climatica-il-peso-crescente-sulle-piccole-i-1.webp"
+  },
+  {
+   "tipo": "sottotitolo",
+   "testo": "Chi subisce di più ha emesso di meno"
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "La giustizia climatica, in questo caso, riguarda la distanza fra responsabilità e conseguenze: chi è maggiormente colpito non coincide necessariamente con chi ha contribuito di più alle emissioni storiche. I piccoli Stati insulari in via di sviluppo sono fra i più vulnerabili agli impatti del cambiamento climatico, pur avendo contribuito meno alle emissioni globali. Secondo Shouro Dasgupta, ricercatore del CMCC e coautore del rapporto 2025 del Lancet Countdown su salute e cambiamento climatico dedicato a questi Stati, essi sono responsabili di meno dell’1% delle emissioni che causano questi oneri."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Gli effetti indicati non riguardano solo il cibo. Il cambiamento climatico incide su salute, sicurezza alimentare, forza lavoro ed economie dei piccoli Stati insulari in via di sviluppo più che in altre parti del mondo. Considerare insieme questi aspetti aiuta a capire perché l’accesso al cibo non sia una questione isolata: è parte di un insieme di pressioni che coinvolgono persone, lavoro ed economie."
+  },
+  {
+   "tipo": "sottotitolo",
+   "testo": "Dai numeri alla responsabilità"
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Durante la COP26 a Glasgow, il ministro degli Esteri di Tuvalu Simon Kofe intervenne con un video preregistrato mentre si trovava con l’acqua del mare fino alle ginocchia. Il suo messaggio richiamava la condizione delle piccole isole e il fatto che le loro difficoltà non sono separate dal resto del mondo. L’immagine ha sintetizzato l’ingiustizia che questi Paesi affrontano: una forte vulnerabilità agli impatti climatici associata a una responsabilità molto ridotta nelle emissioni."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "I numeri sull’insicurezza alimentare sono dunque un primo passaggio per attribuire responsabilità e rendere possibile un’azione efficace. Sapere quante persone sono coinvolte e dove si concentrano le difficoltà permette di vedere più chiaramente il rapporto tra cambiamento climatico, disuguaglianze e cibo. Per le piccole isole, e nel quadro più ampio dei Paesi a basso reddito, questa relazione è già misurabile nelle conseguenze sulla possibilità di disporre di alimenti sani e affidabili."
+  },
+  {
+   "tipo": "riquadro",
+   "titolo": "In breve",
+   "testo": "Nel 2023, 2,7 milioni di persone in 26 piccoli Stati insulari in via di sviluppo hanno sperimentato insicurezza alimentare legata a ondate di calore e siccità più frequenti. Questi Stati subiscono impatti rilevanti su salute, cibo, lavoro ed economie, pur essendo responsabili di meno dell’1% delle emissioni che causano tali oneri."
+  }
+ ],
+ "parole": 567,
+ "minuti": 3,
+ "fonte": {
+  "nome": "CMCC",
+  "titolo": "From small island states to the African continent climate injustice is also a matter of food",
+  "url": "https://www.cmcc.it/article/from-small-island-states-to-the-african-continent-climate-injustice-is-also-a-matter-of-food",
+  "lingua": "it"
+ },
+ "generato": {
+  "testo": "gpt-5.6-terra",
+  "immagini": "gpt-image-2"
+ }
+}
