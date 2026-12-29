@@ -1,0 +1,110 @@
+{
+ "id": "2026-12-29-le-montagne-possono-cambiare-gli-effetti-delle-tempeste-geom",
+ "data": "2026-12-29",
+ "scritto": "2026-12-29T07:22:24.127Z",
+ "titolo": "Le montagne possono cambiare gli effetti delle tempeste geomagnetiche",
+ "sottotitolo": "La risposta elettrica del terreno dipende dalle rocce del sottosuolo e può influenzare le reti collegate a terra.",
+ "categoria": "Spazio",
+ "copertina": "immagini/2026-12-29-le-montagne-possono-cambiare-gli-effetti-delle-tempeste-geom-copertina.webp",
+ "copertinaAlt": "Illustrazione di montagne appenniniche con aurora, sottosuolo in sezione e tralicci elettrici.",
+ "miniatura": "immagini/2026-12-29-le-montagne-possono-cambiare-gli-effetti-delle-tempeste-geom-mini.webp",
+ "blocchi": [
+  {
+   "tipo": "paragrafo",
+   "testo": "Una tempesta geomagnetica nasce dall’attività del Sole, ma i suoi effetti al suolo non dipendono soltanto da ciò che accade nello spazio. Conta anche quello che abbiamo sotto i piedi: la capacità delle rocce di condurre la corrente elettrica. In aree anche vicine tra loro, sottosuoli diversi possono produrre risposte elettriche molto differenti alla stessa variazione del campo magnetico."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Il punto di partenza è una nube di particelle cariche espulsa dal Sole insieme a un campo magnetico, chiamata espulsione di massa coronale. Se raggiunge la Terra, può innescare una tempesta geomagnetica. Cambiano allora l’intensità e la distribuzione delle correnti elettriche nell’alta atmosfera e nello spazio intorno al pianeta, e cambia anche il campo magnetico rilevato al suolo. Durante una tempesta particolarmente intensa, l’aurora può diventare visibile anche alle nostre latitudini, come è avvenuto nel maggio 2024."
+  },
+  {
+   "tipo": "sottotitolo",
+   "testo": "Dal campo magnetico a quello elettrico"
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Un campo magnetico che varia nel tempo genera un campo elettrico: è l’induzione elettromagnetica, lo stesso principio che sta alla base della dinamo di una bicicletta. In questo caso il conduttore è la Terra. Il campo elettrico indotto nel terreno si chiama campo geoelettrico e può essere misurato collocando due elettrodi nel suolo. Dalla tensione registrata fra i due punti e dalla loro distanza si ricava la componente media del campo lungo la direzione che li unisce, espressa in millivolt per chilometro."
+  },
+  {
+   "tipo": "immagine",
+   "alt": "Schema del percorso che collega un’eruzione solare, le variazioni magnetiche terrestri, il campo elettrico nel terreno e una rete elettrica.",
+   "didascalia": "Le variazioni del campo magnetico possono indurre un campo elettrico nel sottosuolo e correnti nelle reti collegate a terra.",
+   "file": "immagini/2026-12-29-le-montagne-possono-cambiare-gli-effetti-delle-tempeste-geom-1.webp"
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "A parità di perturbazione magnetica, però, il campo geoelettrico non è uguale dappertutto. Immaginiamo due città ai piedi dell’Appennino, collegate da una linea elettrica ad alta tensione, dove il campo magnetico oscilla allo stesso modo con un ciclo ogni 100 secondi. Se il sottosuolo della seconda città ha una resistività elettrica nove volte maggiore, il campo elettrico può avere un’ampiezza tripla. La resistività è l’inverso della conducibilità: più è alta, meno la roccia lascia passare la corrente."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Nei modelli di sottosuolo uniforme, l’ampiezza del campo elettrico cresce con la radice quadrata della resistività. Per esempio, aumentando la resistività di nove volte, l’ampiezza passa da 200 a 600 millivolt per chilometro. Questo non significa però che circoli necessariamente più corrente: se la roccia conduce meno, diminuisce la densità di corrente, cioè la corrente che attraversa un’unità di superficie."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Nella realtà non conta soltanto quanto una roccia sia resistente al passaggio della corrente, ma anche come sono disposte le rocce nel sottosuolo. In una simulazione condotta in Wisconsin, per la stessa perturbazione magnetica, la componente est-ovest del campo elettrico differiva di quasi dieci volte fra due siti lontani appena 70 chilometri."
+  },
+  {
+   "tipo": "sottotitolo",
+   "testo": "La storia geologica resta nelle rocce"
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Le proprietà elettriche del sottosuolo conservano tracce della sua storia geologica. Lungo l’Appennino, per esempio, una roccia può custodire il fossile di un animale marino: il segno di sedimenti deposti sul fondo di un antico mare e oggi ritrovati in quota. Durante la formazione di una catena montuosa, pressione e deposizione di minerali possono chiudere pori e fratture, interrompendo i percorsi dei fluidi salini. In altri punti, lungo una faglia, minerali conduttivi collegati tra loro possono invece offrire alla corrente una via di passaggio."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "La conducibilità delle rocce dipende anche dalla temperatura, dalla presenza di fluidi e dal modo in cui pori e fratture comunicano tra loro. Ecco perché due luoghi distanti solo pochi chilometri possono reagire diversamente alla medesima tempesta geomagnetica. Per comprendere un fenomeno nato sul Sole occorre quindi conoscere anche strutture che si trovano a decine di chilometri di profondità."
+  },
+  {
+   "tipo": "immagine",
+   "alt": "Sezione illustrata del sottosuolo appenninico con strati piegati, faglie, pori e fratture.",
+   "didascalia": "Pori, fratture, fluidi e minerali contribuiscono a determinare la conducibilità elettrica delle rocce.",
+   "file": "immagini/2026-12-29-le-montagne-possono-cambiare-gli-effetti-delle-tempeste-geom-2.webp"
+  },
+  {
+   "tipo": "sottotitolo",
+   "testo": "Dal terreno alle linee elettriche"
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Il campo elettrico nel terreno può avere effetti anche sui cavi sospesi fra i tralicci perché una linea elettrica ha punti di contatto con il suolo. Alle sue estremità, il neutro dei trasformatori è collegato a terra. Per calcolare la tensione indotta fra i due capi della linea bisogna seguire il percorso dei cavi e sommare i contributi del campo elettrico lungo la loro direzione. Se il campo cambia verso, alcuni contributi possono compensarsi."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "La tensione risultante può far circolare corrente nei cavi e nei trasformatori, chiudendo il circuito attraverso il terreno. Le correnti geomagneticamente indotte variano così lentamente da apparire quasi come corrente continua a un trasformatore progettato per la corrente alternata. Se sono abbastanza intense e persistenti, possono portare il nucleo magnetico in saturazione e causare surriscaldamenti. Nel marzo 1989 una forte tempesta geomagnetica provocò l’intervento dei sistemi di protezione della rete elettrica del Québec: in meno di un minuto la rete collassò e milioni di persone rimasero senza elettricità per oltre nove ore."
+  },
+  {
+   "tipo": "sottotitolo",
+   "testo": "La verifica sul Gargano"
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Gli osservatori magnetici sono diffusi, mentre gli strumenti per misurare direttamente il campo elettrico al suolo sono assai più rari. Per affrontare questo limite, i ricercatori hanno utilizzato registrazioni raccolte in passato per studiare la crosta terrestre. La magnetotellurica è una tecnica che registra insieme campo magnetico e campo elettrico per ricostruire come varia la conducibilità delle rocce fino a decine di chilometri di profondità. In genere, oscillazioni più lente permettono di indagare più in profondità."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Sul Gargano era disponibile un caso utile per mettere alla prova il metodo: durante le tempeste di maggio e ottobre 2024 erano presenti anche gli elettrodi per la misura diretta del campo elettrico. Le misure sono state inizialmente accantonate. Per ricostruire il campo geoelettrico, sono stati usati il profilo di conducibilità locale, ottenuto da registrazioni magnetotelluriche indipendenti, e i dati magnetici dell’osservatorio INGV di Duronia, in Molise. I due siti distano 93 chilometri, ma nelle due tempeste le principali variazioni magnetiche erano simili."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Il confronto con le misure dirette, riprese solo dopo la ricostruzione, ha mostrato che nella notte tra il 10 e l’11 ottobre il campo elettrico ricostruito riproduceva sia l’andamento generale del segnale osservato sia i picchi più intensi. La relazione fra variazioni magnetiche e risposta elettrica può restare valida per anni, perché le proprietà elettriche delle rocce profonde in genere cambiano molto lentamente."
+  },
+  {
+   "tipo": "riquadro",
+   "titolo": "In breve",
+   "testo": "Le tempeste geomagnetiche possono indurre campi elettrici nel terreno. La loro intensità dipende anche dalla conducibilità e dalla struttura delle rocce. Le misure magnetotelluriche raccolte per studiare il sottosuolo possono aiutare a ricostruire il campo geoelettrico durante una tempesta, anche dove non sono disponibili misure elettriche continue. Per cogliere le oscillazioni lente, rilevanti per le correnti indotte nelle reti, sono preziose registrazioni di diverse settimane."
+  }
+ ],
+ "parole": 1024,
+ "minuti": 5,
+ "fonte": {
+  "nome": "INGV Ambiente",
+  "titolo": "Che cosa c’entrano le montagne con le tempeste geomagnetiche?",
+  "url": "https://ingvambiente.com/2026/12/29/tempeste-geomagnetiche-reti-elettriche-sottosuolo/",
+  "lingua": "it"
+ },
+ "generato": {
+  "testo": "gpt-5.6-terra",
+  "immagini": "gpt-image-2"
+ }
+}

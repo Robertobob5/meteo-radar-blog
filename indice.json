@@ -1,6 +1,20 @@
 {
- "aggiornato": "2026-12-28T07:21:50.459Z",
+ "aggiornato": "2026-12-29T07:22:24.127Z",
  "articoli": [
+  {
+   "id": "2026-12-29-le-montagne-possono-cambiare-gli-effetti-delle-tempeste-geom",
+   "data": "2026-12-29",
+   "titolo": "Le montagne possono cambiare gli effetti delle tempeste geomagnetiche",
+   "sottotitolo": "La risposta elettrica del terreno dipende dalle rocce del sottosuolo e può influenzare le reti collegate a terra.",
+   "categoria": "Spazio",
+   "minuti": 5,
+   "copertina": "immagini/2026-12-29-le-montagne-possono-cambiare-gli-effetti-delle-tempeste-geom-copertina.webp",
+   "miniatura": "immagini/2026-12-29-le-montagne-possono-cambiare-gli-effetti-delle-tempeste-geom-mini.webp",
+   "fonte": "INGV Ambiente",
+   "fonteUrl": "https://ingvambiente.com/2026/12/29/tempeste-geomagnetiche-reti-elettriche-sottosuolo/",
+   "fonteTitolo": "Che cosa c’entrano le montagne con le tempeste geomagnetiche?",
+   "file": "articoli/2026-12-29-le-montagne-possono-cambiare-gli-effetti-delle-tempeste-geom.json"
+  },
   {
    "id": "2026-12-28-cibo-e-giustizia-climatica-il-peso-crescente-sulle-piccole-i",
    "data": "2026-12-28",
