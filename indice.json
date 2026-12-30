@@ -1,6 +1,20 @@
 {
- "aggiornato": "2026-12-29T07:22:24.127Z",
+ "aggiornato": "2026-12-30T07:22:19.245Z",
  "articoli": [
+  {
+   "id": "2026-12-30-il-terremoto-e-il-maremoto-del-28-dicembre-1908-nello-strett",
+   "data": "2026-12-30",
+   "titolo": "Il terremoto e il maremoto del 28 dicembre 1908 nello Stretto di Messina",
+   "sottotitolo": "La sequenza della scossa, delle onde e dei soccorsi raccontata da INGVterremoti",
+   "categoria": "Terremoti",
+   "minuti": 2,
+   "copertina": "immagini/2026-12-30-il-terremoto-e-il-maremoto-del-28-dicembre-1908-nello-strett-copertina.webp",
+   "miniatura": "immagini/2026-12-30-il-terremoto-e-il-maremoto-del-28-dicembre-1908-nello-strett-mini.webp",
+   "fonte": "INGV Terremoti",
+   "fonteUrl": "https://ingvterremoti.com/2026/12/28/28-dicembre-1908-lalba-di-dolore-sullo-stretto/",
+   "fonteTitolo": "28 dicembre 1908, l’alba di dolore sullo Stretto",
+   "file": "articoli/2026-12-30-il-terremoto-e-il-maremoto-del-28-dicembre-1908-nello-strett.json"
+  },
   {
    "id": "2026-12-29-le-montagne-possono-cambiare-gli-effetti-delle-tempeste-geom",
    "data": "2026-12-29",
@@ -2055,6 +2069,15 @@
    "fonteTitolo": "L'Istituto per le Tecnologie della Costruzione tra le 100 Italian Stories - Seismic Safety: l'Italia che innova per la sicurezza sismica",
    "quando": "2026-12-16T07:21:17.496Z",
    "perche": "stessa storia di 2026-08-26-una-story-map-ripercorre-la-sequenza-sismica-del-2016-17-e-l"
+  },
+  {
+   "id": "2026-12-30-neve-ghiaccio-vento-e-pioggia-torna-un-tempo-piu-invernale-n",
+   "data": "2026-12-30",
+   "titolo": "Neve, ghiaccio, vento e pioggia: torna un tempo più invernale nel Regno Unito",
+   "fonteUrl": "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/snow-ice-wind-and-rain-in-uk-weather-forecast-with-warning-issued",
+   "fonteTitolo": "Snow, ice, wind and rain in UK weather forecast with warning issued",
+   "quando": "2026-12-30T07:21:26.572Z",
+   "perche": "stessa storia di 2026-09-22-regno-unito-inizio-settimana-caldo-poi-attenzione-a-piogge-e"
   }
  ]
 }

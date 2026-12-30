@@ -1,0 +1,72 @@
+{
+ "id": "2026-12-30-il-terremoto-e-il-maremoto-del-28-dicembre-1908-nello-strett",
+ "data": "2026-12-30",
+ "scritto": "2026-12-30T07:22:19.245Z",
+ "titolo": "Il terremoto e il maremoto del 28 dicembre 1908 nello Stretto di Messina",
+ "sottotitolo": "La sequenza della scossa, delle onde e dei soccorsi raccontata da INGVterremoti",
+ "categoria": "Terremoti",
+ "copertina": "immagini/2026-12-30-il-terremoto-e-il-maremoto-del-28-dicembre-1908-nello-strett-copertina.webp",
+ "copertinaAlt": "Illustrazione dello Stretto di Messina all'alba, con onde dirette verso le due coste dopo un terremoto.",
+ "miniatura": "immagini/2026-12-30-il-terremoto-e-il-maremoto-del-28-dicembre-1908-nello-strett-mini.webp",
+ "blocchi": [
+  {
+   "tipo": "paragrafo",
+   "testo": "All’alba del 28 dicembre 1908, alle 5.20 del mattino, un terremoto colpisce lo Stretto di Messina. La scossa dura per oltre quaranta secondi e ha una magnitudo stimata di 7.1. In un tempo brevissimo, Reggio Calabria e Messina, indicate come due fra le più importanti città del Mediterraneo, vengono distrutte."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Il racconto di INGVterremoti mette in primo piano una successione ravvicinata di eventi. Alla lunga scossa segue infatti, pochi minuti dopo, il maremoto: il mare prima si ritira e poi tre grandi onde raggiungono le coste calabresi e siciliane. È il maremoto più rovinoso di cui il Paese abbia memoria, secondo la fonte."
+  },
+  {
+   "tipo": "sottotitolo",
+   "testo": "Tre onde lungo le coste dello Stretto"
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Le onde si abbattono sul litorale con altezze che arrivano fino a 13 metri fra Pellaro, Lazzaro e Gallico, in provincia di Reggio Calabria. Il ritiro iniziale del mare e l’arrivo successivo delle tre onde fanno parte della stessa drammatica sequenza descritta per quella mattina: terremoto e maremoto colpiscono l’area dello Stretto a pochi minuti di distanza."
+  },
+  {
+   "tipo": "immagine",
+   "alt": "Schema illustrato del ritiro del mare e dell'arrivo di tre onde nello Stretto.",
+   "didascalia": "Dopo la scossa, il mare si ritira e tre grandi onde raggiungono le coste.",
+   "file": "immagini/2026-12-30-il-terremoto-e-il-maremoto-del-28-dicembre-1908-nello-strett-1.webp"
+  },
+  {
+   "tipo": "sottotitolo",
+   "testo": "Dodici ore senza comunicazioni"
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Dopo il terremoto e il maremoto, l’area dello Stretto resta isolata per dodici ore. Le linee telegrafiche tacciono e a Roma la portata reale del disastro viene compresa con enorme ritardo. Quel silenzio nelle comunicazioni è uno degli elementi che segnano le prime ore successive alla tragedia: le notizie non riescono a raggiungere rapidamente chi si trova lontano dall’area colpita."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Quando la gravità della situazione emerge, prende avvio una mobilitazione nazionale e internazionale senza precedenti. La fonte ricorda l’impegno dei reali, con la Regina Elena sulle navi-ospedale come “Angelo della Carità”, e il lavoro dei marinai russi tra le macerie. Il soccorso diventa così parte essenziale della storia dell’evento, insieme ai dati scientifici e alla cronaca di quelle ore."
+  },
+  {
+   "tipo": "sottotitolo",
+   "testo": "Una storia raccontata con dati, immagini e mappe narrative"
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "INGVterremoti ripercorre la tragedia nel video “28 dicembre 1908, l’alba di dolore sullo Stretto”. Il racconto unisce dati scientifici, cronaca dei soccorsi, immagini d’epoca e parole di scrittori che hanno trasformato quel dolore in letteratura. Il video fa parte di “Storie di terremoti e maremoti”, rubrica del canale YouTube di INGVterremoti dedicata al racconto di questi eventi attraverso le story map, mappe narrative che accompagnano il percorso della storia."
+  },
+  {
+   "tipo": "riquadro",
+   "titolo": "In breve",
+   "testo": "Il 28 dicembre 1908, alle 5.20, un terremoto di magnitudo stimata 7.1 colpisce lo Stretto di Messina per oltre quaranta secondi. Pochi minuti dopo arriva un maremoto: il mare si ritira e tre onde investono le coste calabresi e siciliane, fino a 13 metri fra Pellaro, Lazzaro e Gallico. Le comunicazioni restano interrotte per dodici ore, prima dell’avvio dei soccorsi nazionali e internazionali."
+  }
+ ],
+ "parole": 431,
+ "minuti": 2,
+ "fonte": {
+  "nome": "INGV Terremoti",
+  "titolo": "28 dicembre 1908, l’alba di dolore sullo Stretto",
+  "url": "https://ingvterremoti.com/2026/12/28/28-dicembre-1908-lalba-di-dolore-sullo-stretto/",
+  "lingua": "it"
+ },
+ "generato": {
+  "testo": "gpt-5.6-terra",
+  "immagini": "gpt-image-2"
+ }
+}
