@@ -1,6 +1,20 @@
 {
- "aggiornato": "2026-12-30T07:22:19.245Z",
+ "aggiornato": "2026-12-31T14:30:50.327Z",
  "articoli": [
+  {
+   "id": "2026-12-31-un-riconoscimento-per-chi-custodisce-la-storia-del-tempo",
+   "data": "2026-12-31",
+   "titolo": "Un riconoscimento per chi custodisce la storia del tempo",
+   "sottotitolo": "Catherine Ross riceve un MBE per il lavoro svolto con la Biblioteca e Archivio Meteorologico Nazionale del Met Office; premiato anche l’osservatore volontario Keith Johnson.",
+   "categoria": "Ricerca",
+   "minuti": 3,
+   "copertina": "immagini/2026-12-31-un-riconoscimento-per-chi-custodisce-la-storia-del-tempo-copertina.webp",
+   "miniatura": "immagini/2026-12-31-un-riconoscimento-per-chi-custodisce-la-storia-del-tempo-mini.webp",
+   "fonte": "Met Office",
+   "fonteUrl": "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/corporate-news/2026/dr-catherine-ross-recognised-in-new-year-honours",
+   "fonteTitolo": "Dr Catherine Ross recognised in New Year Honours",
+   "file": "articoli/2026-12-31-un-riconoscimento-per-chi-custodisce-la-storia-del-tempo.json"
+  },
   {
    "id": "2026-12-30-il-terremoto-e-il-maremoto-del-28-dicembre-1908-nello-strett",
    "data": "2026-12-30",
