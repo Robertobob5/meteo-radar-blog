@@ -1,0 +1,188 @@
+{
+ "versione": 1,
+ "generato": "2027-01-02T18:02:08.616Z",
+ "modello": "Open-Meteo (modello migliore per l'Italia, di solito ICON)",
+ "griglia": "0,5° · 625 punti",
+ "video": [
+  {
+   "id": "temperature",
+   "titolo": "Temperature",
+   "sotto": "ogni 3 ore per 5 giorni · modello Open-Meteo",
+   "file": "previsioni/temperature.mp4",
+   "poster": "previsioni/temperature.jpg",
+   "fotogrammi": 40,
+   "secondi": 8.2,
+   "da": "2027-01-02T19:00",
+   "a": "2027-01-07T16:00",
+   "byte": 232876,
+   "generato": "2027-01-02T18:02:08.616Z"
+  },
+  {
+   "id": "pioggia",
+   "titolo": "Pioggia e temporali",
+   "sotto": "ora per ora per 48 ore · i fulmini dove il modello vede temporali",
+   "file": "previsioni/pioggia.mp4",
+   "poster": "previsioni/pioggia.jpg",
+   "fotogrammi": 48,
+   "secondi": 9.5,
+   "da": "2027-01-02T19:00",
+   "a": "2027-01-04T18:00",
+   "byte": 368813,
+   "generato": "2027-01-02T18:02:08.616Z"
+  },
+  {
+   "id": "vento",
+   "titolo": "Vento e raffiche",
+   "sotto": "raffiche massime ora per ora · sabato 02 e domenica 03",
+   "file": "previsioni/vento.mp4",
+   "poster": "previsioni/vento.jpg",
+   "fotogrammi": 29,
+   "secondi": 6.3,
+   "da": "2027-01-02T19:00",
+   "a": "2027-01-03T23:00",
+   "byte": 664740,
+   "generato": "2027-01-02T18:02:08.616Z"
+  },
+  {
+   "id": "neve",
+   "titolo": "Neve accumulata",
+   "sotto": "centimetri caduti dall'inizio del filmato · 7 giorni",
+   "file": "previsioni/neve.mp4",
+   "poster": "previsioni/neve.jpg",
+   "fotogrammi": 56,
+   "secondi": 10.8,
+   "da": "2027-01-02T19:00",
+   "a": "2027-01-09T16:00",
+   "byte": 93150,
+   "generato": "2027-01-02T18:02:08.616Z"
+  },
+  {
+   "id": "nuvole",
+   "titolo": "Nuvolosità",
+   "sotto": "copertura del cielo ora per ora · domani",
+   "file": "previsioni/nuvole.mp4",
+   "poster": "previsioni/nuvole.jpg",
+   "fotogrammi": 24,
+   "secondi": 5.5,
+   "da": "2027-01-03T00:00",
+   "a": "2027-01-03T23:00",
+   "byte": 210132,
+   "generato": "2027-01-02T18:02:08.616Z"
+  },
+  {
+   "id": "mare",
+   "titolo": "Mare e onde",
+   "sotto": "altezza delle onde ora per ora · 48 ore",
+   "file": "previsioni/mare.mp4",
+   "poster": "previsioni/mare.jpg",
+   "fotogrammi": 48,
+   "secondi": 9.5,
+   "da": "2027-01-02T19:00",
+   "a": "2027-01-04T18:00",
+   "byte": 847475,
+   "generato": "2027-01-02T18:02:08.616Z"
+  }
+ ],
+ "mondo": {
+  "id": "mondo",
+  "titolo": "Da dove arriva il tempo",
+  "sotto": "Atlantico, Europa e Nord Africa · vento in quota, piogge e calo termico · 72 ore",
+  "file": "previsioni/mondo.mp4",
+  "poster": "previsioni/mondo.jpg",
+  "secondi": 42.7,
+  "fotogrammi": 330,
+  "da": "2027-01-02T07:00",
+  "a": "2027-01-05T07:00",
+  "byte": 3487789,
+  "generato": "2027-01-02T06:02:00.910Z",
+  "edizione": "SAB 2 GEN · ORE 07",
+  "parlato": true,
+  "musica": "krasnoshchok · Pixabay",
+  "racconto": [
+   "Buongiorno e benvenuti al video del giorno di Meteo News Radar.",
+   "Partiamo dal quadro generale: la bassa pressione più profonda oggi la troviamo sull'Europa centrale, e nei prossimi tre giorni si sposta verso sud dell'Islanda.",
+   "Veniamo all'Italia: la pioggia arriva oggi in mattinata.",
+   "Dietro al fronte entra aria più fresca: in quota, a millecinquecento metri, perdiamo circa 7 gradi entro martedì in mattinata.",
+   "Il vento in quota soffia da ovest, con punte intorno ai 109 chilometri orari.",
+   "È tutto per oggi: buona giornata da Meteo News Radar."
+  ],
+  "evidenza": [
+   "BASSA PRESSIONE SULL'EUROPA CENTRALE",
+   "PIOGGIA SULL'ITALIA OGGI IN MATTINATA",
+   "IN QUOTA 7 GRADI IN MENO",
+   "VENTO IN QUOTA DA OVEST FINO A 109 KM/H"
+  ],
+  "griglia": "2,0° · 756 punti",
+  "finestra": [
+   -35,
+   28,
+   35,
+   68
+  ]
+ },
+ "italia": {
+  "id": "italia",
+  "titolo": "Il video del giorno · Italia",
+  "sotto": "Steve racconta cielo, temperature, pioggia, vento, mare e neve, città per città",
+  "file": "previsioni/italia.mp4",
+  "poster": "previsioni/italia.jpg",
+  "posterA": 5.8,
+  "secondi": 88,
+  "fotogrammi": 2200,
+  "byte": 3013306,
+  "generato": "2027-01-02T06:02:00.910Z",
+  "edizione": "SAB 2 GEN · ORE 07",
+  "parlato": true,
+  "presentatore": "Steve",
+  "capitoli": [
+   {
+    "id": "apertura",
+    "titolo": "Il tempo di oggi sull'Italia",
+    "da": 5
+   },
+   {
+    "id": "cielo",
+    "titolo": "Cielo e temperature",
+    "da": 15.3
+   },
+   {
+    "id": "pioggia",
+    "titolo": "Pioggia e temporali",
+    "da": 33.2
+   },
+   {
+    "id": "vento",
+    "titolo": "Vento",
+    "da": 55.5
+   },
+   {
+    "id": "mare",
+    "titolo": "Mare",
+    "da": 63.6
+   },
+   {
+    "id": "neve",
+    "titolo": "Neve",
+    "da": 76.9
+   },
+   {
+    "id": "chiusura",
+    "titolo": "A domani",
+    "da": 81.4
+   }
+  ],
+  "racconto": [
+   "Buongiorno, sono Steve, il tuo meteorologo virtuale di Meteo News Radar: ecco il tempo di oggi sull'Italia, città per città.",
+   "Al Nord pioggia, massime fra 6 e 14 gradi.",
+   "Al Centro pioggia, massime fra 14 e 16 gradi.",
+   "Al Sud cielo coperto, massime fra 16 e 19 gradi.",
+   "Sulle isole pioggia, massime fra 17 e 17 gradi.",
+   "Pioggia oggi su Venezia, Bologna, Firenze, Roma, Napoli e Cagliari dal mattino, abbondante su Venezia, Roma, Napoli e altre città, fino a 28 millimetri a Venezia.",
+   "Domani pioggia su Venezia, Bologna, Ancona, Napoli, Reggio Calabria, Palermo e Cagliari dalla notte.",
+   "Vento molto forte su Napoli, Ancona e Cagliari, con raffiche fino a 86 chilometri orari a Napoli.",
+   "Mare agitato sul Mar Ligure con onde fino a 4,7 metri, mosso anche sul Canale di Sardegna e sul Tirreno meridionale; altrove poco mosso o calmo.",
+   "Sulle Alpi la quota neve è intorno ai 800 metri.",
+   "È tutto per oggi. Buona giornata da Meteo News Radar, e a domani."
+  ]
+ }
+}
