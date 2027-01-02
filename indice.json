@@ -1,6 +1,20 @@
 {
- "aggiornato": "2026-12-31T14:30:50.327Z",
+ "aggiornato": "2027-01-02T13:42:13.248Z",
  "articoli": [
+  {
+   "id": "2027-01-02-oltre-le-due-settimane-il-ruolo-delle-oscillazioni-climatich",
+   "data": "2027-01-02",
+   "titolo": "Oltre le due settimane: il ruolo delle oscillazioni climatiche nelle previsioni",
+   "sottotitolo": "Tra il meteo dei prossimi giorni e il clima degli anni futuri, la ricerca studia schemi che possono aiutare a guardare più lontano.",
+   "categoria": "Clima",
+   "minuti": 3,
+   "copertina": "immagini/2027-01-02-oltre-le-due-settimane-il-ruolo-delle-oscillazioni-climatich-copertina.webp",
+   "miniatura": "immagini/2027-01-02-oltre-le-due-settimane-il-ruolo-delle-oscillazioni-climatich-mini.webp",
+   "fonte": "CMCC",
+   "fonteUrl": "https://www.cmcc.it/article/beyond-the-two-week-wall-unlocking-the-secrets-of-climate-oscillations",
+   "fonteTitolo": "Beyond the two-week wall: Unlocking the secrets of climate oscillations",
+   "file": "articoli/2027-01-02-oltre-le-due-settimane-il-ruolo-delle-oscillazioni-climatich.json"
+  },
   {
    "id": "2026-12-31-un-riconoscimento-per-chi-custodisce-la-storia-del-tempo",
    "data": "2026-12-31",

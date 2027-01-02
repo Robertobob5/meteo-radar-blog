@@ -1,0 +1,72 @@
+{
+ "id": "2027-01-02-oltre-le-due-settimane-il-ruolo-delle-oscillazioni-climatich",
+ "data": "2027-01-02",
+ "scritto": "2027-01-02T13:42:13.247Z",
+ "titolo": "Oltre le due settimane: il ruolo delle oscillazioni climatiche nelle previsioni",
+ "sottotitolo": "Tra il meteo dei prossimi giorni e il clima degli anni futuri, la ricerca studia schemi che possono aiutare a guardare più lontano.",
+ "categoria": "Clima",
+ "copertina": "immagini/2027-01-02-oltre-le-due-settimane-il-ruolo-delle-oscillazioni-climatich-copertina.webp",
+ "copertinaAlt": "Illustrazione della Terra con nuvole e grandi fasce ondulate che rappresentano le variazioni del clima nel tempo.",
+ "miniatura": "immagini/2027-01-02-oltre-le-due-settimane-il-ruolo-delle-oscillazioni-climatich-mini.webp",
+ "blocchi": [
+  {
+   "tipo": "paragrafo",
+   "testo": "Sappiamo molto del tempo che farà domani, e spesso possiamo organizzare anche i giorni successivi sulla base delle previsioni. Ma quando si prova a guardare oltre circa due settimane, le risposte diventano meno nette. È una situazione familiare a chi vorrebbe programmare un’escursione o un’attività all’aperto con largo anticipo: per il futuro più vicino gli strumenti offrono indicazioni utili, mentre più avanti l’incertezza cresce."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Questo limite non cancella l’interesse per ciò che accade dopo. Al contrario, rappresenta uno dei territori più stimolanti della ricerca sul clima. Gli studi sulle oscillazioni climatiche puntano infatti a comprendere come il clima possa variare nei mesi, negli anni e perfino nei decenni successivi. L’obiettivo non è trasformare il futuro lontano in una previsione del tempo precisa giorno per giorno, ma riconoscere segnali e schemi che si sviluppano su scale temporali più ampie."
+  },
+  {
+   "tipo": "sottotitolo",
+   "testo": "Che cosa sono le oscillazioni climatiche"
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Le oscillazioni climatiche sono schemi in cui i sistemi climatici si organizzano al di là della scala del tempo meteorologico. In altre parole, descrivono variazioni che non riguardano soltanto le condizioni immediate osservate in un luogo e in un giorno, ma che si manifestano lungo intervalli più lunghi. Secondo Jeffrey Weiss, Bassi Fellow del CMCC e professore all’Università del Colorado Boulder, questi schemi possono avere un grande impatto sulle persone."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Il termine “oscillazione” richiama proprio l’idea di un andamento che varia nel tempo. Capire questi andamenti significa esplorare una parte del clima che si colloca tra due estremi: da un lato il meteo di breve periodo, dall’altro la conoscenza del clima su orizzonti molto più estesi. È in questa fascia intermedia che la ricerca cerca possibilità per migliorare le previsioni oltre il limite di prevedibilità del tempo di circa due settimane."
+  },
+  {
+   "tipo": "immagine",
+   "alt": "Schema illustrato di onde che avvolgono il pianeta e rappresentano oscillazioni climatiche su tempi diversi.",
+   "didascalia": "Le oscillazioni climatiche descrivono schemi che si sviluppano oltre la scala del tempo meteorologico.",
+   "file": "immagini/2027-01-02-oltre-le-due-settimane-il-ruolo-delle-oscillazioni-climatich-1.webp"
+  },
+  {
+   "tipo": "sottotitolo",
+   "testo": "Perché il meteo ha un orizzonte più vicino"
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Le previsioni meteorologiche sono indicate come uno dei grandi successi della scienza. Modelli sofisticati, satelliti e supercomputer permettono di affacciarsi sul futuro e di pianificare attività quotidiane, e in alcuni casi settimanali. I modelli sono rappresentazioni usate per studiare e simulare il comportamento del clima e del tempo; i satelliti osservano il pianeta dallo spazio; i supercomputer consentono di eseguire elaborazioni molto complesse."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Eppure la capacità di previsione non rimane identica man mano che l’orizzonte si allontana. La fonte descrive una sorta di confine attorno alle due settimane, oltre il quale non è semplice ottenere indicazioni chiare sul tempo che farà. Weiss definisce il tempo meteorologico come la microscala del clima: è la parte più vicina e dettagliata, quella di cui la ricerca comprende già molto."
+  },
+  {
+   "tipo": "paragrafo",
+   "testo": "Le oscillazioni climatiche aprono quindi una prospettiva diversa. Non sostituiscono le previsioni del tempo per un singolo giorno, ma offrono il potenziale per estendere l’utilità delle previsioni oltre quel limite. Studiare il modo in cui i sistemi climatici si organizzano può aiutare a illuminare il tratto di futuro che va oltre la pianificazione immediata: mesi, anni e decenni in cui le domande non riguardano più soltanto se portare con sé un ombrello, ma come il clima può variare nel tempo."
+  },
+  {
+   "tipo": "riquadro",
+   "titolo": "In breve",
+   "testo": "Le previsioni meteorologiche sono molto utili nel breve periodo, ma oltre circa due settimane diventano meno chiare. La ricerca sulle oscillazioni climatiche studia schemi del sistema climatico che agiscono su tempi più lunghi e che possono avere un forte impatto umano. Comprenderli può offrire nuove possibilità per guardare oltre il limite della prevedibilità del tempo."
+  }
+ ],
+ "parole": 554,
+ "minuti": 3,
+ "fonte": {
+  "nome": "CMCC",
+  "titolo": "Beyond the two-week wall: Unlocking the secrets of climate oscillations",
+  "url": "https://www.cmcc.it/article/beyond-the-two-week-wall-unlocking-the-secrets-of-climate-oscillations",
+  "lingua": "it"
+ },
+ "generato": {
+  "testo": "gpt-5.6-terra",
+  "immagini": "gpt-image-2"
+ }
+}
